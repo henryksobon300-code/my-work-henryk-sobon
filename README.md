@@ -43,7 +43,12 @@ I try to make each public claim inspectable: a specific problem, evidence, a ver
 - Revised the existing 684-qubit CSS catalog entry from the recorded distance upper bound 75 to **72**, using the independently checked nontrivial weight-72 Z logical witness. Preserved the original construction and X-side witness.
 - **This establishes only `d ≤ 72`, not exact distance 72.** PR #5591 documents the earlier witness submission; PR #6789 is its correctly formatted catalog revision, not a separate mathematical discovery.
 
-## Findings confirmed and acted on by maintainers
+## Independently confirmed findings and maintainer actions
+
+### HWMCC’25 — Piccolo ADD safety certificate
+
+- **Independently confirmed 3 December 2026 (private technical correspondence).** An inductive safety witness for HWMCC’25 benchmark ILA_Piccolo_ADD_problem.btor2 was independently confirmed correct for the original BTOR2 model on 3 December 2026 (private technical correspondence). The author-side record reports five successful Cerbtora/Bitwuzla checks and rejection of a deliberately corrupted witness. This establishes safety for that instance under its original constraints, not general solver performance or an official competition result. Public witness files and external replay details have not been located in this repository.
+- [Website evidence status](https://henryksobon300-code.github.io/my-work-henryk-sobon/projects.html#piccolo-add). Private correspondence is not reproduced.
 
 ### Four duplicate qLDPC code clusters
 
