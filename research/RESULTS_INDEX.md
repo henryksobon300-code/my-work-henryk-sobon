@@ -28,6 +28,8 @@ This is a **curated index of substantive public results and review requests**, n
 
 | B04 | NetworkX extreme-float regression in another author's PR | [My report](https://github.com/networkx/networkx/pull/8979#issuecomment-7143906292) · [PR-author acknowledgement](https://github.com/networkx/networkx/pull/8979#issuecomment-7184429671) | **Confirmed and addressed by the PR author; PR #8979 remains open and unmerged.** Separate from the broader local candidate. |
 
+| B05 | HWMCC’25 Piccolo ADD inductive safety witness | Private technical confirmation; [website evidence status](https://henryksobon300-code.github.io/my-work-henryk-sobon/projects.html#piccolo-add) | **Confirmed correct for the original BTOR2 model, 3 Dec 2026.** Public witness files not located in this repository; no general solver or competition claim. |
+
 ## Public evidence awaiting independent adoption or confirmation
 
 | ID | Scope | Evidence | Latest checked status |
