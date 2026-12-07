@@ -80,7 +80,7 @@ I try to make each public claim inspectable: a specific problem, evidence, a ver
 - The project maintainer confirmed both UNSAT results, updated the expected-results table and closed the issue in October 2026.
 - This establishes the verdicts for two exact test instances, not a general solver.
 
-## Current software contributions (26 November 2026)
+## Current software contributions (7 December 2026)
 
 - **[SymPy PR #31142](https://github.com/sympy/sympy/pull/31142)** — negative integer exponents in modular solving; **open, not merged**. Automated checks for commit `64c30bc967b018df6af8d918702f7f0a47887235` passed; maintainer approval of the revised implementation is pending.
 - **[SciPy PR #26747](https://github.com/scipy/scipy/pull/26747)** — prevention of integer overflow in graph Laplacian calculations; **open draft, not merged**. A [source-level before/after regression replay](research/scipy-26549/PR26747_SOURCE_REPLAY_20261124.md) now documents 49 failing baseline cases versus 67 passing targeted cases after the fix, plus 1,193 local passing module tests. Full upstream build, human review and acceptance remain outstanding.
@@ -106,7 +106,9 @@ The following research outputs have **different** verification states. In partic
 - **SciPy graph Laplacian integer overflow.** [Original issue #26549](https://github.com/scipy/scipy/issues/26549) · [proposed patch](research/scipy-26549/laplacian_dtype_promotion.patch). Local tests are reported; upstream acceptance and full SciPy CI are not established.
 - **BLR determinant positivity — 26 candidate infinite families.** [Public proofs, finite certificates and independent checker](research/blr-positivity-26-families/). This is a proposed partial result that requires external mathematical review. It does not solve the full conjecture or imply the Riemann hypothesis.
 
-**Recorded results awaiting full public evidence:** the candidate `[[980,398,6]]`, two further upper-bound witnesses for `[[360,10]]` and `[[180,6]]`, a proposed Array-Generator fix, a local NetworkX experiment and an unreviewed BLR extension are tracked in the [publication-status register](research/PUBLICATION_STATUS.md). **Any remaining items are not additional upstream-accepted results.** Their complete proof packages are not yet hosted here.
+**Additional public artifacts:** [Campaign 7 bounds](research/qcode-distance-bounds/index.html) and [980-qubit candidate](research/qldpc-980-low-noise/index.html) have public replay packages; independent review remains pending.
+
+**Recorded results awaiting full public evidence:** a proposed Array-Generator fix, a local NetworkX experiment and an unreviewed BLR extension are tracked in the [publication-status register](research/PUBLICATION_STATUS.md). **Any remaining items are not additional upstream-accepted results.** Their complete proof packages are not yet hosted here.
 
 Other finite experiments, unsuccessful approaches and unresolved claims remain in the [experimental research register](research/EXPERIMENTAL_RESEARCH_INDEX.md). The website is organized around results and their verification rather than how they were discovered.
 
