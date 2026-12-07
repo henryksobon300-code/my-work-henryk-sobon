@@ -43,7 +43,25 @@ I try to make each public claim inspectable: a specific problem, evidence, a ver
 - Revised the existing 684-qubit CSS catalog entry from the recorded distance upper bound 75 to **72**, using the independently checked nontrivial weight-72 Z logical witness. Preserved the original construction and X-side witness.
 - **This establishes only `d ≤ 72`, not exact distance 72.** PR #5591 documents the earlier witness submission; PR #6789 is its correctly formatted catalog revision, not a separate mathematical discovery.
 
+### 6. ABS Tools — weak-value map shutdown fix
+
+- **Merged 7 Dec 2026** — [Original PR](https://github.com/abstools/abstools/pull/483).
+- Corrected cleared weak references in observer snapshots and stale queue cleanup. Added five regression tests; 30 local runs of the unchanged 1000-COG test exited cleanly.
+
+### 7. Iraqi Arabic NLP Toolkit — missing-text regression coverage
+
+- **Merged 1 Dec 2026** — [Original PR](https://github.com/hussainhade12345-max/Iraqi-Arabic-NLP-Toolkit-IANLP-/pull/9).
+- Reported a missing-text dataset splitting bug; the maintainer applied the algorithm fix separately. My merged PR adds 11 regression cases and documentation; 53 local tests passed. [Original bug report](https://github.com/hussainhade12345-max/Iraqi-Arabic-NLP-Toolkit-IANLP-/issues/7).
+
 ## Independently confirmed findings and maintainer actions
+
+### External prior-art reference — Campaign 7 distance bounds
+
+- Carlos Toledo's [public prior-art register](https://github.com/carlostoledo1891/cert-machine/blob/main/corpus/qldpc-c447/prior-art.tsv#L5) references my published upper bounds. This is not evidence of method adoption or peer-reviewed publication. [Research report](https://carlostoledo.co/reports/qldpc-c447.html).
+
+### ABS Tools — await conjunction normalization
+
+- [My proposal #481](https://github.com/abstools/abstools/pull/481) closed without merge; maintainer thanked the contribution and merged [an alternative #486](https://github.com/abstools/abstools/pull/486). [Issue #330](https://github.com/abstools/abstools/issues/330) closed as completed.
 
 ### HWMCC’25 — Piccolo ADD safety certificate
 
@@ -69,7 +87,7 @@ I try to make each public claim inspectable: a specific problem, evidence, a ver
 - **[NetworkX PR #8979](https://github.com/networkx/networkx/pull/8979) — regression confirmed and addressed by the PR author.** [My concrete report](https://github.com/networkx/networkx/pull/8979#issuecomment-7143906292) was [acknowledged and corrected](https://github.com/networkx/networkx/pull/8979#issuecomment-7184429671) with added regression tests. The PR belongs to @Roshanraj2580 and remains **open, not merged**. This is separate from the broader local candidate.
 - **[PauLie issue #73](https://github.com/QPauLie/PauLie/issues/73)** and **[SymPy issue #30430](https://github.com/sympy/sympy/issues/30430)** — additional candidate fixes pending integration and verification; no merged contributions claimed.
 
-These are intentionally separate from the five merged author PRs listed above. Private research bundles are not published here.
+These are intentionally separate from the seven merged author PRs listed above. Private research bundles are not published here.
 
 ## Ongoing external review
 
@@ -98,4 +116,4 @@ I distinguish: **(1)** code merged into a third-party repository, **(2)** findin
 
 For technical details, rejected proposals, known limitations and the current status of outstanding reports, see the [evidence register](RESEARCH_STATUS.md). The [curated public outcomes index](research/RESULTS_INDEX.md) collects substantive accepted results, outstanding validation requests and selected experiments. Superseded and rejected attempts are not advertised as discoveries. The [external review summary](research/EXTERNAL_REVIEW.md) links publicly inspectable review; private emails are not published.
 
-*Portfolio documentation updated: 26 November 2026 (five author PR merges rechecked, NetworkX regression acknowledgement added, SymPy remains open). A distance upper bound is not an exact-distance certificate.*
+*Portfolio documentation updated: 7 December 2026 (seven author PR merges recorded). A distance upper bound is not an exact-distance certificate.*
