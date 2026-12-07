@@ -46,7 +46,7 @@ I try to make each public claim inspectable: a specific problem, evidence, a ver
 ### 6. ABS Tools — weak-value map shutdown fix
 
 - **Merged 7 Dec 2026** — [Original PR](https://github.com/abstools/abstools/pull/483).
-- Corrected cleared weak references in observer snapshots and stale queue cleanup. Added five regression tests; 30 local runs of the unchanged 1000-COG test exited cleanly.
+- Corrected cleared weak references in observer snapshots and stale queue cleanup. The initial fix passed five regression tests and 30 local runs of the unchanged 1000-COG test with clean exits. The final merged revision also preserves explicitly stored null values, following maintainer feedback, and adds two further regression tests.
 
 ### 7. Iraqi Arabic NLP Toolkit — missing-text regression coverage
 
