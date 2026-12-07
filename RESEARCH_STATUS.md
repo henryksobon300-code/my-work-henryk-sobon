@@ -1,6 +1,6 @@
 # Research contributions — evidence and status
 
-**Henryk Soboń** · Base ledger reviewed 24 October 2026; selected GitHub statuses rechecked 26 November 2026
+**Henryk Soboń** · Base ledger reviewed 24 October 2026; selected GitHub statuses rechecked 7 December 2026
 
 For the expanded inventory of research experiments and pending full public proof packages, see the [publication-status register](research/PUBLICATION_STATUS.md). A recorded test or draft does not upgrade its prior independent-review status.
 
@@ -63,3 +63,12 @@ Five author PRs are merged: #2740, qcode-discovery #11, #5336, #5591 and #6789. 
 - SciPy #26747 remains an open draft; igraph #3005 is closed without merge.
 
 This audit checks public status and review evidence; it does not rerun all local calculations.
+
+
+## December 2026 additions — verified public records
+
+- **Merged 7 Dec:** [ABS Tools PR #483](https://github.com/abstools/abstools/pull/483), cleared weak values in observer snapshots, regression tests and clean process exit checks.
+- **Merged 1 Dec:** [Iraqi Arabic NLP Toolkit PR #9](https://github.com/hussainhade12345-max/Iraqi-Arabic-NLP-Toolkit-IANLP-/pull/9), tests and documentation following [bug report #7](https://github.com/hussainhade12345-max/Iraqi-Arabic-NLP-Toolkit-IANLP-/issues/7); algorithm fix by maintainer.
+- **Maintainer alternative:** [ABS proposal #481](https://github.com/abstools/abstools/pull/481) closed without merge; [maintainer PR #486](https://github.com/abstools/abstools/pull/486) merged; [issue #330](https://github.com/abstools/abstools/issues/330) completed.
+- **External prior-art reference:** [Carlos Toledo's register](https://github.com/carlostoledo1891/cert-machine/blob/main/corpus/qldpc-c447/prior-art.tsv#L5) links to the published Campaign 7 distance bounds; not evidence of method adoption.
+- **Open submission:** [binary CHC demo/39 O0/O2 certificates](https://github.com/aaronbembenek/binary-chc-problems/issues/3), author-side evidence pending independent acceptance.
