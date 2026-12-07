@@ -1,13 +1,13 @@
 # Research results index
 
 **Henryk Soboń — public research portfolio**  
-**Selected status audit:** 26 November 2026 (five author merges, formal certificate and current software submissions rechecked; earlier records retain their own review dates) · [Website home](https://henryksobon300-code.github.io/my-work-henryk-sobon/) · [Browse results on the website](https://henryksobon300-code.github.io/my-work-henryk-sobon/projects.html) · [Evidence/status ledger](../RESEARCH_STATUS.md) · [Publication status / unhosted packages](PUBLICATION_STATUS.md)
+**Selected status audit:** 7 December 2026 (seven author merges, formal certificate and current software submissions rechecked; earlier records retain their own review dates) · [Website home](https://henryksobon300-code.github.io/my-work-henryk-sobon/) · [Browse results on the website](https://henryksobon300-code.github.io/my-work-henryk-sobon/projects.html) · [Evidence/status ledger](../RESEARCH_STATUS.md) · [Publication status / unhosted packages](PUBLICATION_STATUS.md)
 
 **Documentation quality standard:** [Evidence, attribution, review scope and publication checklist](PORTFOLIO_REVIEW_STANDARD.md).
 
 This is a **curated index of substantive public results and review requests**, not a catalogue of every unsuccessful or redundant experiment. A public issue is not a journal article or an official benchmark certificate. The original GitHub projects retain their own public histories; private email correspondence is not reproduced here.
 
-## Merged author pull requests (5)
+## Merged author pull requests (7)
 
 | ID | Scope | Evidence | Result |
 | --- | --- | --- | --- |
@@ -92,3 +92,12 @@ An issue's **closed** badge alone must never be interpreted as peer-reviewed pub
 
 - [SymPy #31142](https://github.com/sympy/sympy/pull/31142): Open and unmerged. Automated checks on commit `64c30bc967b018df6af8d918702f7f0a47887235` passed; the revised implementation awaits maintainer review. Earlier feedback on an older implementation is not approval of the current revision.
 - [NetworkX #8979](https://github.com/networkx/networkx/pull/8979): Reported a concrete extreme-float regression in another contributor's spanning-arborescence PR. The PR author acknowledged the cancellation bug, committed a correction and added two regression tests. The PR remains open and unmerged; this confirmation covers the reported regression, not the separate local candidate or all numeric and partition cases.
+
+
+## December 2026 additions — verified public records
+
+- **Merged 7 Dec:** [ABS Tools PR #483](https://github.com/abstools/abstools/pull/483), cleared weak values in observer snapshots, regression tests and clean process exit checks.
+- **Merged 1 Dec:** [Iraqi Arabic NLP Toolkit PR #9](https://github.com/hussainhade12345-max/Iraqi-Arabic-NLP-Toolkit-IANLP-/pull/9), tests and documentation following [bug report #7](https://github.com/hussainhade12345-max/Iraqi-Arabic-NLP-Toolkit-IANLP-/issues/7); algorithm fix by maintainer.
+- **Maintainer alternative:** [ABS proposal #481](https://github.com/abstools/abstools/pull/481) closed without merge; [maintainer PR #486](https://github.com/abstools/abstools/pull/486) merged; [issue #330](https://github.com/abstools/abstools/issues/330) completed.
+- **External prior-art reference:** [Carlos Toledo's register](https://github.com/carlostoledo1891/cert-machine/blob/main/corpus/qldpc-c447/prior-art.tsv#L5) links to the published Campaign 7 distance bounds; not evidence of method adoption.
+- **Open submission:** [binary CHC demo/39 O0/O2 certificates](https://github.com/aaronbembenek/binary-chc-problems/issues/3), author-side evidence pending independent acceptance.
