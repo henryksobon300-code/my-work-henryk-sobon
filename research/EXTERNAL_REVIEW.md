@@ -1,6 +1,6 @@
 # External review — public record and claim boundaries
 
-**Selected review records updated: 26 November 2026** · [Research results index](RESULTS_INDEX.md)
+**Selected review records updated: 8 December 2026** · [Research results index](RESULTS_INDEX.md)
 
 This page records review that a visitor can independently inspect in **public primary sources**. Private correspondence is indexed separately and is **not posted or quoted without permission**. Technical correspondence is not equivalent to formal peer review.
 
@@ -50,6 +50,10 @@ Reported a concrete extreme-float regression in another contributor's spanning-a
 ### SymPy — revised implementation still awaiting review
 
 [PR #31142](https://github.com/sympy/sympy/pull/31142): Open and unmerged. Automated checks on commit `64c30bc967b018df6af8d918702f7f0a47887235` passed; the revised implementation awaits maintainer review. Earlier feedback on an older implementation is not approval of the current revision. Public comments on the earlier implementation include requests for reuse of existing cycle logic and a reported regression; they are not final approval.
+
+### ABS Tools — merged fix and public acknowledgment
+
+[PR #483](https://github.com/abstools/abstools/pull/483) merged 7 December; [Rudolf Schlatte's public thanks](https://github.com/abstools/abstools/pull/483#issuecomment-7511681645) followed on 8 December. The separate #481 proposal was closed in favor of the maintainer's implementation #486; it is not an author merge.
 
 ## Other expert conversations — restricted to private records
 
