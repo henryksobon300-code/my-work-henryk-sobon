@@ -94,21 +94,14 @@ Both implementations verify that each has weight six, has zero syndrome against 
 
 ## 6. Reproduction and trust boundary
 
-Private/full package:
-
-```sh
-python3 reproduce.py
-python3 independent_check.py
-```
-
-Public mathematical package, which contains no original MathemaSpace engine source:
+Public mathematical package:
 
 ```sh
 python3 independent_check.py --math-only
 ```
 
-Use Python 3.10 or later. There are no pip packages, credentials, network calls, stochastic seeds, time limits, or solvers in these computations. Run the adapter normally, without Python's `-O` option, because its checks use assertions. The independent checker uses explicit exceptions and also runs with `python3 -O`.
+Use Python 3.10 or later. There are no pip packages, credentials, network calls, stochastic seeds, time limits, or solvers in these computations. The independent checker uses explicit exceptions and also runs with `python3 -O`.
 
-The finite programs check all hypotheses of the lemma and the linear algebra. The four-case proof above was originally written as a human-readable mathematical argument, not as a Lean/Coq proof object. The independent implementation within this original package was written in the same investigation. Subsequent independent checking and Lean formalization are documented in PR #4226. Corrupting a bridge transition or replacing a CC permutation by the identity is rejected by the included negative controls.
+The finite programs check all hypotheses of the lemma and the linear algebra. The four-case proof above was originally written as a human-readable mathematical argument, not as a Lean/Coq proof object. The independent implementation within this original package was written in the same investigation. Subsequent independent checking and Lean formalization are documented in PR #4226. Replacing a CC permutation by the identity is rejected by the included negative control.
 
 **Historical note:** On 28 October this result had no board-earned exact tier. That status changed on 30 October with merged [formal certificate PR #4226](https://github.com/unitaryfoundation/qldpc-challenge/pull/4226). The result does not supply a new quantum code, a new Pareto point, or a solution to every question raised by issue #4162.
