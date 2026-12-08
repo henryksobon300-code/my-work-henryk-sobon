@@ -47,6 +47,7 @@ I try to make each public claim inspectable: a specific problem, evidence, a ver
 
 - **Merged 7 Dec 2026** — [Original PR](https://github.com/abstools/abstools/pull/483).
 - Corrected cleared weak references in observer snapshots and stale queue cleanup. The initial fix passed five regression tests and 30 local runs of the unchanged 1000-COG test with clean exits. The final merged revision also preserves explicitly stored null values, following maintainer feedback, and adds two further regression tests.
+- **8 December 2026:** Rudolf Schlatte publicly [thanked me for my contributions](https://github.com/abstools/abstools/pull/483#issuecomment-7511681645). This is maintainer acknowledgment, not an additional merged PR.
 
 ### 7. Iraqi Arabic NLP Toolkit — missing-text regression coverage
 
@@ -118,4 +119,4 @@ I distinguish: **(1)** code merged into a third-party repository, **(2)** findin
 
 For technical details, rejected proposals, known limitations and the current status of outstanding reports, see the [evidence register](RESEARCH_STATUS.md). The [curated public outcomes index](research/RESULTS_INDEX.md) collects substantive accepted results, outstanding validation requests and selected experiments. Superseded and rejected attempts are not advertised as discoveries. The [external review summary](research/EXTERNAL_REVIEW.md) links publicly inspectable review; private emails are not published.
 
-*Portfolio documentation updated: 7 December 2026 (seven author PR merges recorded). A distance upper bound is not an exact-distance certificate.*
+*Portfolio documentation updated: 8 December 2026 (seven author PR merges recorded). A distance upper bound is not an exact-distance certificate.*
