@@ -56,6 +56,11 @@ I try to make each public claim inspectable: a specific problem, evidence, a ver
 
 ## Independently confirmed findings and maintainer actions
 
+### tskit — documentation inconsistencies acknowledged
+
+- [Issue #3529](https://github.com/tskit-dev/tskit/issues/3529) reports inconsistencies in the `TreeSequence.sample_count_stat` documentation example (strict validation, polarisation, span normalisation).
+- A project maintainer [acknowledged the documentation issues](https://github.com/tskit-dev/tskit/issues/3529#issuecomment-7536877306) on 8 December and [left the issue open](https://github.com/tskit-dev/tskit/issues/3529#issuecomment-7565547865) on 9 December for a tskit-involved contributor. No correction has been merged; original execution environment was not substantiated, and no independent replay is claimed.
+
 ### External prior-art reference — Campaign 7 distance bounds
 
 - Carlos Toledo's [public prior-art register](https://github.com/carlostoledo1891/cert-machine/blob/main/corpus/qldpc-c447/prior-art.tsv#L5) references my published upper bounds. This is not evidence of method adoption or peer-reviewed publication. [Research report](https://carlostoledo.co/reports/qldpc-c447.html).
@@ -119,4 +124,4 @@ I distinguish: **(1)** code merged into a third-party repository, **(2)** findin
 
 For technical details, rejected proposals, known limitations and the current status of outstanding reports, see the [evidence register](RESEARCH_STATUS.md). The [curated public outcomes index](research/RESULTS_INDEX.md) collects substantive accepted results, outstanding validation requests and selected experiments. Superseded and rejected attempts are not advertised as discoveries. The [external review summary](research/EXTERNAL_REVIEW.md) links publicly inspectable review; private emails are not published.
 
-*Portfolio documentation updated: 8 December 2026 (seven author PR merges recorded). A distance upper bound is not an exact-distance certificate.*
+*Portfolio documentation updated: 9 December 2026 (seven author PR merges recorded). A distance upper bound is not an exact-distance certificate.*
