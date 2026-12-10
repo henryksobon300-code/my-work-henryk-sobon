@@ -72,34 +72,30 @@ a.skip{position:absolute;left:-9999px;top:7px;background:#253651;color:#fff;padd
 <section id="contributions" aria-labelledby="contrib-title">
 <div class="kicker">Accepted changes and independent checks</div>
 <h2 id="contrib-title">Selected public contributions</h2>
-<p class="section-intro">Most results have publicly inspectable records; private-only confirmation is explicitly identified. Each original PR or issue opens the real GitHub discussion, including review and comments. My own merged changes are clearly distinguished from changes authored by maintainers in response to a finding.</p>
+<p class="section-intro">The first four results are featured for their demonstrated mathematical or technical significance and strength of external evidence, rather than date. Most results have publicly inspectable records; private-only confirmation is explicitly identified. Each original PR or issue opens the real GitHub discussion, including review and comments. My own merged changes are clearly distinguished from changes authored by maintainers in response to a finding.</p>
 <div class="grid">
-<article class="item"><div class="overline">Merged 7 Dec 2026 · author PR</div><h3>ABS Tools — weak-value map shutdown fix</h3><p>Corrected cleared weak references in observer snapshots and stale queue cleanup. The initial fix passed five regression tests and 30 local runs of the unchanged 1000-COG test with clean exits. The final merged revision also preserves explicitly stored null values, following maintainer feedback, and adds two further regression tests.</p><div class="inline-links"><a href="https://github.com/abstools/abstools/pull/483">Merged PR and review ↗</a> · <a href="https://github.com/abstools/abstools/pull/483#issuecomment-7511681645">Maintainer acknowledgment ↗</a></div></article>
-<article class="item"><div class="overline">Merged 1 Dec 2026 · author PR</div><h3>Iraqi Arabic NLP Toolkit — missing-text regression coverage</h3><p>Reported a missing-text dataset splitting bug; the maintainer applied the algorithm fix separately. My merged PR adds 11 regression cases and documentation; 53 local tests passed.</p><div class="inline-links"><a href="https://github.com/hussainhade12345-max/Iraqi-Arabic-NLP-Toolkit-IANLP-/pull/9">Merged PR and review ↗</a> · <a href="https://github.com/hussainhade12345-max/Iraqi-Arabic-NLP-Toolkit-IANLP-/issues/7">Original bug report ↗</a></div></article>
-<article class="item" id="piccolo-add"><div class="overline">Independently confirmed · 3 December 2026 · private review</div><h3>HWMCC’25 — Piccolo ADD safety certificate</h3><p>An inductive safety witness for HWMCC’25 benchmark ILA_Piccolo_ADD_problem.btor2 was independently confirmed correct for the original BTOR2 model on 3 December 2026 (private technical correspondence). The author-side record reports five successful Cerbtora/Bitwuzla checks and rejection of a deliberately corrupted witness. This establishes safety for that instance under its original constraints, not general solver performance or an official competition result. Public witness files and external replay details have not been located in this repository.</p><div class="inline-links"><a href="projects.html#piccolo-add">Scope and evidence status ↗</a></div></article>
 <article class="item">
-<div class="overline">Regression confirmed by PR author · upstream PR open</div>
-<h3>NetworkX — extreme-float spanning-arborescence regression</h3>
-<p>Reported a concrete extreme-float regression in another contributor's spanning-arborescence PR. The PR author acknowledged the cancellation bug, committed a correction and added two regression tests. The PR remains open and unmerged; this confirmation covers the reported regression, not the separate local candidate or all numeric and partition cases.</p>
-<div class="inline-links"><a href="https://github.com/networkx/networkx/pull/8979#issuecomment-7143906292">My regression report ↗</a> · <a href="https://github.com/networkx/networkx/pull/8979#issuecomment-7184429671">Author acknowledgement and correction ↗</a> · <a href="https://github.com/networkx/networkx/pull/8979">Open PR by @Roshanraj2580 ↗</a></div>
+<div class="overline">Featured · Independently verified · formal certificate merged 30 October 2026</div><h3>Quantum CSS code [[1000,406,6]] — exact-distance proof</h3>
+<p>An author-side lower-bound argument and public verifier archive concern the fixed matrices of a code originally contributed by @hirobumii. The underlying code and its weight-six witnesses are the original author's work. The code author independently verified Henryk Soboń's proof; it was formalized in Lean and the formal certificate accepted in <a href="https://github.com/unitaryfoundation/qldpc-challenge/pull/4226">merged PR #4226</a> on 30 October 2026. The original code and its weight-six witnesses belong to @hirobumii.</p>
+<div class="inline-links"><a href="https://github.com/henryksobon300-code/my-work-henryk-sobon/blob/main/research/qldpc-1000-406-d6/PROOF.md">Read proof argument ↗</a> · <a href="https://github.com/henryksobon300-code/my-work-henryk-sobon/blob/main/MathemaSpace_D6_PUBLIC.zip">Public verifier archive ↗</a> · <a href="https://github.com/unitaryfoundation/qldpc-challenge/pull/3863">Original code PR ↗</a></div>
 </article>
 <article class="item">
-<div class="overline">Independently confirmed · 12 October 2026</div>
-<h3>Ten decomposable Campaign 4 CSS records</h3>
-<p>Vincent Russo rebuilt all 39 Campaign 4 records and independently confirmed the ten reported block decompositions. The existing verifier already checks connectedness; this is a confirmed structural finding.</p>
-<div class="inline-links"><a href="https://github.com/unitaryfoundation/qldpc-challenge/issues/2942#issuecomment-6124605835">Independent check and scope ↗</a></div>
-</article>
-<article class="item">
-<div class="overline">Author PR · Merged 19 November 2026</div>
+<div class="overline">Featured · Author PR · Merged 19 November 2026</div>
 <h3>684-qubit CSS code — tighter accepted distance upper bound</h3>
 <p>Corrected the existing qLDPC Challenge catalog entry using a nontrivial weight-72 Z logical witness, independently checked by a project maintainer. The catalog upper bound was revised from 75 to <strong>72</strong>. <strong>This is not an exact-distance proof.</strong> The earlier merged PR #5591 documented the same witness and is not counted as a separate discovery.</p>
 <div class="inline-links"><a href="https://github.com/unitaryfoundation/qldpc-challenge/pull/6789">Merged distance-revision PR #6789 ↗</a> · <a href="https://github.com/unitaryfoundation/qldpc-challenge/pull/5591">Earlier witness discussion #5591 ↗</a></div>
 </article>
 <article class="item">
-<div class="overline">Author PR · Merged 18 November 2026</div>
-<h3>Two 180-qubit CSS codes — accepted research note</h3>
-<p>My preliminary computational research record on two existing CSS codes was merged upstream. The public note documents partial distance evidence and remaining proof requirements. <strong>This merge does not certify exact distance 14</strong> and does not change the official distance-confidence values.</p>
-<div class="inline-links"><a href="https://github.com/unitaryfoundation/qldpc-challenge/pull/5336">Merged PR #5336 and research record ↗</a> · <a href="https://github.com/unitaryfoundation/qldpc-challenge/pull/5336/files">Committed changes ↗</a></div>
+<div class="overline">Featured · Author PR · Merged 23 October 2026</div>
+<h3>Exact-distance transfer in Campaign 4</h3>
+<p>Transferred exact-distance status to five records that are permutation-equivalent to an exact [[288,12,12]] reference. Explicit qubit maps, row-space comparisons and a replay verifier accompany the change.</p>
+<div class="inline-links"><a href="https://github.com/henryksobon300-code/my-work-henryk-sobon/blob/main/research/CASE_QCODE_CAMPAIGN4.md">Read case study ↗</a> · <a href="https://github.com/qiskit-community/qcode-discovery/pull/11">Original PR and conversation ↗</a> · <a href="https://github.com/qiskit-community/qcode-discovery/pull/11#issuecomment-6368684584">Reviewer confirmation ↗</a></div>
+</article>
+<article class="item">
+<div class="overline">Featured · Author finding · Maintainer confirmation October 2026</div>
+<h3>Two CHC benchmark verdict corrections</h3>
+<p>Submitted checkable UNSAT certificates for two specific bit-vector CHC instances, demo/06 O0 and O2. The maintainer confirmed the verdicts, updated the project's expected results and closed the issue.</p>
+<div class="inline-links"><a href="https://github.com/aaronbembenek/binary-chc-problems/issues/1">Original report &amp; public evidence ↗</a></div>
 </article>
 <article class="item">
 <div class="overline">Author PR · Merged 4 October 2026</div>
@@ -108,28 +104,31 @@ a.skip{position:absolute;left:-9999px;top:7px;background:#253651;color:#fff;padd
 <div class="inline-links"><a href="https://github.com/henryksobon300-code/my-work-henryk-sobon/blob/main/research/CASE_QEC_INTERSECTION.md">Read case study ↗</a> · <a href="https://github.com/unitaryfoundation/qldpc-challenge/pull/2740">Original PR and conversation ↗</a> · <a href="https://github.com/unitaryfoundation/qldpc-challenge/pull/2740#pullrequestreview-5405628122">Independent review ↗</a></div>
 </article>
 <article class="item">
-<div class="overline">Author PR · Merged 23 October 2026</div>
-<h3>Exact-distance transfer in Campaign 4</h3>
-<p>Transferred exact-distance status to five records that are permutation-equivalent to an exact [[288,12,12]] reference. Explicit qubit maps, row-space comparisons and a replay verifier accompany the change.</p>
-<div class="inline-links"><a href="https://github.com/henryksobon300-code/my-work-henryk-sobon/blob/main/research/CASE_QCODE_CAMPAIGN4.md">Read case study ↗</a> · <a href="https://github.com/qiskit-community/qcode-discovery/pull/11">Original PR and conversation ↗</a> · <a href="https://github.com/qiskit-community/qcode-discovery/pull/11#issuecomment-6368684584">Reviewer confirmation ↗</a></div>
-</article>
-<article class="item">
 <div class="overline">Author finding · Maintainer change merged 3 October 2026</div>
 <h3>Four duplicate qLDPC code clusters</h3>
 <p>Provided explicit qubit permutations for four equivalence pairs. The maintainer independently rechecked the result and merged a separate PR removing redundant entries. The merged PR belongs to the maintainer.</p>
 <div class="inline-links"><a href="https://github.com/henryksobon300-code/my-work-henryk-sobon/blob/main/research/CASE_QEC_FOUR_CLUSTERS.md">Read case study ↗</a> · <a href="https://github.com/unitaryfoundation/qldpc-challenge/issues/2643">Original report ↗</a> · <a href="https://github.com/unitaryfoundation/qldpc-challenge/pull/2702">Maintainer PR ↗</a> · <a href="https://github.com/unitaryfoundation/qldpc-challenge/issues/2643#issuecomment-5970310657">Reviewer discussion ↗</a></div>
 </article>
 <article class="item">
-<div class="overline">Author finding · Maintainer confirmation October 2026</div>
-<h3>Two CHC benchmark verdict corrections</h3>
-<p>Submitted checkable UNSAT certificates for two specific bit-vector CHC instances, demo/06 O0 and O2. The maintainer confirmed the verdicts, updated the project's expected results and closed the issue.</p>
-<div class="inline-links"><a href="https://github.com/aaronbembenek/binary-chc-problems/issues/1">Original report &amp; public evidence ↗</a></div>
+<div class="overline">Independently confirmed · 12 October 2026</div>
+<h3>Ten decomposable Campaign 4 CSS records</h3>
+<p>Vincent Russo rebuilt all 39 Campaign 4 records and independently confirmed the ten reported block decompositions. The existing verifier already checks connectedness; this is a confirmed structural finding.</p>
+<div class="inline-links"><a href="https://github.com/unitaryfoundation/qldpc-challenge/issues/2942#issuecomment-6124605835">Independent check and scope ↗</a></div>
 </article>
-
+<article class="item"><div class="overline">Merged 7 Dec 2026 · author PR</div><h3>ABS Tools — weak-value map shutdown fix</h3><p>Corrected cleared weak references in observer snapshots and stale queue cleanup. The initial fix passed five regression tests and 30 local runs of the unchanged 1000-COG test with clean exits. The final merged revision also preserves explicitly stored null values, following maintainer feedback, and adds two further regression tests.</p><div class="inline-links"><a href="https://github.com/abstools/abstools/pull/483">Merged PR and review ↗</a> · <a href="https://github.com/abstools/abstools/pull/483#issuecomment-7511681645">Maintainer acknowledgment ↗</a></div></article>
 <article class="item">
-<div class="overline">Independently verified · formal certificate merged 30 October 2026</div><h3>Quantum CSS code [[1000,406,6]] — exact-distance proof</h3>
-<p>An author-side lower-bound argument and public verifier archive concern the fixed matrices of a code originally contributed by @hirobumii. The underlying code and its weight-six witnesses are the original author's work. The code author independently verified Henryk Soboń's proof; it was formalized in Lean and the formal certificate accepted in <a href="https://github.com/unitaryfoundation/qldpc-challenge/pull/4226">merged PR #4226</a> on 30 October 2026. The original code and its weight-six witnesses belong to @hirobumii.</p>
-<div class="inline-links"><a href="https://github.com/henryksobon300-code/my-work-henryk-sobon/blob/main/research/qldpc-1000-406-d6/PROOF.md">Read proof argument ↗</a> · <a href="https://github.com/henryksobon300-code/my-work-henryk-sobon/blob/main/MathemaSpace_D6_PUBLIC.zip">Public verifier archive ↗</a> · <a href="https://github.com/unitaryfoundation/qldpc-challenge/pull/3863">Original code PR ↗</a></div>
+<div class="overline">Regression incorporated · maintainer approval 10 Dec 2026 · PR open</div>
+<h3>NetworkX — extreme-float spanning-arborescence regression</h3>
+<p>Reported a concrete extreme-float regression in another contributor's spanning-arborescence PR. The PR author acknowledged the cancellation bug, corrected it and incorporated the reported two-edge −1e308 example into the regression suite, alongside a positive-weight counterpart. On 10 December 2026, NetworkX maintainer Dan Schult approved the revised PR. The PR remains open and unmerged; the approval concerns the PR, not an endorsement of a broader local candidate.</p>
+<div class="inline-links"><a href="https://github.com/networkx/networkx/pull/8979#issuecomment-7143906292">My regression report ↗</a> · <a href="https://github.com/networkx/networkx/pull/8979#issuecomment-7184429671">Author acknowledgement and correction ↗</a> · <a href="https://github.com/networkx/networkx/pull/8979#pullrequestreview-6285743702">Dan Schult’s approval ↗</a> · <a href="https://github.com/networkx/networkx/pull/8979/files">Regression tests ↗</a> · <a href="https://github.com/networkx/networkx/pull/8979">Open PR by @Roshanraj2580 ↗</a></div>
+</article>
+<article class="item" id="piccolo-add"><div class="overline">Independently confirmed · 3 December 2026 · private review</div><h3>HWMCC’25 — Piccolo ADD safety certificate</h3><p>An inductive safety witness for HWMCC’25 benchmark ILA_Piccolo_ADD_problem.btor2 was independently confirmed correct for the original BTOR2 model on 3 December 2026 (private technical correspondence). The author-side record reports five successful Cerbtora/Bitwuzla checks and rejection of a deliberately corrupted witness. This establishes safety for that instance under its original constraints, not general solver performance or an official competition result. Public witness files and external replay details have not been located in this repository.</p><div class="inline-links"><a href="projects.html#piccolo-add">Scope and evidence status ↗</a></div></article>
+<article class="item"><div class="overline">Merged 1 Dec 2026 · author PR</div><h3>Iraqi Arabic NLP Toolkit — missing-text regression coverage</h3><p>Reported a missing-text dataset splitting bug; the maintainer applied the algorithm fix separately. My merged PR adds 11 regression cases and documentation; 53 local tests passed.</p><div class="inline-links"><a href="https://github.com/hussainhade12345-max/Iraqi-Arabic-NLP-Toolkit-IANLP-/pull/9">Merged PR and review ↗</a> · <a href="https://github.com/hussainhade12345-max/Iraqi-Arabic-NLP-Toolkit-IANLP-/issues/7">Original bug report ↗</a></div></article>
+<article class="item">
+<div class="overline">Author PR · Merged 18 November 2026</div>
+<h3>Two 180-qubit CSS codes — accepted research note</h3>
+<p>My preliminary computational research record on two existing CSS codes was merged upstream. The public note documents partial distance evidence and remaining proof requirements. <strong>This merge does not certify exact distance 14</strong> and does not change the official distance-confidence values.</p>
+<div class="inline-links"><a href="https://github.com/unitaryfoundation/qldpc-challenge/pull/5336">Merged PR #5336 and research record ↗</a> · <a href="https://github.com/unitaryfoundation/qldpc-challenge/pull/5336/files">Committed changes ↗</a></div>
 </article>
 </div>
 </section>
