@@ -1,6 +1,6 @@
 # External review — public record and claim boundaries
 
-**Selected review records updated: 8 December 2026** · [Research results index](RESULTS_INDEX.md)
+**Selected review records updated: 10 December 2026** · [Research results index](RESULTS_INDEX.md)
 
 This page records review that a visitor can independently inspect in **public primary sources**. Private correspondence is indexed separately and is **not posted or quoted without permission**. Technical correspondence is not equivalent to formal peer review.
 
@@ -54,6 +54,15 @@ Reported a concrete extreme-float regression in another contributor's spanning-a
 ### ABS Tools — merged fix and public acknowledgment
 
 [PR #483](https://github.com/abstools/abstools/pull/483) merged 7 December; [Rudolf Schlatte's public thanks](https://github.com/abstools/abstools/pull/483#issuecomment-7511681645) followed on 8 December. The separate #481 proposal was closed in favor of the maintainer's implementation #486; it is not an author merge.
+
+## External references and documented downstream use
+
+- **Formal reuse:** [merged Lean certificate #4226](https://github.com/unitaryfoundation/qldpc-challenge/pull/4226) explicitly credits the supplied exact-distance proof.
+- **Catalogue history:** the [QEC Challenge entry with subsequent revisions](https://qecchallenge.com/codes/684-6-50.html) retains attribution for the historical 75-to-72 bound improvement. Later contributors lowered the bound to 50; their method reuse is not established.
+- **Prior-art reference:** Carlos Toledo's [6 December report](https://carlostoledo.co/reports/qldpc-c447.html) records reading the published Campaign 7 bounds in its prior-art search. His report concerns a different code, not a demonstrated adoption of the method.
+- **Test reuse:** the NetworkX PR author incorporated the reported example into the regression suite; maintainer approval of the revised PR is linked above, not a personal endorsement.
+
+These records are distinct from peer-reviewed citations, general endorsements and evidence that someone used the private MathemaSpace engine.
 
 ## Other expert conversations — restricted to private records
 
