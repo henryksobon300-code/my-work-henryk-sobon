@@ -131,6 +131,18 @@ The mathematical argument is self-contained. The accompanying [standalone verifi
 
 The logical-dimension interaction graph admits a precise structural description and a sharp realization bound. This supplies a certificate of impossibility for excluded graphs and a constructive inverse for permitted ones. The same description can be used to group jointly harmful erasure pairs at a correctable background. The theorem, proof and measured comparison are the basis for specialist review; originality relative to the full matroid and quantum-coding literature remains unresolved.
 
+### 11. Follow-up research direction: dynamic erasure backgrounds (10 December 2026)
+
+A further question for specialist review is whether successive background changes can be handled incrementally rather than recomputing all shortened-space ranks.
+
+The quotient spaces D and Q of Section 5 admit a direct algebraic update when a coordinate t outside S is added to the background: the new spaces are naturally isomorphic to D/span(d_t) and Q/span(q_t), respectively. This follows from the third isomorphism theorem applied to the inclusion V_S ⊆ V_{S∪{t}}. The surviving coordinate labels are their images under these quotient maps; equation (1) then gives the updated graph. This is a consequence of standard linear algebra, not a claim of a new general quotient theorem.
+
+The signed graph alone does not determine the next graph, even with the same remaining logical dimension: take B=0, S=∅ and, on four coordinates, C=span(1110) or C=span(1101). Both initially have no pair edges and h=1. Adding coordinate 3 to S produces a positive edge between coordinates 1 and 2 in the first case but not in the second (coordinates numbered from 1).
+
+A separate preliminary author-side exhaustive calculation over nested binary subspaces through four coordinates compared 12,510 surviving pair-score updates against direct supported-space dimension counts, with zero discrepancies. This supplemental experiment is not part of the published verify.cjs replay.
+
+Open questions: Can incremental state maintenance outperform established dynamic binary-rank or erasure-decoding methods at realistic code sizes? Can useful structural invariants predict the onset of logical loss? The computational advantage, novelty and applicability to practical decoders are unestablished. Independent feedback and relevant prior art are particularly welcome. No private framework implementation is included.
+
 ### Author and research-assistance note
 
 AI assistance was used for mathematical development, computational checks, literature search and drafting. The author is responsible for the claims and their attribution. This is a working paper, not a peer-reviewed publication, and no DOI or endorsement is claimed.
