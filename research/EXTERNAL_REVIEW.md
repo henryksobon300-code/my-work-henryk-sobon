@@ -41,11 +41,11 @@ Vincent Russo [rechecked the witness against the existing catalogue matrices](ht
 
 [Author PR #5336](https://github.com/unitaryfoundation/qldpc-challenge/pull/5336) merged 18 November 2026 as a preliminary research record. The merge does not certify exact distance 14 or change official distance-confidence values.
 
-### NetworkX — concrete regression acknowledged by the PR author
+### NetworkX — concrete regression incorporated and revised PR approved
 
-Reported a concrete extreme-float regression in another contributor's spanning-arborescence PR. The PR author acknowledged the cancellation bug, committed a correction and added two regression tests. The PR remains open and unmerged; this confirmation covers the reported regression, not the separate local candidate or all numeric and partition cases.
+Reported a concrete extreme-float regression in another contributor's spanning-arborescence PR. The PR author acknowledged the cancellation bug, corrected it and incorporated the reported two-edge −1e308 example into the regression suite, alongside a positive-weight counterpart. On 10 December 2026, NetworkX maintainer Dan Schult approved the revised PR. The PR remains open and unmerged; the approval concerns the PR, not an endorsement of a broader local candidate.
 
-[My report](https://github.com/networkx/networkx/pull/8979#issuecomment-7143906292) · [PR-author acknowledgement and correction](https://github.com/networkx/networkx/pull/8979#issuecomment-7184429671). The correction was committed in revision `5f71f10925dd1e3b96e4f30164df2024d6ed332e`. The author's report of 221 passing tests is attributed to that author; this audit does not claim a fresh independent test run.
+[My report](https://github.com/networkx/networkx/pull/8979#issuecomment-7143906292) · [PR-author acknowledgement and correction](https://github.com/networkx/networkx/pull/8979#issuecomment-7184429671). [Dan Schult’s approval, 10 December 2026](https://github.com/networkx/networkx/pull/8979#pullrequestreview-6285743702) · [Regression tests](https://github.com/networkx/networkx/pull/8979/files). The correction was committed in revision `5f71f10925dd1e3b96e4f30164df2024d6ed332e`. The author's report of 221 passing tests is attributed to that author; this audit does not claim a fresh independent test run.
 
 ### SymPy — revised implementation still awaiting review
 
