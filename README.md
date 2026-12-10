@@ -95,6 +95,10 @@ I try to make each public claim inspectable: a specific problem, evidence, a ver
 
 These are intentionally separate from the seven merged author PRs listed above. Private research bundles are not published here.
 
+## Working paper — research in progress (10 December 2026)
+
+- **Conditional erasure-interaction graphs of binary CSS codes.** Exact signed-graph realizability, sharp minimum remaining logical dimension and screening of jointly harmful erasure pairs. [Full research note](research/css-erasure-interaction/README.md) · [Standalone mathematical verifier](research/css-erasure-interaction/verify.cjs). The verifier exhaustively checks 908 signed graph/background candidates through four coordinates and 186,600 X/Z mixed differences on generated instances. Author-side evidence; external specialist review and novelty assessment pending. No production decoder speedup or new-code claim.
+
 ## Ongoing external review
 
 - The [n=180 CSS research note — PR #5336](https://github.com/unitaryfoundation/qldpc-challenge/pull/5336) was **merged 18 Nov 2026**, without adopting an exact-distance assertion. Details are listed above under merged author PRs. No private MathemaSpace code was included.
