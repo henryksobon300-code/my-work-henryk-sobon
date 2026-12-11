@@ -143,6 +143,24 @@ A separate preliminary author-side exhaustive calculation over nested binary sub
 
 Open questions: Can incremental state maintenance outperform established dynamic binary-rank or erasure-decoding methods at realistic code sizes? Can useful structural invariants predict the onset of logical loss? The computational advantage, novelty and applicability to practical decoders are unestablished. Independent feedback and relevant prior art are particularly welcome. No private framework implementation is included.
 
+### 12. Finite-field extension (11 December 2026)
+
+The main theorem extends to nested linear spaces over any finite field F_q, where q is a prime power. Keep the definitions of supported quotient dimension, fixed background, and signed pair interaction from Section 2, replacing F₂ by F_q. The signed graph classification is unchanged, but the sharp dimension bound becomes
+
+    h_min = max(ceil(log_q m), ceil(log_q(1 + (q−1)c))).
+
+Here m and c have exactly the same meanings as in Section 4.
+
+**Proof.** In the quotient map f:D→Q of Section 5, replace equality of nonzero vectors by equality of their one-dimensional spans. The singleton-rank sum minus pair rank is one precisely when the two vectors are nonzero and parallel. Thus positive components are complete multipartite graphs arising from nonzero projective points in Q, partitioned by projective lift classes in D. Negative components are cliques corresponding to distinct projective points of ker f. Mixed-sign components remain impossible.
+
+For a fixed nonzero projective point in Q, normalize its lifts to have one fixed nonzero image. Each projective lift class then has exactly one normalized representative in a fibre of cardinality q^h. The kernel itself has (q^h−1)/(q−1) projective points. Consequently m ≤ q^h and c ≤ (q^h−1)/(q−1), giving the stated lower bound.
+
+Conversely, at the predicted minimum h, use independent target directions for the positive components and distinct kernel offsets within each component, distinct projective kernel points for the negative cliques, and zero labels for isolates. As in Section 5, take the kernels of the label map and its projection, then extend both subspaces by V_S. The resulting residual quotient dimension is at most h; the necessary lower bound forces equality. This proves attainability for every prime power q. Orthogonal check spaces follow by taking row bases of B and C^⊥.
+
+A simple control illustrates why merely changing the base of the binary logarithms would be incorrect: five negative cliques over F₃ require h≥3, since a two-dimensional kernel has only four projective points.
+
+Author-side computational corroboration: 600 generated graphs over prime fields q=2,3,5,7, with 285,903 pair scores checked by modular rank elimination and all constructed residual dimensions matching the formula. No discrepancies were observed. This supplemental experiment is not part of the binary verifier linked above; the proof applies to prime powers more generally. Projective point counting is classical; the originality of this specific sharp graph-realization formulation remains subject to specialist review.
+
 ### Author and research-assistance note
 
 AI assistance was used for mathematical development, computational checks, literature search and drafting. The author is responsible for the claims and their attribution. This is a working paper, not a peer-reviewed publication, and no DOI or endorsement is claimed.
