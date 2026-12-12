@@ -97,7 +97,7 @@ These are intentionally separate from the seven merged author PRs listed above. 
 
 ## Working paper — research in progress (10 December 2026)
 
-- **Conditional erasure-interaction graphs of binary CSS codes.** Exact signed-graph realizability, sharp minimum remaining logical dimension and screening of jointly harmful erasure pairs. [Full research note](research/css-erasure-interaction/README.md) · [Standalone mathematical verifier](research/css-erasure-interaction/verify.cjs). The verifier exhaustively checks 908 signed graph/background candidates through four coordinates and 186,600 X/Z mixed differences on generated instances. Author-side evidence; external specialist review and novelty assessment pending. No production decoder speedup or new-code claim.
+- **Conditional erasure-interaction graphs of CSS codes — author-side mathematical proof; independent review and novelty assessment pending.** Exact signed-graph realizability, sharp minimum and maximum remaining logical dimensions, all intermediate dimensions attainable, and extension to arbitrary finite fields. [Full research note](research/css-erasure-interaction/README.md) · [Standalone binary verifier](research/css-erasure-interaction/verify.cjs) · [Open specialist review request and complete-spectrum extension](https://github.com/henryksobon300-code/my-work-henryk-sobon/issues/3). Not peer-reviewed; no claim of scientific priority, new code or production decoder speedup.
 
 ## Ongoing external review
 
