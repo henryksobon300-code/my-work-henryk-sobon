@@ -56,6 +56,11 @@ I try to make each public claim inspectable: a specific problem, evidence, a ver
 
 ## Independently confirmed findings and maintainer actions
 
+### qLDPC Challenge — structural census of minimum-weight BB logical operators
+
+- **Research issue #7903 closed as completed by Mathys Rennela on 12 December 2026.** [Original research issue](https://github.com/unitaryfoundation/qldpc-challenge/issues/7903) · [My computational contribution](https://github.com/unitaryfoundation/qldpc-challenge/issues/7903#issuecomment-7559253016).
+- Reported 84 minimum supports per sector for [[72,12,6]] and 1,884 for [[144,12,12]], with geometric orbits, logical cosets and multiplicity distributions. Closure is a maintainer action; independent numerical replay, novelty and PR acceptance are not established.
+
 ### tskit — documentation inconsistencies acknowledged
 
 - [Issue #3529](https://github.com/tskit-dev/tskit/issues/3529) reports inconsistencies in the `TreeSequence.sample_count_stat` documentation example (strict validation, polarisation, span normalisation).
