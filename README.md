@@ -56,6 +56,12 @@ I try to make each public claim inspectable: a specific problem, evidence, a ver
 
 ## Independently confirmed findings and maintainer actions
 
+### NetworkX — extreme-float regression adopted in merged PR
+
+- **Merged 13 December 2026** — [NetworkX PR #8979](https://github.com/networkx/networkx/pull/8979), authored by @Roshanraj2580, approved and merged by Ross Barnowski after Dan Schult's approval on 10 December.
+- [My minimal reproducer](https://github.com/networkx/networkx/pull/8979#issuecomment-7143906292) demonstrated floating-point cancellation for two edges of weight −1e308. The [PR author explicitly acknowledged and corrected the regression](https://github.com/networkx/networkx/pull/8979#issuecomment-7184429671), adding negative and positive extreme-weight [regression tests](https://github.com/networkx/networkx/pull/8979/files).
+- **Accepted regression contribution, not an additional author PR.** The broader local candidate remains separate.
+
 ### qLDPC Challenge — structural census of minimum-weight BB logical operators
 
 - **Research issue #7903 closed as completed by Mathys Rennela on 12 December 2026.** [Original research issue](https://github.com/unitaryfoundation/qldpc-challenge/issues/7903) · [My computational contribution](https://github.com/unitaryfoundation/qldpc-challenge/issues/7903#issuecomment-7559253016).
@@ -95,7 +101,6 @@ I try to make each public claim inspectable: a specific problem, evidence, a ver
 
 - **[SymPy PR #31142](https://github.com/sympy/sympy/pull/31142)** — negative integer exponents in modular solving; **open, not merged**. Automated checks for commit `64c30bc967b018df6af8d918702f7f0a47887235` passed; maintainer approval of the revised implementation is pending.
 - **[SciPy PR #26747](https://github.com/scipy/scipy/pull/26747)** — prevention of integer overflow in graph Laplacian calculations; **open draft, not merged**. A [8 December source-level before/after regression replay](research/scipy-26549/PR26747_SOURCE_REPLAY_20261208.md) reports 49 failures and 27 passes on the baseline selection versus 76 passes after the fix, and 1,202 passing local module tests using the exact PR source in an installed SciPy runtime. This is not a full build or upstream CI result. Full upstream build, human review and acceptance remain outstanding.
-- **[NetworkX PR #8979](https://github.com/networkx/networkx/pull/8979) — regression incorporated; maintainer review approved 10 December 2026.** [My concrete report](https://github.com/networkx/networkx/pull/8979#issuecomment-7143906292) was [acknowledged and corrected by the PR author](https://github.com/networkx/networkx/pull/8979#issuecomment-7184429671). The [regression tests](https://github.com/networkx/networkx/pull/8979/files) include the reported two-edge −1e308 example and a positive-weight counterpart. [Dan Schult approved the revised PR](https://github.com/networkx/networkx/pull/8979#pullrequestreview-6285743702); it belongs to @Roshanraj2580 and remains **open, not merged**. This is separate from the broader local candidate.
 - **[PauLie issue #73](https://github.com/QPauLie/PauLie/issues/73)** and **[SymPy issue #30430](https://github.com/sympy/sympy/issues/30430)** — additional candidate fixes pending integration and verification; no merged contributions claimed.
 
 These are intentionally separate from the seven merged author PRs listed above. Private research bundles are not published here.
