@@ -41,9 +41,9 @@ Vincent Russo [rechecked the witness against the existing catalogue matrices](ht
 
 [Author PR #5336](https://github.com/unitaryfoundation/qldpc-challenge/pull/5336) merged 18 November 2026 as a preliminary research record. The merge does not certify exact distance 14 or change official distance-confidence values.
 
-### NetworkX — concrete regression incorporated and revised PR approved
+### NetworkX — concrete regression incorporated in merged third-party PR
 
-Reported a concrete extreme-float regression in another contributor's spanning-arborescence PR. The PR author acknowledged the cancellation bug, corrected it and incorporated the reported two-edge −1e308 example into the regression suite, alongside a positive-weight counterpart. On 10 December 2026, NetworkX maintainer Dan Schult approved the revised PR. The PR remains open and unmerged; the approval concerns the PR, not an endorsement of a broader local candidate.
+Reported a concrete extreme-float regression in another contributor's spanning-arborescence PR. The PR author acknowledged the cancellation bug, corrected it and incorporated the reported two-edge −1e308 example into the regression suite, alongside a positive-weight counterpart. NetworkX maintainer Dan Schult approved the revised PR on 10 December 2026, and Ross Barnowski approved and merged it into main on 13 December 2026. The PR was authored by @Roshanraj2580; this records my regression report and its adoption, not a PR authored by me or an endorsement of my broader local candidate.
 
 [My report](https://github.com/networkx/networkx/pull/8979#issuecomment-7143906292) · [PR-author acknowledgement and correction](https://github.com/networkx/networkx/pull/8979#issuecomment-7184429671). [Dan Schult’s approval, 10 December 2026](https://github.com/networkx/networkx/pull/8979#pullrequestreview-6285743702) · [Regression tests](https://github.com/networkx/networkx/pull/8979/files). The correction was committed in revision `5f71f10925dd1e3b96e4f30164df2024d6ed332e`. The author's report of 221 passing tests is attributed to that author; this audit does not claim a fresh independent test run.
 
@@ -60,7 +60,7 @@ Reported a concrete extreme-float regression in another contributor's spanning-a
 - **Formal reuse:** [merged Lean certificate #4226](https://github.com/unitaryfoundation/qldpc-challenge/pull/4226) explicitly credits the supplied exact-distance proof.
 - **Catalogue history:** the [QEC Challenge entry with subsequent revisions](https://qecchallenge.com/codes/684-6-50.html) retains attribution for the historical 75-to-72 bound improvement. Later contributors lowered the bound to 50; their method reuse is not established.
 - **Prior-art reference:** Carlos Toledo's [6 December report](https://carlostoledo.co/reports/qldpc-c447.html) records reading the published Campaign 7 bounds in its prior-art search. His report concerns a different code, not a demonstrated adoption of the method.
-- **Test reuse:** the NetworkX PR author incorporated the reported example into the regression suite; maintainer approval of the revised PR is linked above, not a personal endorsement.
+- **Test reuse:** the NetworkX PR author incorporated the reported example into the regression suite; maintainer approval and merge of the revised third-party PR are linked above, not a personal endorsement.
 
 These records are distinct from peer-reviewed citations, general endorsements and evidence that someone used the private MathemaSpace engine.
 
