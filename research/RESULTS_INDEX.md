@@ -1,22 +1,24 @@
 # Research results index
 
 **Henryk Soboń — public research portfolio**  
-**Selected status audit:** 7 December 2026 (seven author merges, formal certificate and current software submissions rechecked; earlier records retain their own review dates) · [Website home](https://henryksobon300-code.github.io/my-work-henryk-sobon/) · [Browse results on the website](https://henryksobon300-code.github.io/my-work-henryk-sobon/projects.html) · [Evidence/status ledger](../RESEARCH_STATUS.md) · [Publication status / unhosted packages](PUBLICATION_STATUS.md)
+**Selected status audit:** 15 December 2026 (PR #9545 merge confirmed; earlier records retain their own review dates) · [Website home](https://henryksobon300-code.github.io/my-work-henryk-sobon/) · [Browse results on the website](https://henryksobon300-code.github.io/my-work-henryk-sobon/projects.html) · [Evidence/status ledger](../RESEARCH_STATUS.md) · [Publication status / unhosted packages](PUBLICATION_STATUS.md)
 
 **Documentation quality standard:** [Evidence, attribution, review scope and publication checklist](PORTFOLIO_REVIEW_STANDARD.md).
 
 This is a **curated index of substantive public results and review requests**, not a catalogue of every unsuccessful or redundant experiment. A public issue is not a journal article or an official benchmark certificate. The original GitHub projects retain their own public histories; private email correspondence is not reproduced here.
 
-## Merged author pull requests (7)
+## Merged author pull requests (8)
 
 | ID | Scope | Evidence | Result |
 | --- | --- | --- | --- |
 | A01 | qLDPC verifier: GF(2) CSS row-space intersection diagnostic | [My PR #2740](https://github.com/unitaryfoundation/qldpc-challenge/pull/2740) · [review](https://github.com/unitaryfoundation/qldpc-challenge/pull/2740#pullrequestreview-5405628122) · [case study](CASE_QEC_INTERSECTION.md) | **Merged 4 Oct 2026.** Applied known identity with tests. |
 | A02 | Campaign 4: 5 exact-distance status transfers for permutation-equivalent CSS codes | [My PR #11](https://github.com/qiskit-community/qcode-discovery/pull/11) · [reviewer confirmation](https://github.com/qiskit-community/qcode-discovery/pull/11#issuecomment-6368684584) · [case study](CASE_QCODE_CAMPAIGN4.md) | **Merged 23 Oct 2026.** Independent review and merge. |
-
 | A03 | Two n=180 CSS codes: preliminary research note | [Author PR #5336](https://github.com/unitaryfoundation/qldpc-challenge/pull/5336) | **Merged 18 Nov 2026.** Accepted research note; no exact-distance-14 certification or official confidence upgrade. |
 | A04 | 684-qubit weight-72 Z logical witness documentation | [Author PR #5591](https://github.com/unitaryfoundation/qldpc-challenge/pull/5591) | **Merged 18 Nov 2026.** Witness independently checked by Vincent Russo; establishes an upper bound only. |
 | A05 | Existing 684-qubit catalogue upper bound revised from 75 to 72 | [Author PR #6789](https://github.com/unitaryfoundation/qldpc-challenge/pull/6789) | **Merged 19 Nov 2026.** Catalogue adoption of the same witness as A04; not a separate discovery or exact-distance proof. |
+| A06 | ABS Tools: weak-value map shutdown fix | [Author PR #483](https://github.com/abstools/abstools/pull/483) | **Merged 7 Dec 2026.** |
+| A07 | Iraqi Arabic NLP Toolkit: missing-text regression coverage | [Author PR #9](https://github.com/hussainhade12345-max/Iraqi-Arabic-NLP-Toolkit-IANLP-/pull/9) | **Merged 1 Dec 2026.** |
+| A08 | CSS logical operator structural census | [Author PR #9545](https://github.com/unitaryfoundation/qldpc-challenge/pull/9545) · [research files](https://github.com/unitaryfoundation/qldpc-challenge/pull/9545/files) · [issue #7903](https://github.com/unitaryfoundation/qldpc-challenge/issues/7903) | **Merged 15 Dec 2026.** Reproducible integrated research methodology, not a new theorem or distance algorithm. |
 
 ## Independently confirmed findings and addressed reports
 
