@@ -54,6 +54,11 @@ I try to make each public claim inspectable: a specific problem, evidence, a ver
 - **Merged 1 Dec 2026** — [Original PR](https://github.com/hussainhade12345-max/Iraqi-Arabic-NLP-Toolkit-IANLP-/pull/9).
 - Reported a missing-text dataset splitting bug; the maintainer applied the algorithm fix separately. My merged PR adds 11 regression cases and documentation; 53 local tests passed. [Original bug report](https://github.com/hussainhade12345-max/Iraqi-Arabic-NLP-Toolkit-IANLP-/issues/7).
 
+### 8. qLDPC Challenge — multi-level structural census of minimum-weight CSS logical operators
+
+- **Merged 15 December 2026 by Mathys Rennela** — [author PR #9545](https://github.com/unitaryfoundation/qldpc-challenge/pull/9545) · [six merged research files](https://github.com/unitaryfoundation/qldpc-challenge/pull/9545/files) · [related completed research issue #7903](https://github.com/unitaryfoundation/qldpc-challenge/issues/7903).
+- Integrated exact minimum-support enumeration, validated geometric automorphisms, logical quotient-orbit and multiplicity analysis, and cross-sector pairing. For the [[144,12,12]] code, the PR reports 1,884 minimum supports, 30 geometric orbits, 9 logical orbits and 246 distinct logical cosets per sector. Its documented verification includes 500 randomized sector comparisons, four public codes and negative controls. Mathys Rennela merged six research files into main on 15 December 2026. The existing verifier is unchanged; no new theorem, scientific priority or new distance algorithm is claimed.
+
 ## Independently confirmed findings and maintainer actions
 
 ### NetworkX — extreme-float regression adopted in merged PR
@@ -62,10 +67,6 @@ I try to make each public claim inspectable: a specific problem, evidence, a ver
 - [My minimal reproducer](https://github.com/networkx/networkx/pull/8979#issuecomment-7143906292) demonstrated floating-point cancellation for two edges of weight −1e308. The [PR author explicitly acknowledged and corrected the regression](https://github.com/networkx/networkx/pull/8979#issuecomment-7184429671), adding negative and positive extreme-weight [regression tests](https://github.com/networkx/networkx/pull/8979/files).
 - **Accepted regression contribution, not an additional author PR.** The broader local candidate remains separate.
 
-### qLDPC Challenge — structural census of minimum-weight BB logical operators
-
-- **Research issue #7903 closed as completed by Mathys Rennela on 12 December 2026.** [Original research issue](https://github.com/unitaryfoundation/qldpc-challenge/issues/7903) · [My computational contribution](https://github.com/unitaryfoundation/qldpc-challenge/issues/7903#issuecomment-7559253016).
-- Reported 84 minimum supports per sector for [[72,12,6]] and 1,884 for [[144,12,12]], with geometric orbits, logical cosets and multiplicity distributions. Closure is a maintainer action; independent numerical replay, novelty and PR acceptance are not established.
 
 ### tskit — documentation inconsistencies acknowledged
 
@@ -103,7 +104,7 @@ I try to make each public claim inspectable: a specific problem, evidence, a ver
 - **[SciPy PR #26747](https://github.com/scipy/scipy/pull/26747)** — prevention of integer overflow in graph Laplacian calculations; **open draft, not merged**. A [8 December source-level before/after regression replay](research/scipy-26549/PR26747_SOURCE_REPLAY_20261208.md) reports 49 failures and 27 passes on the baseline selection versus 76 passes after the fix, and 1,202 passing local module tests using the exact PR source in an installed SciPy runtime. This is not a full build or upstream CI result. Full upstream build, human review and acceptance remain outstanding.
 - **[PauLie issue #73](https://github.com/QPauLie/PauLie/issues/73)** and **[SymPy issue #30430](https://github.com/sympy/sympy/issues/30430)** — additional candidate fixes pending integration and verification; no merged contributions claimed.
 
-These are intentionally separate from the seven merged author PRs listed above. Private research bundles are not published here.
+These are intentionally separate from the eight merged author PRs listed above. Private research bundles are not published here.
 
 ## Working paper — research in progress (10 December 2026)
 
@@ -138,4 +139,4 @@ I distinguish: **(1)** code merged into a third-party repository, **(2)** findin
 
 For technical details, rejected proposals, known limitations and the current status of outstanding reports, see the [evidence register](RESEARCH_STATUS.md). The [curated public outcomes index](research/RESULTS_INDEX.md) collects substantive accepted results, outstanding validation requests and selected experiments. Superseded and rejected attempts are not advertised as discoveries. The [external review summary](research/EXTERNAL_REVIEW.md) links publicly inspectable review; private emails are not published.
 
-*Portfolio documentation updated: 9 December 2026 (seven author PR merges recorded). A distance upper bound is not an exact-distance certificate.*
+*Portfolio documentation updated: 15 December 2026 (eight author PR merges recorded). A distance upper bound is not an exact-distance certificate.*
