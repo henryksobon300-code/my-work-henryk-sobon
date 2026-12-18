@@ -36,7 +36,6 @@ This is a **curated index of substantive public results and review requests**, n
 
 | ID | Scope | Evidence | Latest checked status |
 | --- | --- | --- | --- |
-| D01 | SAT benchmark `vdwb_k6_n400`: 400-variable SAT witness, proposed database verdict update | [Case study](CASE_SAT_VDWB_K6_N400.md) · [original evidence, SAT issue #2 (open)](https://github.com/satcompetition/2026/issues/2) · [GBD PR #3 (closed)](https://github.com/Udopia/gbd-data/pull/3) · [database diff](https://github.com/Udopia/gbd-data/pull/3/files) | **Author-side witness; GBD PR CLOSED WITHOUT MERGE on 11 Nov 2026.** Reported 31,600/31,600 clauses satisfied; negative control rejects clause 12,954. No recorded upstream approval; **not a merged result**. |
 | D02 | CHC-COMP: 8 quic3 `standard_init2`–`standard_init9` models | [Benchmark issue #11](https://github.com/chc-comp/chc-comp26-benchmarks/issues/11) · [public models and standalone generator](chc_comp_issue11/README.md) | **Open (31 Oct review).** Author-side validation, corrupted controls, frozen model ZIP and [reproducer instructions](chc_comp_issue11/README.md) supplied; current-2026 validator nontermination needs independent resolution. 2026 metadata already contains `true` placeholders; not official independent model acceptance. |
 | D03 | CHC-COMP: `O3_sum_array` model | [Benchmark issue #10](https://github.com/chc-comp/chc-comp26-benchmarks/issues/10) | **Open.** Awaiting third-party confirmation. |
 | D04 | CHC-COMP: `goal71` model | [Benchmark issue #9](https://github.com/chc-comp/chc-comp26-benchmarks/issues/9) | **Open.** Awaiting third-party confirmation. |
@@ -73,7 +72,7 @@ The main website lists only merged contributions, maintainer-confirmed findings,
 
 An open issue is not proof of acceptance, but it is also not proof of rejection. A closed issue may be fixed, declined, duplicated or merely administratively closed; review the actual resolution before changing status. An earlier discovery by another author must be attributed, and any incremental contribution described narrowly.
 
-**Selected audit, 26 November 2026:** five authored PRs are merged (#2740, qcode #11, #5336, #5591, #6789); the separate formal-certificate PR #4226 is merged and belongs to @hirobumii. SymPy #31142 remains open with automated checks passing on its recorded revision and no submitted approval review. SciPy #26747 remains an open draft. NetworkX #8979 remains open; its author acknowledged and addressed the reported regression. GBD #3 and igraph #3005 are closed without merge. CHC-COMP #9–11, VMT/CHC #1 and SAT Competition #2 remain open. This is a status and public-review audit, not a fresh replay of every historical experiment.
+**Selected audit, 26 November 2026:** five authored PRs are merged (#2740, qcode #11, #5336, #5591, #6789); the separate formal-certificate PR #4226 is merged and belongs to @hirobumii. SciPy #26747 remains an open draft. NetworkX #8979 remains open; its author acknowledged and addressed the reported regression. igraph #3005 is closed without merge. CHC-COMP #9–11, and VMT/CHC #1 remain open. This is a status and public-review audit, not a fresh replay of every historical experiment.
 
 ## External review and correspondence
 
@@ -92,7 +91,6 @@ An issue's **closed** badge alone must never be interpreted as peer-reviewed pub
 
 ## Current software review links
 
-- [SymPy #31142](https://github.com/sympy/sympy/pull/31142): Open and unmerged. Automated checks on commit `64c30bc967b018df6af8d918702f7f0a47887235` passed; the revised implementation awaits maintainer review. Earlier feedback on an older implementation is not approval of the current revision.
 - [NetworkX #8979](https://github.com/networkx/networkx/pull/8979): Reported a concrete extreme-float regression in another contributor's spanning-arborescence PR. The PR author acknowledged the cancellation bug, corrected it and incorporated the reported two-edge −1e308 example into the regression suite, alongside a positive-weight counterpart. NetworkX maintainer Dan Schult approved the revised PR on 10 December 2026, and Ross Barnowski approved and merged it into main on 13 December 2026. The PR was authored by @Roshanraj2580; this records my regression report and its adoption, not a PR authored by me or an endorsement of my broader local candidate. [Maintainer approval](https://github.com/networkx/networkx/pull/8979#pullrequestreview-6285743702).
 
 

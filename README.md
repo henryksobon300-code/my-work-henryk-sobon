@@ -67,12 +67,6 @@ I try to make each public claim inspectable: a specific problem, evidence, a ver
 - [My minimal reproducer](https://github.com/networkx/networkx/pull/8979#issuecomment-7143906292) demonstrated floating-point cancellation for two edges of weight −1e308. The [PR author explicitly acknowledged and corrected the regression](https://github.com/networkx/networkx/pull/8979#issuecomment-7184429671), adding negative and positive extreme-weight [regression tests](https://github.com/networkx/networkx/pull/8979/files).
 - **Accepted regression contribution, not an additional author PR.** The broader local candidate remains separate.
 
-
-### tskit — documentation inconsistencies acknowledged
-
-- [Issue #3529](https://github.com/tskit-dev/tskit/issues/3529) reports inconsistencies in the `TreeSequence.sample_count_stat` documentation example (strict validation, polarisation, span normalisation).
-- A project maintainer [acknowledged the documentation issues](https://github.com/tskit-dev/tskit/issues/3529#issuecomment-7536877306) on 8 December and [left the issue open](https://github.com/tskit-dev/tskit/issues/3529#issuecomment-7565547865) on 9 December for a tskit-involved contributor. No correction has been merged; original execution environment was not substantiated, and no independent replay is claimed.
-
 ### External prior-art reference — Campaign 7 distance bounds
 
 - Carlos Toledo's [public prior-art register](https://github.com/carlostoledo1891/cert-machine/blob/main/corpus/qldpc-c447/prior-art.tsv#L5) references my published upper bounds. This is not evidence of method adoption or peer-reviewed publication. [Research report](https://carlostoledo.co/reports/qldpc-c447.html).
@@ -100,7 +94,6 @@ I try to make each public claim inspectable: a specific problem, evidence, a ver
 
 ## Current software contributions (7 December 2026)
 
-- **[SymPy PR #31142](https://github.com/sympy/sympy/pull/31142)** — negative integer exponents in modular solving; **open, not merged**. Automated checks for commit `64c30bc967b018df6af8d918702f7f0a47887235` passed; maintainer approval of the revised implementation is pending.
 - **[SciPy PR #26747](https://github.com/scipy/scipy/pull/26747)** — prevention of integer overflow in graph Laplacian calculations; **open draft, not merged**. A [8 December source-level before/after regression replay](research/scipy-26549/PR26747_SOURCE_REPLAY_20261208.md) reports 49 failures and 27 passes on the baseline selection versus 76 passes after the fix, and 1,202 passing local module tests using the exact PR source in an installed SciPy runtime. This is not a full build or upstream CI result. Full upstream build, human review and acceptance remain outstanding.
 - **[PauLie issue #73](https://github.com/QPauLie/PauLie/issues/73)** and **[SymPy issue #30430](https://github.com/sympy/sympy/issues/30430)** — additional candidate fixes pending integration and verification; no merged contributions claimed.
 
@@ -116,7 +109,6 @@ These are intentionally separate from the eight merged author PRs listed above. 
 
 - [CHC-COMP: eight quic3 SAT models — issue #11](https://github.com/chc-comp/chc-comp26-benchmarks/issues/11): **open**, with author-side validation and negative controls; awaiting external adoption.
 - [Additional CHC-COMP and VMT models](RESEARCH_STATUS.md): submitted for review; no organizer certification claimed.
-- [SAT witness for benchmark `vdwb_k6_n400`](https://github.com/satcompetition/2026/issues/2): a publicly supplied assignment of 400 variables, reported to satisfy **31,600/31,600 clauses**, plus a negative control. [GBD PR #3](https://github.com/Udopia/gbd-data/pull/3) was **closed without merge on 11 Nov 2026**, with no stated maintainer verdict; classification adoption is **not confirmed**. [Evidence and status explained](research/CASE_SAT_VDWB_K6_N400.md).
 - [SYNTCOMP parity witness](https://github.com/henryksobon300-code/my-work-henryk-sobon/issues/1): independently checkable author-side evidence, without claiming a competition result.
 
 ## Other public research records — distinct verification states

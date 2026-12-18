@@ -49,6 +49,7 @@ a.skip{position:absolute;left:-9999px;top:7px;background:#253651;color:#fff;padd
 <a href="#contributions">Selected work</a>
 <a href="projects.html">Full catalogue</a>
 <a href="#impact">Practical impact</a>
+<a href="#review">Reproduce results</a>
 <a href="#correspondence">External review</a>
 <a href="#framework">MathemaSpace</a>
 </nav>
@@ -64,7 +65,7 @@ a.skip{position:absolute;left:-9999px;top:7px;background:#253651;color:#fff;padd
 <p>This site separates merged contributions and maintainer-confirmed findings from submissions that are still awaiting external review. The emphasis is on what can be checked, not on broad claims of novelty.</p>
 <div class="links">
 <a href="https://github.com/henryksobon300-code">GitHub profile ↗</a>
-<a href="projects.html">All projects &amp; public discussions ↗</a>
+<a href="projects.html">Projects &amp; public discussions ↗</a>
 </div>
 </div>
 <img src="Screenshot_20261008-214406~2.jpg" alt="Portrait of Henryk Soboń" width="205" height="256">
@@ -138,38 +139,34 @@ a.skip{position:absolute;left:-9999px;top:7px;background:#253651;color:#fff;padd
 <div class="kicker">Why this work matters</div>
 <h2 id="impact-title">From unresolved records to independently checkable results</h2>
 <p>Some research challenges are not about producing a new formula, but about resolving a specific unknown, detecting a hidden equivalence, or making an existing mathematical fact usable in public tools. My independent contributions have led to concrete changes in externally maintained projects: four duplicate quantum-code entries were <a href="https://github.com/unitaryfoundation/qldpc-challenge/issues/2643">identified and removed after outside verification</a>; five code records received verified exact-distance status through an <a href="https://github.com/qiskit-community/qcode-discovery/pull/11">accepted pull request</a>; and two benchmark entries previously marked UNKNOWN were <a href="https://github.com/aaronbembenek/binary-chc-problems/issues/1">independently confirmed UNSAT and corrected</a>.</p>
-<p>A separate <a href="https://github.com/satcompetition/2026/issues/2">SAT benchmark report</a> contains an explicit satisfying assignment for an instance recorded as UNKNOWN, but the proposed <a href="https://github.com/Udopia/gbd-data/pull/3">GBD database correction was closed without merge on 11 November 2026</a>, without an explanatory review. An UNKNOWN label is not, by itself, evidence that every leading solver failed on the instance. The supported claim is narrower: an explicit witness was reported and made available for independent checking.</p>
 <p>Additional studies are documented as individual, bounded claims with their own inputs, certificates, source links and outstanding checks. They are not presented as accepted results until that evidence exists.</p>
 <p class="small"><a href="projects.html">Browse all case studies, original reviewers' comments and current verification status ↗</a></p>
 </section>
 <section id="review" aria-labelledby="review-title">
-<div class="kicker">Evidence under review</div>
-<h2 id="review-title">Submitted results, not yet accepted upstream</h2>
-<ul class="detail">
-<li><strong>SymPy — modular solving with negative exponents.</strong><p>PR #31142 remains open and unmerged. Automated checks on revision <code>64c30bc967b018df6af8d918702f7f0a47887235</code> passed; maintainer approval of the revised implementation is pending. <a href="https://github.com/sympy/sympy/pull/31142">Implementation, checks and review discussion ↗</a></p></li>
-
-<li><strong>CHC-COMP — eight quic3 SAT models.</strong><p>Author-side models and negative controls were published; the organizer’s current-validator replay remains pending. The 2026 verdict entries are marked as automatically added placeholders. <a href="https://github.com/chc-comp/chc-comp26-benchmarks/issues/11">Benchmark issue and reviewer comments ↗</a> · <a href="https://github.com/henryksobon300-code/my-work-henryk-sobon/blob/main/research/chc_comp_issue11/README.md">Reproducer and precise blocker ↗</a></p></li>
-<li><strong>SAT / Global Benchmark Database — vdwb_k6_n400.</strong><p>A public 400-variable witness is reported to satisfy 31,600 original clauses; a corrupted control is rejected. The proposed GBD PR #3 was <strong>closed without merge on 11 Nov 2026</strong>, with no recorded maintainer explanation. The original issue remains open. This is checkable evidence, not an officially adopted correction. <a href="https://github.com/henryksobon300-code/my-work-henryk-sobon/blob/main/research/CASE_SAT_VDWB_K6_N400.md">Case study and evidence ↗</a> · <a href="https://github.com/Udopia/gbd-data/pull/3">Closed GBD PR ↗</a></p></li>
-<li><strong>SYNTCOMP parity witness.</strong><p>A bounded, author-side counterstrategy and verification record are available; no official competition certificate or ranking is claimed. <a href="https://github.com/henryksobon300-code/my-work-henryk-sobon/issues/1">Public evidence record ↗</a></p></li>
-</ul>
-<p class="small">All publicly identified issues and pull requests — including completed, pending and closed-without-merge records — are in the <a href="projects.html">complete results index</a>. Detailed status and evidence are in the <a href="https://github.com/henryksobon300-code/my-work-henryk-sobon/blob/main/RESEARCH_STATUS.md">verification register</a>.</p>
-</section>
-<section id="additional" aria-labelledby="additional-title">
-<div class="kicker">Research in technical review</div>
-<h2 id="additional-title">Additional mathematical and software findings</h2>
-<p class="section-intro">These separate technical results have publicly inspectable source materials but are awaiting further independent mathematical review or upstream adoption. They are not counted as merged contributions.</p>
+<div class="kicker">Independent review pending</div>
+<h2 id="review-title">Results you can check yourself</h2>
+<p class="section-intro">Each example includes public inputs or a generator and instructions for checking a specific claim. These checks cover individual results. They do not measure the contribution of MathemaSpace to the solution.</p>
 <div class="grid">
-<article class="item"><div class="overline">Working paper · specialist review pending · 10 Dec 2026</div><h3>Conditional erasure-interaction graphs of binary CSS codes</h3>
-<p>Exact realizability, a sharp minimum remaining logical dimension and an application to jointly harmful erasure pairs. A standalone mathematical verifier uses generated data; no claim of scientific priority or external acceptance. A follow-up examines incremental changes under successive erasures, including 12,510 author-side comparisons with zero discrepancies; practical advantage and novelty remain open. See <a href="https://github.com/henryksobon300-code/my-work-henryk-sobon/blob/main/research/css-erasure-interaction/README.md#11-follow-up-research-direction-dynamic-erasure-backgrounds-10-december-2026">Section 11</a>.</p>
-<div class="inline-links"><a href="https://github.com/henryksobon300-code/my-work-henryk-sobon/blob/main/research/css-erasure-interaction/README.md">Read full paper ↗</a> · <a href="https://github.com/henryksobon300-code/my-work-henryk-sobon/blob/main/research/css-erasure-interaction/verify.cjs">Replay verifier ↗</a></div></article>
-<article class="item"><div class="overline">Proposed patch · not merged upstream</div><h3>SciPy graph-Laplacian integer overflow</h3>
-<p>A reproducible dense-integer dtype overflow and a proposed fix; upstream issue and local test evidence are available. No full SciPy CI acceptance is claimed.</p>
-<div class="inline-links"><a href="https://github.com/scipy/scipy/issues/26549">Original issue ↗</a> · <a href="https://github.com/henryksobon300-code/my-work-henryk-sobon/blob/main/research/scipy-26549/laplacian_dtype_promotion.patch">Proposed patch ↗</a></div></article>
-<article class="item"><div class="overline">Public mathematical argument · external review pending</div><h3>BLR determinant positivity: 26 proposed families</h3>
-<p>Analytic arguments and finite certificates cover a stated j-range, without establishing the full conjecture or independent mathematical acceptance.</p>
-<div class="inline-links"><a href="https://github.com/henryksobon300-code/my-work-henryk-sobon/tree/main/research/blr-positivity-26-families">Public proof and checkers ↗</a></div></article>
+<article class="item"><div class="overline">Python 3 · Self-contained</div><h3>Two quantum-code distance bounds</h3>
+<p>The supplied witnesses give d ≤ 16 for [[360,10]] and d ≤ 14 for [[180,6]]. Run the Python verifier to check both bounds and the negative controls. These bounds do not establish the exact distances.</p>
+<div class="inline-links"><a href="research/qcode-distance-bounds/">View witnesses and verifier ↗</a></div></article>
+<article class="item"><div class="overline">Python 3 · Four pinned inputs</div><h3>Two pairs of equivalent CSS codes</h3>
+<p>Run <code>python3 verify.py</code> to check the input hashes and both qubit permutations. The X and Z stabilizer groups agree in each pair. This comparison does not cover layouts or circuits.</p>
+<div class="inline-links"><a href="research/qldpc-css-equivalences/">View permutations and verifier ↗</a></div></article>
+<article class="item"><div class="overline">Python 3.10+ · Offline replay</div><h3>Two [[980,398,6]] codes at low noise</h3>
+<p>Extract the archive and run <code>python3 replay.py</code>. The leading coefficient falls by 3.869% under ideal maximum-likelihood decoding with independent depolarizing noise. This percentage applies only to that coefficient.</p>
+<div class="inline-links"><a href="research/qldpc-980-low-noise/">View comparison and replay package ↗</a></div></article>
+<article class="item"><div class="overline">Node.js · Small binary cases</div><h3>CSS erasure-interaction graphs</h3>
+<p>Run <code>node verify.cjs</code> to check realizability and minimum dimensions for 908 binary graph and background combinations. These finite checks leave the general proof and novelty for specialist review.</p>
+<div class="inline-links"><a href="https://github.com/henryksobon300-code/my-work-henryk-sobon/tree/main/research/css-erasure-interaction">Read the argument and run the verifier ↗</a></div></article>
+<article class="item"><div class="overline">Python 3 and C++17 · Two checks</div><h3>BLR determinants for 26 families</h3>
+<p>Run the certificate generator and the separate checker for j = 3 through 28. The checker includes 4,129 finite checks. The argument covering every k ≥ j still needs mathematical review.</p>
+<div class="inline-links"><a href="https://github.com/henryksobon300-code/my-work-henryk-sobon/tree/main/research/blr-positivity-26-families">View proofs and both commands ↗</a></div></article>
+<article class="item"><div class="overline">Python 3 · File reproduction only</div><h3>Eight CHC-COMP candidate models</h3>
+<p>Generate the eight quic3 models and compare their hashes with the published files. Matching files establish reproducibility. Validation of the models with the current competition tools remains open.</p>
+<div class="inline-links"><a href="https://github.com/henryksobon300-code/my-work-henryk-sobon/blob/main/research/chc_comp_issue11/README.md">View generator and validation instructions ↗</a></div></article>
 </div>
-<p class="small"><a href="projects.html">Other reported research and evidence status ↗</a></p>
+<p class="small" id="additional"><a href="projects.html#other">Other submissions, including SciPy and SYNTCOMP ↗</a> · <a href="https://github.com/henryksobon300-code/my-work-henryk-sobon/blob/main/RESEARCH_STATUS.md">Evidence register ↗</a></p>
 </section>
 <section id="correspondence" aria-labelledby="external-title">
 <div class="kicker">Independent technical review</div>
@@ -186,8 +183,8 @@ a.skip{position:absolute;left:-9999px;top:7px;background:#253651;color:#fff;padd
 <p><a href="https://github.com/henryksobon300-code/my-work-henryk-sobon/blob/main/research/EXTERNAL_REVIEW.md">Read the public external-review record ↗</a></p>
 </section>
 <section id="catalog" aria-labelledby="catalog-title">
-<div class="kicker">Complete inventory</div><h2 id="catalog-title">Browse all research records</h2>
-<p>The front page intentionally highlights accepted work. A separate indexed record preserves all identified public issues and pull requests, including unresolved validation requests, unsuccessful submissions and experiments with narrower evidence.</p>
+<div class="kicker">Project catalogue</div><h2 id="catalog-title">Browse research records</h2>
+<p>The catalogue groups selected contributions by review status and links to the original discussions and supporting materials.</p>
 <p><a href="projects.html">Explore the projects directory and original conversations ↗</a></p>
 <p><a href="https://github.com/henryksobon300-code/my-work-henryk-sobon/blob/main/research/PUBLICATION_STATUS.md">Publication status: recorded research, pending proof packages and verification requirements ↗</a></p>
 </section>
