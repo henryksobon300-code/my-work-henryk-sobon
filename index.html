@@ -33,7 +33,7 @@ section{padding:44px 0;border-top:1px solid var(--rule)}.section-intro{max-width
 .overline{font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:#bccce1;font-weight:700}
 .small{font-size:.88rem;color:var(--subtle)}.inline-links{margin-top:12px;font-size:.93rem}
 .detail{margin:0;padding:0;list-style:none}.detail li{border-bottom:1px solid var(--rule);padding:20px 0}.detail li:last-child{border-bottom:0}.detail strong{color:var(--ink)}.detail p{margin:6px 0 0}
-.method{border-left:3px solid #86accd;padding-left:22px;max-width:860px}.workflow{padding-left:1.6rem;max-width:820px;color:var(--muted);margin:10px 0 20px}.workflow li{padding:4px 0}.workflow strong{color:var(--ink)}
+.method{border-left:3px solid #86accd;padding-left:22px;max-width:860px}
 .footer{padding:30px 0 55px;border-top:1px solid var(--rule);font-size:.85rem;color:var(--subtle)}.footer p{font-size:.85rem}
 @media(max-width:720px){.wrap{padding:0 19px}.hero{grid-template-columns:1fr;gap:22px;padding-top:45px}.hero img{grid-row:1;width:130px;aspect-ratio:4/5}.grid{grid-template-columns:1fr}.navlinks{gap:15px}section{padding:36px 0}}
 a.skip{position:absolute;left:-9999px;top:7px;background:#253651;color:#fff;padding:9px;border-radius:4px}a.skip:focus{left:7px;z-index:10}
@@ -81,7 +81,7 @@ a.skip{position:absolute;left:-9999px;top:7px;background:#253651;color:#fff;padd
 <div class="kicker">Creator of MathemaSpace · Independent research</div>
 <h1>Henryk Soboń</h1>
 <p class="strap">Quantum error correction · qLDPC codes · SAT / CHC · Formal verification</p>
-<p class="lead">MathemaSpace is my relational reasoning architecture behind the research results presented here: quantum-code proofs, formal verification, structural equivalences and scientific software fixes. These contributions are documented through accepted changes, independent checks and reproducible evidence. <a href="#framework">How MathemaSpace works</a>.</p>
+<p class="lead">MathemaSpace is my original relational reasoning architecture behind the research presented here, including quantum-code proofs, formal verification, structural equivalences and scientific software fixes. I develop the architecture, direct the research and submit results for external review. The portfolio documents accepted changes, independent checks and reproducible evidence. <a href="#framework">About MathemaSpace</a>.</p>
 <nav class="overview" aria-label="Portfolio sections">
 <a href="#contributions"><b>13</b> Accepted or confirmed research records</a>
 <a href="#impact"><b>11</b> Uses and references</a>
@@ -98,7 +98,7 @@ a.skip{position:absolute;left:-9999px;top:7px;background:#253651;color:#fff;padd
 <section id="contributions" aria-labelledby="contrib-title">
 <div class="kicker">Accepted changes and independent checks</div>
 <h2 id="contrib-title">Accepted contributions and confirmed findings</h2>
-<p class="section-intro">These 13 distinct research records comprise seven records covering eight merged pull requests authored by me, and six other externally confirmed findings or contributions incorporated upstream. Twelve link to public evidence; one (Piccolo ADD) is backed by private technical confirmation. <a href="#impact">See who used or referenced this work ↓</a></p>
+<p class="section-intro">These 13 distinct research records comprise seven records covering eight merged pull requests authored by me, and six other externally confirmed findings or contributions incorporated upstream. Twelve link to public evidence; one (Piccolo ADD) is backed by private technical confirmation. <a href="#impact">See who adopted, reused or referenced this work ↓</a></p>
 <div class="grid">
 <article class="item" id="qldpc-7903"><div class="overline">Featured · Author PR · Merged 15 December 2026</div><h3>qLDPC Challenge — structural analysis of minimum-weight CSS logical operators</h3><p>Integrated exact minimum-support enumeration, validated geometric automorphisms, logical quotient-orbit and multiplicity analysis, and cross-sector pairing. For the [[144,12,12]] code, the PR reports 1,884 minimum supports, 30 geometric orbits, 9 logical orbits and 246 distinct logical cosets per sector. Its documented verification includes 500 randomized sector comparisons, four public codes and negative controls. Mathys Rennela merged six research files into main on 15 December 2026. The project accepted the research tools and results; specialist review of the general mathematical claims continues. Related research issue #7903 was closed as completed on 12 December.</p><div class="inline-links"><a href="https://github.com/unitaryfoundation/qldpc-challenge/pull/9545">Merged PR #9545 and review ↗</a> · <a href="https://github.com/unitaryfoundation/qldpc-challenge/pull/9545/files">Six research files ↗</a> · <a href="https://github.com/unitaryfoundation/qldpc-challenge/issues/7903">Completed research issue #7903 ↗</a></div></article>
 <article class="item">
@@ -115,7 +115,7 @@ a.skip{position:absolute;left:-9999px;top:7px;background:#253651;color:#fff;padd
 <article class="item">
 <div class="overline">Featured · Author PR · Merged 23 October 2026</div>
 <h3>Exact-distance transfer in Campaign 4</h3>
-<p>Transferred exact-distance status to five records that are permutation-equivalent to an exact [[288,12,12]] reference. Explicit qubit maps, row-space comparisons and a replay verifier accompany the change.</p>
+<p>The public study audited 39 quantum-code records and grouped them into 29 equivalence classes. Exact-distance status was transferred to five records equivalent to a known [[288,12,12]] code. A project reviewer independently checked the result before the change was merged. The public contribution includes permutation certificates and a replay verifier.</p>
 <div class="inline-links"><a href="https://github.com/henryksobon300-code/my-work-henryk-sobon/blob/main/research/CASE_QCODE_CAMPAIGN4.md">Read case study ↗</a> · <a href="https://github.com/qiskit-community/qcode-discovery/pull/11">Original PR and conversation ↗</a> · <a href="https://github.com/qiskit-community/qcode-discovery/pull/11#issuecomment-6368684584">Reviewer confirmation ↗</a></div>
 </article>
 <article class="item">
@@ -163,8 +163,8 @@ a.skip{position:absolute;left:-9999px;top:7px;background:#253651;color:#fff;padd
 
 <section id="impact" aria-labelledby="impact-title">
 <div class="kicker">External use, adoption and references</div>
-<h2 id="impact-title">Who used or referenced my work?</h2>
-<p class="section-intro">Open any of the 11 entries for the date, scope and original sources. Some entries refer to work listed above.</p>
+<h2 id="impact-title">Who adopted, reused or referenced my work?</h2>
+<p class="section-intro">The 11 documented entries include four cases of reuse or corrections by other contributors, six cases of adoption by project maintainers, and one prior-art reference. Open an entry for its date, scope and original sources.</p>
 <h3>Reuse and corrections by other contributors</h3>
 <div class="uses">
 <details><summary><strong>@hirobumii</strong><span>Formalized the distance-six proof in Lean</span></summary><div class="record"><div class="overline">30 Oct 2026</div><p>@hirobumii formalized my proof for the existing [[1000,406,6]] code in Lean. He replaced parts of the search with algebraic and combinatorial arguments. The merged certificate establishes dX = dZ = 6. </p><div class="inline-links"><a href="https://github.com/unitaryfoundation/qldpc-challenge/pull/3863#issuecomment-6510333662">My proof ↗</a> · <a href="https://github.com/unitaryfoundation/qldpc-challenge/pull/4226">Certificate and credit ↗</a> · <a href="https://github.com/unitaryfoundation/qldpc-challenge/blob/b4e20c15483a58f65e97b09702f2f8a8d1a352b6/certs/1000-406-6.json">Credit in certificate ↗</a></div></div></details>
@@ -228,7 +228,6 @@ a.skip{position:absolute;left:-9999px;top:7px;background:#253651;color:#fff;padd
 <div class="kicker">Independent technical review</div>
 <h2 id="external-title">Evidence and external feedback</h2>
 <p>Click <strong>Original PR and conversation</strong> or <strong>Original issue</strong> for the actual GitHub discussion. The PR Conversation tab shows review messages and the Files changed tab shows code-level review; select a specific reviewer link when available.</p>
-<p>Private technical discussions have also informed experiments in dynamic graphs, machine equivalence and state diagnosis.</p>
 
 <p><a href="https://github.com/henryksobon300-code/my-work-henryk-sobon/blob/main/research/EXTERNAL_REVIEW.md">Read the public external-review record ↗</a></p>
 </section>
@@ -240,23 +239,10 @@ a.skip{position:absolute;left:-9999px;top:7px;background:#253651;color:#fff;padd
 </section>
 <section id="framework" aria-labelledby="framework-title">
 <div class="kicker">Research architecture</div>
-<h2 id="framework-title">MathemaSpace — relational reasoning architecture</h2>
-<p>MathemaSpace is my original architecture for computational discovery. Its dedicated modules represent problems through relationships and structural invariants, construct candidate solutions and check them computationally. An AI agent serves as the interface for operating these tools.</p>
-<h3>How the workflow works</h3>
-<ol class="workflow">
-<li><strong>Relational representation</strong> — express the problem through relationships rather than surface labels.</li>
-<li><strong>Structural invariants</strong> — identify properties and distinctions that must be preserved.</li>
-<li><strong>Admissible transformations</strong> — construct candidate solutions by transforming the representation.</li>
-<li><strong>Dedicated verification</strong> — test candidates with problem-specific computational checkers and certificates.</li>
-<li><strong>Negative controls</strong> — deliberately introduce invalid cases to test whether the checks detect errors.</li>
-</ol>
-<p>This workflow helps explain how results can be produced efficiently: structural reductions narrow the search, and verification is performed through explicit checks.</p>
-<h3>Roles in the research process</h3>
-<p>MathemaSpace and the AI agent generate and test candidate solutions. I design the architecture, direct the research process and submit evidence for review. External maintainers and specialists independently evaluate the submitted results; their decisions and the scope of each confirmation are recorded separately.</p>
-<h3>What the contributions establish</h3>
-<p>The portfolio documents exact-distance proofs for existing quantum codes, improved distance bounds, verified structural equivalences, formal safety certificates, corrected benchmark verdicts and scientific software fixes. Each record states what was established, adopted or remains under review; general mathematical novelty is recorded separately where specialist assessment is pending.</p>
-<p>The core engine is developed privately. Public evidence is available through certificates, replay packages, checkers and negative controls, alongside the original project discussions. <a href="#methods">Verification methodology and evidence standard ↓</a></p>
-<p>The long-term goal is an automated research loop that identifies problems, develops and tests solutions, and delivers evidence ready for specialist review.</p>
+<h2 id="framework-title">MathemaSpace</h2>
+<p>MathemaSpace is my original relational reasoning architecture for computational research. A large language model (GPT) acts as a natural-language agent for operating the research tools.</p>
+<p>The core engine is developed privately. The public evidence consists of research results, certificates, replay packages and original project discussions. <a href="#methods">Verification and reproducibility ↓</a></p>
+<p>My development goal is an automated research process that delivers results and supporting evidence for specialist review.</p>
 </section>
 <section id="methods" aria-labelledby="methods-title">
 <div class="kicker">Experimental research</div>

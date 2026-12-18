@@ -4,9 +4,9 @@
 
 **Quantum error correction · qLDPC codes · formal verification · reproducible computational research**
 
-MathemaSpace is my relational reasoning architecture behind the research results presented here, including quantum-code proofs, formal verification, structural equivalences and scientific software fixes. Dedicated modules construct and check candidate solutions; an AI agent serves as the interface for operating these tools. I design the architecture, direct the research and submit the evidence for external review.
+MathemaSpace is my relational reasoning architecture behind the research results presented here, including quantum-code proofs, formal verification, structural equivalences and scientific software fixes. GPT acts as a natural-language agent for operating the research tools. I develop the architecture, direct the research and submit the evidence for external review. The core engine is developed privately.
 
-The portfolio links to accepted contributions, external uses, reproducible experiments and pending research. [MathemaSpace research architecture and verification methodology](https://henryksobon300-code.github.io/my-work-henryk-sobon/#framework).
+The portfolio links to accepted contributions, external uses, reproducible experiments and pending research. [About MathemaSpace and its public research evidence](https://henryksobon300-code.github.io/my-work-henryk-sobon/#framework).
 
 [Research website](https://henryksobon300-code.github.io/my-work-henryk-sobon/) · [Uses and references](https://henryksobon300-code.github.io/my-work-henryk-sobon/#impact) · **[Website projects & public discussions](https://henryksobon300-code.github.io/my-work-henryk-sobon/projects.html)** · [Full GitHub source register](research/RESULTS_INDEX.md) · **[Publication status and missing proof packages](research/PUBLICATION_STATUS.md)** · [Evidence and status register](RESEARCH_STATUS.md) · [Experimental research catalogue](research/EXPERIMENTAL_RESEARCH_INDEX.md) · [External review record](research/EXTERNAL_REVIEW.md) · [Evidence and presentation standard](research/PORTFOLIO_REVIEW_STANDARD.md)
 
