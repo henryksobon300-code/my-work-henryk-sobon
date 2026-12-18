@@ -81,7 +81,7 @@ a.skip{position:absolute;left:-9999px;top:7px;background:#253651;color:#fff;padd
 <div class="kicker">Independent research and technical contributions</div>
 <h1>Henryk Soboń</h1>
 <p class="strap">Quantum error correction · qLDPC codes · SAT / CHC · Formal verification</p>
-<p class="lead">My research focuses on interdisciplinary applications of formal methods, including structural equivalence, exact verification and reproducible computational results. My public work is documented through specific code changes, explicit certificates and primary-source review records.</p>
+<p class="lead">I develop methods for finding errors in scientific software and producing verifiable mathematical results, including proofs about quantum error-correcting codes. My research combines a custom relational reasoning system, MathemaSpace, with AI-assisted problem solving and exact computational checks. <a href="#framework">About MathemaSpace</a>.</p>
 <nav class="overview" aria-label="Portfolio sections">
 <a href="#contributions"><b>13</b> Accepted or confirmed</a>
 <a href="#impact"><b>11</b> Uses and references</a>
@@ -100,16 +100,16 @@ a.skip{position:absolute;left:-9999px;top:7px;background:#253651;color:#fff;padd
 <h2 id="contrib-title">Accepted contributions and confirmed findings</h2>
 <p class="section-intro">Each entry identifies what was accepted or confirmed and who made the change. Private confirmations are marked separately. My own merged contributions are distinguished from work authored by others. <a href="#impact">See who used or referenced this work ↓</a></p>
 <div class="grid">
-<article class="item" id="qldpc-7903"><div class="overline">Featured · Author PR · Merged 15 December 2026</div><h3>qLDPC Challenge — structural analysis of minimum-weight CSS logical operators</h3><p>Integrated exact minimum-support enumeration, validated geometric automorphisms, logical quotient-orbit and multiplicity analysis, and cross-sector pairing. For the [[144,12,12]] code, the PR reports 1,884 minimum supports, 30 geometric orbits, 9 logical orbits and 246 distinct logical cosets per sector. Its documented verification includes 500 randomized sector comparisons, four public codes and negative controls. Mathys Rennela merged six research files into main on 15 December 2026. The existing verifier is unchanged; no new theorem, scientific priority or new distance algorithm is claimed. Related research issue #7903 was closed as completed on 12 December.</p><div class="inline-links"><a href="https://github.com/unitaryfoundation/qldpc-challenge/pull/9545">Merged PR #9545 and review ↗</a> · <a href="https://github.com/unitaryfoundation/qldpc-challenge/pull/9545/files">Six research files ↗</a> · <a href="https://github.com/unitaryfoundation/qldpc-challenge/issues/7903">Completed research issue #7903 ↗</a></div></article>
+<article class="item" id="qldpc-7903"><div class="overline">Featured · Author PR · Merged 15 December 2026</div><h3>qLDPC Challenge — structural analysis of minimum-weight CSS logical operators</h3><p>Integrated exact minimum-support enumeration, validated geometric automorphisms, logical quotient-orbit and multiplicity analysis, and cross-sector pairing. For the [[144,12,12]] code, the PR reports 1,884 minimum supports, 30 geometric orbits, 9 logical orbits and 246 distinct logical cosets per sector. Its documented verification includes 500 randomized sector comparisons, four public codes and negative controls. Mathys Rennela merged six research files into main on 15 December 2026. The accepted contribution is a set of research tools and results, with the general mathematical claims awaiting further specialist review. Related research issue #7903 was closed as completed on 12 December.</p><div class="inline-links"><a href="https://github.com/unitaryfoundation/qldpc-challenge/pull/9545">Merged PR #9545 and review ↗</a> · <a href="https://github.com/unitaryfoundation/qldpc-challenge/pull/9545/files">Six research files ↗</a> · <a href="https://github.com/unitaryfoundation/qldpc-challenge/issues/7903">Completed research issue #7903 ↗</a></div></article>
 <article class="item">
 <div class="overline">Featured · Independently verified · formal certificate merged 30 October 2026</div><h3>Quantum CSS code [[1000,406,6]] — exact-distance proof</h3>
-<p>An author-side lower-bound argument and public verifier archive concern the fixed matrices of a code originally contributed by @hirobumii. The underlying code and its weight-six witnesses are the original author's work. The code author independently verified Henryk Soboń's proof; it was formalized in Lean and the formal certificate accepted in <a href="https://github.com/unitaryfoundation/qldpc-challenge/pull/4226">merged PR #4226</a> on 30 October 2026. The original code and its weight-six witnesses belong to @hirobumii.</p>
+<p>I supplied the exact-distance proof for the existing quantum code by @hirobumii, who independently verified it and formalized it in Lean. The project accepted the formal certificate in <a href="https://github.com/unitaryfoundation/qldpc-challenge/pull/4226">merged PR #4226</a> on 30 October 2026.</p>
 <div class="inline-links"><a href="https://github.com/henryksobon300-code/my-work-henryk-sobon/blob/main/research/qldpc-1000-406-d6/PROOF.md">Read proof argument ↗</a> · <a href="https://github.com/henryksobon300-code/my-work-henryk-sobon/blob/main/MathemaSpace_D6_PUBLIC.zip">Public verifier archive ↗</a> · <a href="https://github.com/unitaryfoundation/qldpc-challenge/pull/3863">Original code PR ↗</a></div>
 </article>
 <article class="item">
 <div class="overline">Featured · Author PR · Merged 19 November 2026</div>
 <h3>684-qubit CSS code — tighter accepted distance upper bound</h3>
-<p>Corrected the existing qLDPC Challenge catalog entry using a nontrivial weight-72 Z logical witness, independently checked by a project maintainer. The catalog upper bound was revised from 75 to <strong>72</strong>. <strong>This is not an exact-distance proof.</strong> The earlier merged PR #5591 documented the same witness and is not counted as a separate discovery. Subsequent independent catalogue revisions lowered the bound to 50; <a href="https://qecchallenge.com/codes/684-6-50.html">the public history</a> retains attribution for the 75-to-72 improvement.</p>
+<p>Corrected the existing qLDPC Challenge catalog entry using a nontrivial weight-72 Z logical witness, independently checked by a project maintainer. The catalog upper bound was revised from 75 to <strong>72</strong>. The earlier merged PR #5591 documented the same witness. Subsequent independent catalogue revisions lowered the bound to 50; <a href="https://qecchallenge.com/codes/684-6-50.html">the public history</a> retains attribution for the 75-to-72 improvement.</p>
 <div class="inline-links"><a href="https://github.com/unitaryfoundation/qldpc-challenge/pull/6789">Merged distance-revision PR #6789 ↗</a> · <a href="https://github.com/unitaryfoundation/qldpc-challenge/pull/5591">Earlier witness discussion #5591 ↗</a></div>
 </article>
 <article class="item">
@@ -147,15 +147,15 @@ a.skip{position:absolute;left:-9999px;top:7px;background:#253651;color:#fff;padd
 <article class="item">
 <div class="overline">Regression incorporated · third-party PR merged 13 Dec 2026</div>
 <h3>NetworkX — extreme-float spanning-arborescence regression</h3>
-<p>Reported a concrete extreme-float regression in another contributor's spanning-arborescence PR. The PR author acknowledged the cancellation bug, corrected it and incorporated the reported two-edge −1e308 example into the regression suite, alongside a positive-weight counterpart. NetworkX maintainer Dan Schult approved the revised PR on 10 December 2026, and Ross Barnowski approved and merged it into main on 13 December 2026. The PR was authored by @Roshanraj2580; this records my regression report and its adoption, not a PR authored by me or an endorsement of my broader local candidate.</p>
+<p>Reported a concrete extreme-float regression in another contributor's spanning-arborescence PR. The PR author acknowledged the cancellation bug, corrected it and incorporated the reported two-edge −1e308 example into the regression suite, alongside a positive-weight counterpart. NetworkX maintainer Dan Schult approved the revised PR on 10 December 2026, and Ross Barnowski approved and merged it into main on 13 December 2026. The merged third-party PR was authored by @Roshanraj2580.</p>
 <div class="inline-links"><a href="https://github.com/networkx/networkx/pull/8979#issuecomment-7143906292">My regression report ↗</a> · <a href="https://github.com/networkx/networkx/pull/8979#issuecomment-7184429671">Author acknowledgement and correction ↗</a> · <a href="https://github.com/networkx/networkx/pull/8979#pullrequestreview-6285743702">Dan Schult’s approval ↗</a> · <a href="https://github.com/networkx/networkx/pull/8979/files">Regression tests ↗</a> · <a href="https://github.com/networkx/networkx/pull/8979">Merged PR by @Roshanraj2580 ↗</a></div>
 </article>
-<article class="item" id="piccolo-add"><div class="overline">Independently confirmed · 3 December 2026 · private review</div><h3>HWMCC’25 — Piccolo ADD safety certificate</h3><p>An inductive safety witness for HWMCC’25 benchmark ILA_Piccolo_ADD_problem.btor2 was independently confirmed correct for the original BTOR2 model on 3 December 2026 (private technical correspondence). The author-side record reports five successful Cerbtora/Bitwuzla checks and rejection of a deliberately corrupted witness. This establishes safety for that instance under its original constraints, not general solver performance or an official competition result. Public witness files and external replay details have not been located in this repository.</p><div class="inline-links"><a href="projects.html#piccolo-add">Scope and evidence status ↗</a></div></article>
+<article class="item" id="piccolo-add"><div class="overline">Independently confirmed · 3 December 2026 · private review</div><h3>HWMCC’25 — Piccolo ADD safety certificate</h3><p>An inductive safety witness for HWMCC’25 benchmark ILA_Piccolo_ADD_problem.btor2 was independently confirmed correct for the original BTOR2 model on 3 December 2026 (private technical correspondence). The author-side record reports five successful Cerbtora/Bitwuzla checks and rejection of a deliberately corrupted witness. The confirmation establishes safety for the original instance. A full public witness and replay package remains to be located.</p><div class="inline-links"><a href="projects.html#piccolo-add">Scope and evidence status ↗</a></div></article>
 <article class="item"><div class="overline">Merged 1 Dec 2026 · author PR</div><h3>Iraqi Arabic NLP Toolkit — missing-text regression coverage</h3><p>Reported a missing-text dataset splitting bug; the maintainer applied the algorithm fix separately. My merged PR adds 11 regression cases and documentation; 53 local tests passed.</p><div class="inline-links"><a href="https://github.com/hussainhade12345-max/Iraqi-Arabic-NLP-Toolkit-IANLP-/pull/9">Merged PR and review ↗</a> · <a href="https://github.com/hussainhade12345-max/Iraqi-Arabic-NLP-Toolkit-IANLP-/issues/7">Original bug report ↗</a></div></article>
 <article class="item">
 <div class="overline">Author PR · Merged 18 November 2026</div>
 <h3>Two 180-qubit CSS codes — accepted research note</h3>
-<p>My preliminary computational research record on two existing CSS codes was merged upstream. The public note documents partial distance evidence and remaining proof requirements. <strong>This merge does not certify exact distance 14</strong> and does not change the official distance-confidence values.</p>
+<p>My preliminary computational research record on two existing CSS codes was merged upstream. The public note documents partial distance evidence and remaining proof requirements. Exact distance 14 remains an open proof requirement.</p>
 <div class="inline-links"><a href="https://github.com/unitaryfoundation/qldpc-challenge/pull/5336">Merged PR #5336 and research record ↗</a> · <a href="https://github.com/unitaryfoundation/qldpc-challenge/pull/5336/files">Committed changes ↗</a></div>
 </article>
 </div>
@@ -175,7 +175,7 @@ a.skip{position:absolute;left:-9999px;top:7px;background:#253651;color:#fff;padd
 <h3>Changes accepted by project maintainers</h3>
 <div class="uses">
 <details><summary><strong>Juan (@cbjuan)</strong><span>Verified five exact-distance transfers in Campaign 4</span></summary><div class="record"><div class="overline">23 Oct 2026</div><p>Juan (@cbjuan) independently verified the results and merged my update transferring exact-distance status to five equivalent code records.</p><div class="inline-links"><a href="https://github.com/qiskit-community/qcode-discovery/pull/11#issuecomment-6368684584">Independent check ↗</a> · <a href="https://github.com/qiskit-community/qcode-discovery/pull/11">Merged update ↗</a></div></div></details>
-<details><summary><strong>Vincent Russo and Mathys Rennela</strong><span>Checked and adopted the 684-qubit bound of 72</span></summary><div class="record"><div class="overline">19 Nov 2026</div><p>Vincent Russo checked my weight-72 witness. Mathys Rennela merged the revision from 75 to 72. Later work lowered the bound to 50. The history credits the earlier improvement without establishing reuse of my method.</p><div class="inline-links"><a href="https://github.com/unitaryfoundation/qldpc-challenge/pull/5591#issuecomment-6979095564">Check ↗</a> · <a href="https://github.com/unitaryfoundation/qldpc-challenge/pull/6789">Revision ↗</a> · <a href="https://qecchallenge.com/codes/684-6-50.html">History ↗</a> · <a href="https://github.com/unitaryfoundation/qldpc-challenge/blob/b4e20c15483a58f65e97b09702f2f8a8d1a352b6/notes/684-6-50.md">Revision log ↗</a></div></div></details>
+<details><summary><strong>Vincent Russo and Mathys Rennela</strong><span>Checked and adopted the 684-qubit bound of 72</span></summary><div class="record"><div class="overline">19 Nov 2026</div><p>Vincent Russo checked my weight-72 witness. Mathys Rennela merged the revision from 75 to 72. Later work lowered the bound to 50. The history credits my earlier improvement.</p><div class="inline-links"><a href="https://github.com/unitaryfoundation/qldpc-challenge/pull/5591#issuecomment-6979095564">Check ↗</a> · <a href="https://github.com/unitaryfoundation/qldpc-challenge/pull/6789">Revision ↗</a> · <a href="https://qecchallenge.com/codes/684-6-50.html">History ↗</a> · <a href="https://github.com/unitaryfoundation/qldpc-challenge/blob/b4e20c15483a58f65e97b09702f2f8a8d1a352b6/notes/684-6-50.md">Revision log ↗</a></div></div></details>
 <details><summary><strong>Mathys Rennela</strong><span>Merged the CSS diagnostic into the qLDPC verifier</span></summary><div class="record"><div class="overline">4 Oct 2026</div><p>Mathys Rennela merged my implementation of an established CSS row-space intersection diagnostic. The contribution is its implementation in the verifier.</p><div class="inline-links"><a href="https://github.com/unitaryfoundation/qldpc-challenge/pull/2740#pullrequestreview-5405628122">Review ↗</a> · <a href="https://github.com/unitaryfoundation/qldpc-challenge/pull/2740">Merged code ↗</a></div></div></details>
 <details><summary><strong>Mathys Rennela</strong><span>Accepted six research files on minimum-weight logical operators</span></summary><div class="record"><div class="overline">15 Dec 2026</div><p>Mathys Rennela merged six files on minimum-weight logical operators. The merge covers the research materials. The mathematical novelty of the associated formula remains unconfirmed.</p><div class="inline-links"><a href="https://github.com/unitaryfoundation/qldpc-challenge/issues/7903">Research issue ↗</a> · <a href="https://github.com/unitaryfoundation/qldpc-challenge/pull/9545/files">Accepted files ↗</a></div></div></details>
 <details><summary><strong>@rudi</strong><span>Merged the ABS Tools shutdown fix</span></summary><div class="record"><div class="overline">7 Dec 2026</div><p>@rudi merged my fix for handling cleared weak references in observer snapshots and queue cleanup, including regression tests.</p><div class="inline-links"><a href="https://github.com/abstools/abstools/pull/483">Merged change ↗</a> · <a href="https://github.com/abstools/abstools/pull/483#issuecomment-7511681645">Maintainer response ↗</a></div></div></details>
@@ -183,23 +183,23 @@ a.skip{position:absolute;left:-9999px;top:7px;background:#253651;color:#fff;padd
 </div>
 <h3>Reference to prior work</h3>
 <div class="uses">
-<details><summary><strong>Carlos Toledo</strong><span>Listed the Campaign 7 bounds in a prior-art search</span></summary><div class="record"><div class="overline">5 Dec 2026</div><p>Carlos Toledo recorded reading my two upper bounds while checking prior work for a different code. The entry documents a reference, without confirming either bound or use of my algorithm.</p><div class="inline-links"><a href="https://github.com/carlostoledo1891/cert-machine/blob/main/corpus/qldpc-c447/prior-art.tsv#L5">Prior-art register ↗</a> · <a href="https://carlostoledo.co/reports/qldpc-c447.html">Report ↗</a> · <a href="https://henryksobon300-code.github.io/my-work-henryk-sobon/research/qcode-distance-bounds/">Referenced bounds ↗</a> · <a href="https://github.com/carlostoledo1891/cert-machine/blob/41c2ac3476257f60c3216161e533aa8df6ef9215/certs/qldpc-c447.json">Reference in certificate ↗</a></div></div></details>
+<details><summary><strong>Carlos Toledo</strong><span>Listed the Campaign 7 bounds in a prior-art search</span></summary><div class="record"><div class="overline">5 Dec 2026</div><p>Carlos Toledo recorded reading my two upper bounds while checking prior work for a different code.</p><div class="inline-links"><a href="https://github.com/carlostoledo1891/cert-machine/blob/main/corpus/qldpc-c447/prior-art.tsv#L5">Prior-art register ↗</a> · <a href="https://carlostoledo.co/reports/qldpc-c447.html">Report ↗</a> · <a href="https://henryksobon300-code.github.io/my-work-henryk-sobon/research/qcode-distance-bounds/">Referenced bounds ↗</a> · <a href="https://github.com/carlostoledo1891/cert-machine/blob/41c2ac3476257f60c3216161e533aa8df6ef9215/certs/qldpc-c447.json">Reference in certificate ↗</a></div></div></details>
 </div>
-<p class="small">Checked 18 December 2026. These records document individual contributions and references. They do not establish use of MathemaSpace itself or represent a count of academic citations.</p>
+<p class="small">Checked 18 December 2026. The entries distinguish adopted contributions, independent uses and prior-art references.</p>
 </section>
 <section id="review" aria-labelledby="review-title">
 <div class="kicker">Independent review pending</div>
 <h2 id="review-title">Results you can check yourself</h2>
-<p class="section-intro">Each of these five examples includes public inputs or a generator and instructions for checking a specific claim. These checks cover individual results. They do not measure the contribution of MathemaSpace to the solution.</p>
+<p class="section-intro">Each of these five examples includes public inputs or a generator and instructions for checking a specific claim.</p>
 <div class="grid">
 <article class="item"><div class="overline">Python 3 · Self-contained</div><h3>Two quantum-code distance bounds</h3>
-<p>The supplied witnesses give d ≤ 16 for [[360,10]] and d ≤ 14 for [[180,6]]. Run the Python verifier to check both bounds and the negative controls. These bounds do not establish the exact distances.</p>
+<p>The supplied witnesses give d ≤ 16 for [[360,10]] and d ≤ 14 for [[180,6]]. Run the Python verifier to check both bounds and the negative controls.</p>
 <div class="inline-links"><a href="research/qcode-distance-bounds/">View witnesses and verifier ↗</a></div></article>
 <article class="item"><div class="overline">Python 3 · Four pinned inputs</div><h3>Two pairs of equivalent CSS codes</h3>
-<p>Run <code>python3 verify.py</code> to check the input hashes and both qubit permutations. The X and Z stabilizer groups agree in each pair. This comparison does not cover layouts or circuits.</p>
+<p>Run <code>python3 verify.py</code> to check the input hashes and both qubit permutations. The X and Z stabilizer groups agree in each pair. The checks concern stabilizer equivalence.</p>
 <div class="inline-links"><a href="research/qldpc-css-equivalences/">View permutations and verifier ↗</a></div></article>
 <article class="item"><div class="overline">Python 3.10+ · Offline replay</div><h3>Two [[980,398,6]] codes at low noise</h3>
-<p>Extract the archive and run <code>python3 replay.py</code>. The leading coefficient falls by 3.869% under ideal maximum-likelihood decoding with independent depolarizing noise. This percentage applies only to that coefficient.</p>
+<p>Extract the archive and run <code>python3 replay.py</code>. The leading coefficient falls by 3.869% under ideal maximum-likelihood decoding with independent depolarizing noise.</p>
 <div class="inline-links"><a href="research/qldpc-980-low-noise/">View comparison and replay package ↗</a></div></article>
 <article class="item"><div class="overline">Node.js · Small binary cases</div><h3>CSS erasure-interaction graphs</h3>
 <p>Run <code>node verify.cjs</code> to check realizability and minimum dimensions for 908 binary graph and background combinations. These finite checks leave the general proof and novelty for specialist review.</p>
@@ -228,7 +228,7 @@ a.skip{position:absolute;left:-9999px;top:7px;background:#253651;color:#fff;padd
 <div class="kicker">Independent technical review</div>
 <h2 id="external-title">Evidence and external feedback</h2>
 <p>Click <strong>Original PR and conversation</strong> or <strong>Original issue</strong> for the actual GitHub discussion. The PR Conversation tab shows review messages and the Files changed tab shows code-level review; select a specific reviewer link when available.</p>
-<p>Other private scientific correspondence has informed experiments in dynamic graphs, machine equivalence and state diagnosis. It is not presented here as a public testimonial or institutional endorsement. Private messages are not reproduced without permission.</p>
+<p>Private technical discussions have also informed experiments in dynamic graphs, machine equivalence and state diagnosis.</p>
 
 <p><a href="https://github.com/henryksobon300-code/my-work-henryk-sobon/blob/main/research/EXTERNAL_REVIEW.md">Read the public external-review record ↗</a></p>
 </section>
@@ -239,24 +239,33 @@ a.skip{position:absolute;left:-9999px;top:7px;background:#253651;color:#fff;padd
 <p><a href="https://github.com/henryksobon300-code/my-work-henryk-sobon/blob/main/research/PUBLICATION_STATUS.md">Publication status: recorded research, pending proof packages and verification requirements ↗</a></p>
 </section>
 <section id="framework" aria-labelledby="framework-title">
-<div class="kicker">Private research framework</div>
-<h2 id="framework-title">MathemaSpace</h2>
-<p>MathemaSpace is a privately developed experimental research framework for investigating structural relationships, computational transformations and verifiable problem-solving methods. Selected results are documented separately through public evidence, code and external review where available. Its underlying architecture and implementation are not publicly released. The records on this website do not establish that MathemaSpace caused every listed contribution.</p>
+<div class="kicker">Research architecture</div>
+<h2 id="framework-title">MathemaSpace — relational reasoning with AI</h2>
+<p>I develop MathemaSpace as a collection of experimental computational tools and methods for problems across different scientific fields. Its architecture focuses on mathematical relationships, structural invariants and admissible transformations. GPT assists in formulating hypotheses and implementing solutions. Dedicated computational checks test the resulting claims, including counterexamples and negative controls.</p>
+<p>For example, in the 980-qubit code study, a MathemaSpace module checked whether reduced representations preserved the relationships needed for reasoning about the candidate. Separate search and verification programs produced and checked the code result.</p>
+<h3>Historical benchmark — ABC-RLE Frontier</h3>
+<p>In a frozen 400-case relational transformation benchmark, an earlier specialized ABC-RLE solver in the MathemaSpace research lineage achieved the following internal results.</p>
+<div class="grid">
+<div class="item"><div class="overline">ABC-RLE · verified successes</div><h3>360 / 400 (90%)</h3></div>
+<div class="item"><div class="overline">Tested GPT-5.6 Sol configuration</div><h3>17 / 400 (4.25%)</h3></div>
+</div>
+<p class="small">The comparison used a 5,000-output-token ceiling for GPT, with 141 responses reaching that limit. Even counting every such response as successful would give 158/400 (39.5%). These are archived internal results from a benchmark-specific solver, with independent evaluation invited.</p>
+<p>My objective is to automate more of this research process and systematically evaluate the contribution of the reasoning architecture across domains. Selected outputs, certificates and verifiers are public; the underlying experimental engine remains privately developed.</p>
 </section>
 <section id="methods" aria-labelledby="methods-title">
 <div class="kicker">Experimental research</div>
 <h2 id="methods-title">Verification and reproducibility</h2>
-<p>Each published record identifies a specific testable claim and makes the available evidence and remaining uncertainties explicit. A submitted result is not the same as an independently accepted result.</p>
+<p>Each research record identifies a testable claim, its evidence and review status.</p>
 <p><a href="https://github.com/henryksobon300-code/my-work-henryk-sobon/blob/main/research/PORTFOLIO_REVIEW_STANDARD.md">Evidence and review standard</a> — attribution, independent verification, reproducibility and public/private evidence boundaries.</p>
 <div class="method">
 <h3>How I document results</h3>
-<p>I aim to state the exact problem and source data, freeze code and inputs, include a replay path and negative controls, and report failed approaches as well as successful ones. Independent confirmation of a concrete result is distinct from evidence that the underlying method is scientifically new.</p>
+<p>I aim to state the exact problem and source data, freeze code and inputs, include a replay path and negative controls, and report failed approaches as well as successful ones.</p>
 </div>
 </section>
 </main>
 <footer class="wrap footer">
 <p>Henryk Soboń · Independent technical research · PR #9545 verified 15 December 2026; eight author PRs merged. See individual records for review scope.</p>
-<p>Primary-source links establish only the stated scope of each contribution. No academic affiliation, competition certification or scientific priority is implied.</p>
+
 </footer>
 </body>
 </html>

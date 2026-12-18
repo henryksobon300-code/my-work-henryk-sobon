@@ -4,9 +4,9 @@
 
 **Quantum error correction · qLDPC codes · formal verification · reproducible computational research**
 
-Independent researcher focused on interdisciplinary applications of formal methods, including exact structural checks, program and graph representations, SAT/CHC benchmarks and machine-checkable certificates.
+I develop methods for finding errors in scientific software and producing verifiable mathematical results, including proofs about quantum error-correcting codes. My research combines a custom relational reasoning system, MathemaSpace, with AI-assisted problem solving and exact computational checks.
 
-I try to make each public claim inspectable: a specific problem, evidence, a verifier where possible, the external review status, and the limits of the result. These are technical contributions and research experiments, not a claim of formal academic affiliation or a comprehensive new theory.
+The portfolio links to accepted contributions, external uses, reproducible experiments and pending research. [MathemaSpace research architecture and historical benchmark](https://henryksobon300-code.github.io/my-work-henryk-sobon/#framework).
 
 [Research website](https://henryksobon300-code.github.io/my-work-henryk-sobon/) · [Uses and references](https://henryksobon300-code.github.io/my-work-henryk-sobon/#impact) · **[Website projects & public discussions](https://henryksobon300-code.github.io/my-work-henryk-sobon/projects.html)** · [Full GitHub source register](research/RESULTS_INDEX.md) · **[Publication status and missing proof packages](research/PUBLICATION_STATUS.md)** · [Evidence and status register](RESEARCH_STATUS.md) · [Experimental research catalogue](research/EXPERIMENTAL_RESEARCH_INDEX.md) · [External review record](research/EXTERNAL_REVIEW.md) · [Evidence and presentation standard](research/PORTFOLIO_REVIEW_STANDARD.md)
 
