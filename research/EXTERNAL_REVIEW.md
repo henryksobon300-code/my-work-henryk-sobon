@@ -1,6 +1,6 @@
 # External review — public record and claim boundaries
 
-**Selected review records updated: 10 December 2026** · [Research results index](RESULTS_INDEX.md)
+**Selected review records updated 18 December 2026** · [Research results index](RESULTS_INDEX.md)
 
 This page records review that a visitor can independently inspect in **public primary sources**. Private correspondence is indexed separately and is **not posted or quoted without permission**. Technical correspondence is not equivalent to formal peer review.
 
@@ -57,12 +57,27 @@ Reported a concrete extreme-float regression in another contributor's spanning-a
 
 ## External references and documented downstream use
 
-- **Formal reuse:** [merged Lean certificate #4226](https://github.com/unitaryfoundation/qldpc-challenge/pull/4226) explicitly credits the supplied exact-distance proof.
-- **Catalogue history:** the [QEC Challenge entry with subsequent revisions](https://qecchallenge.com/codes/684-6-50.html) retains attribution for the historical 75-to-72 bound improvement. Later contributors lowered the bound to 50; their method reuse is not established.
-- **Prior-art reference:** Carlos Toledo's [6 December report](https://carlostoledo.co/reports/qldpc-c447.html) records reading the published Campaign 7 bounds in its prior-art search. His report concerns a different code, not a demonstrated adoption of the method.
-- **Test reuse:** the NetworkX PR author incorporated the reported example into the regression suite; maintainer approval and merge of the revised third-party PR are linked above, not a personal endorsement.
+Selected public records checked on 18 December 2026. Each date refers to the external action. These records document individual contributions and references. They do not establish use of the private MathemaSpace engine or constitute a scholarly citation count.
 
-These records are distinct from peer-reviewed citations, general endorsements and evidence that someone used the private MathemaSpace engine.
+### Reuse and corrections by other contributors
+
+- **Lean formalization** · 30 Oct 2026 — @hirobumii formalized my proof for the existing [[1000,406,6]] code in Lean. The merged certificate establishes dX = dZ = 6. The code construction and formalization are his work. [My proof](https://github.com/unitaryfoundation/qldpc-challenge/pull/3863#issuecomment-6510333662) · [Certificate and credit](https://github.com/unitaryfoundation/qldpc-challenge/pull/4226)
+- **NetworkX regression test** · 13 Dec 2026 — @Roshanraj2580 incorporated my two-edge example with weights of −1e308 into the spanning-arborescence tests and fixed the cancellation error. @rossbar merged the revised PR. [Report](https://github.com/networkx/networkx/pull/8979#issuecomment-7143906292) · [Author response](https://github.com/networkx/networkx/pull/8979#issuecomment-7184429671) · [Tests](https://github.com/networkx/networkx/pull/8979/files)
+- **Four duplicate qLDPC entries** · 3 Oct 2026 — Vincent Russo used the four equivalences in my report to remove duplicate catalogue entries in his own PR. Mathys Rennela merged the correction. [Report](https://github.com/unitaryfoundation/qldpc-challenge/issues/2643) · [Correction](https://github.com/unitaryfoundation/qldpc-challenge/pull/2702)
+- **Two Binary CHC verdicts** · 12 Oct 2026 — Aaron Bembenek updated demo/06 at O0 and O2 from unknown to UNSAT after independent replay. The project README links to my report. [Report](https://github.com/aaronbembenek/binary-chc-problems/issues/1) · [Verdict changes](https://github.com/aaronbembenek/binary-chc-problems/commit/eb11112bbad26321e493acb1d637902493521f40) · [README](https://github.com/aaronbembenek/binary-chc-problems#readme)
+
+### Changes accepted by project maintainers
+
+- **Campaign 4 catalogue** · 23 Oct 2026 — Juan (@cbjuan) independently verified the results and merged my update transferring exact-distance status to five equivalent code records. [Independent check](https://github.com/qiskit-community/qcode-discovery/pull/11#issuecomment-6368684584) · [Merged update](https://github.com/qiskit-community/qcode-discovery/pull/11)
+- **684-qubit upper bound** · 19 Nov 2026 — Vincent Russo checked my weight-72 witness. Mathys Rennela merged the revision from 75 to 72. Later work lowered the bound to 50. The history credits the earlier improvement without establishing reuse of my method. [Check](https://github.com/unitaryfoundation/qldpc-challenge/pull/5591#issuecomment-6979095564) · [Revision](https://github.com/unitaryfoundation/qldpc-challenge/pull/6789) · [History](https://qecchallenge.com/codes/684-6-50.html)
+- **qLDPC verifier** · 4 Oct 2026 — Mathys Rennela merged my implementation of an established CSS row-space intersection diagnostic. The contribution is its implementation in the verifier. [Review](https://github.com/unitaryfoundation/qldpc-challenge/pull/2740#pullrequestreview-5405628122) · [Merged code](https://github.com/unitaryfoundation/qldpc-challenge/pull/2740)
+- **qLDPC research record** · 15 Dec 2026 — Mathys Rennela merged six files on minimum-weight logical operators. The merge covers the research materials. The mathematical novelty of the associated formula remains unconfirmed. [Research issue](https://github.com/unitaryfoundation/qldpc-challenge/issues/7903) · [Accepted files](https://github.com/unitaryfoundation/qldpc-challenge/pull/9545/files)
+- **ABS Tools shutdown fix** · 7 Dec 2026 — @rudi merged my fix for handling cleared weak references in observer snapshots and queue cleanup, including regression tests. [Merged change](https://github.com/abstools/abstools/pull/483) · [Maintainer response](https://github.com/abstools/abstools/pull/483#issuecomment-7511681645)
+- **Iraqi Arabic NLP Toolkit** · 1 Dec 2026 — @hussainhade12345-max requested and merged my 11 regression cases and documentation for missing text. The maintainer handled the algorithm fix separately. [Request](https://github.com/hussainhade12345-max/Iraqi-Arabic-NLP-Toolkit-IANLP-/issues/7#issuecomment-7244649692) · [Tests and documentation](https://github.com/hussainhade12345-max/Iraqi-Arabic-NLP-Toolkit-IANLP-/pull/9)
+
+### Reference to prior work
+
+- **Carlos Toledo · Campaign 7** · 5 Dec 2026 — Carlos Toledo recorded reading my two upper bounds while checking prior work for a different code. The entry documents a reference, without confirming either bound or use of my algorithm. [Prior-art register](https://github.com/carlostoledo1891/cert-machine/blob/main/corpus/qldpc-c447/prior-art.tsv#L5) · [Report](https://carlostoledo.co/reports/qldpc-c447.html) · [Referenced bounds](https://henryksobon300-code.github.io/my-work-henryk-sobon/research/qcode-distance-bounds/)
 
 ## Other expert conversations — restricted to private records
 
