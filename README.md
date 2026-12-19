@@ -86,6 +86,11 @@ The portfolio links to accepted contributions, external uses, reproducible exper
 - Vincent Russo independently verified the four matches and [credited me in his research note](https://github.com/unitaryfoundation/qldpc-challenge/blob/e1d62e3c600ab39c5c34e4f64d95e3fcc43898e7/fieldnotes/2026-10-03-four-duplicate-pairs-by-permutation.md). He documented the “One code, one entry” rule and added a [checker and tests in PR #2701](https://github.com/unitaryfoundation/qldpc-challenge/pull/2701).
 - Russo’s [PR #2702](https://github.com/unitaryfoundation/qldpc-challenge/pull/2702) removed four duplicates. The project merged both of his changes on 3 October 2026. [Read case study](research/CASE_QEC_FOUR_CLUSTERS.md) · [Use in the project](https://henryksobon300-code.github.io/my-work-henryk-sobon/#vincent-russo).
 
+### Two further duplicate CSS catalogue pairs
+
+- [My issue #5592](https://github.com/unitaryfoundation/qldpc-challenge/issues/5592) supplied explicit qubit permutations for the [[10,2,3]] and [[12,2,4]] pairs. Both X and Z stabilizer row spaces matched.
+- **Adopted 19 November 2026** — Mathys Rennela's [merged PR #6296](https://github.com/unitaryfoundation/qldpc-challenge/pull/6296) recorded the two permutations in the project audit and removed the redundant entries. [Pinned inputs and standalone replay](research/qldpc-css-equivalences/). This is a maintainer-authored correction using my reported results, not an additional author PR.
+
 ### Two bit-vector CHC benchmark verdicts
 
 - [My issue #1](https://github.com/aaronbembenek/binary-chc-problems/issues/1) supplied exact UNSAT certificates for `demo/06` O0 and O2 with an independent checker and a corrupted negative control.
