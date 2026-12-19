@@ -374,6 +374,7 @@ a.skip{position:absolute;left:-9999px;top:7px;background:#253651;color:#fff;padd
 </div>
 <p>I reported a problem with duplicate removal in the dataset splitter. When a text value was missing, the filter could lose alignment with the original rows. In some cases, repeated row labels caused it to select the wrong records.</p>
 <p>Hussein Hadi fixed the filtering algorithm and asked me to add tests and documentation. He merged my 11 regression cases covering missing text, repeated row labels and duplicates, along with guidance on validation before training.</p>
+<p>The original implementation failed 10 of the 11 new regression cases. After the correction, all 53 tests passed locally (42 existing tests and 11 new cases). The merged tests provide ongoing protection against this class of dataset-splitting errors; the reported test counts are local results.</p>
 <div class="inline-links">
 <a href="https://github.com/hussainhade12345-max/Iraqi-Arabic-NLP-Toolkit-IANLP-/issues/7">My report ↗</a>
 <a href="https://github.com/hussainhade12345-max/Iraqi-Arabic-NLP-Toolkit-IANLP-/commit/39f08cbb35b0587a4e73da9d52a4a7b3e0fd83e7">Maintainer’s fix ↗</a>
