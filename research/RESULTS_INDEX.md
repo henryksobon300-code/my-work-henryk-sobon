@@ -1,7 +1,7 @@
 # Research results index
 
 **Henryk Soboń — public research portfolio**  
-**Selected status audit:** 15 December 2026 (PR #9545 merge confirmed; earlier records retain their own review dates) · [Website home](https://henryksobon300-code.github.io/my-work-henryk-sobon/) · [Browse results on the website](https://henryksobon300-code.github.io/my-work-henryk-sobon/projects.html) · [Evidence/status ledger](../RESEARCH_STATUS.md) · [Publication status / unhosted packages](PUBLICATION_STATUS.md)
+**Selected status audit:** 19 December 2026 (QEC-12 adoption and recent open submissions checked; earlier records retain their review dates) · [Website home](https://henryksobon300-code.github.io/my-work-henryk-sobon/) · [Browse results on the website](https://henryksobon300-code.github.io/my-work-henryk-sobon/projects.html) · [Evidence/status ledger](../RESEARCH_STATUS.md) · [Publication status / unhosted packages](PUBLICATION_STATUS.md)
 
 **Documentation quality standard:** [Evidence, attribution, review scope and publication checklist](PORTFOLIO_REVIEW_STANDARD.md).
 
@@ -31,6 +31,7 @@ This is a **curated index of substantive public results and review requests**, n
 | B04 | NetworkX extreme-float regression in another author's PR | [My report](https://github.com/networkx/networkx/pull/8979#issuecomment-7143906292) · [PR-author acknowledgement](https://github.com/networkx/networkx/pull/8979#issuecomment-7184429671) | **Regression incorporated; [maintainer approval 10 Dec 2026](https://github.com/networkx/networkx/pull/8979#pullrequestreview-6285743702); [third-party PR #8979 merged 13 Dec 2026](https://github.com/networkx/networkx/pull/8979).** Not an author PR; separate from the broader local candidate. |
 
 | B05 | HWMCC’25 Piccolo ADD inductive safety witness | Private technical confirmation; [website evidence status](https://henryksobon300-code.github.io/my-work-henryk-sobon/projects.html#piccolo-add) | **Confirmed correct for the original BTOR2 model, 3 Dec 2026.** Public witness files not located in this repository; no general solver or competition claim. |
+| B06 / QEC-12 | Two CSS catalogue pairs equivalent under qubit permutation | [My issue #5592](https://github.com/unitaryfoundation/qldpc-challenge/issues/5592) · [maintainer PR #6296](https://github.com/unitaryfoundation/qldpc-challenge/pull/6296) · [replay](qldpc-css-equivalences/) | **Maintainer correction merged 19 Nov 2026.** Mathys Rennela used both supplied permutations in the catalogue audit and deduplication; the PR is his, not mine. |
 
 ## Public evidence awaiting independent adoption or confirmation
 
@@ -41,7 +42,8 @@ This is a **curated index of substantive public results and review requests**, n
 | D04 | CHC-COMP: `goal71` model | [Benchmark issue #9](https://github.com/chc-comp/chc-comp26-benchmarks/issues/9) | **Open.** Awaiting third-party confirmation. |
 | D05 | VMT/CHC: two array initialization models | [Benchmark issue #1](https://github.com/chc-comp/vmt-chc-benchmarks/issues/1) | **Open.** Awaiting third-party confirmation. |
 | D06 | SYNTCOMP parity-game witness and five-instance provenance | [Own issue #1](https://github.com/henryksobon300-code/my-work-henryk-sobon/issues/1) · [author-side research record](SYNTCOMP_2026_PARITY_PUBLIC_CONTRIBUTION_RECORD.md) | **Open (author archive).** No competition certification or ranking established. |
-
+| D07 | SymPy candidate modular, equation-retry and Meijer G fixes | [#31142](https://github.com/sympy/sympy/pull/31142) · [#31847](https://github.com/sympy/sympy/pull/31847) · [#31752](https://github.com/sympy/sympy/pull/31752) | **All open 19 Dec 2026.** Human review and checks remain outstanding. |
+| D08 | SAT Competition vdwb_k6_n400 | [Public report #2](https://github.com/satcompetition/2026/issues/2) · [GBD PR #3](https://github.com/Udopia/gbd-data/pull/3) | **Report open; GBD PR closed without merge.** No official verdict change established. |
 
 ## Other computational projects and research threads
 
@@ -55,7 +57,6 @@ These are **not automatically included in the merged-contribution count**. A mor
 | **QEC-11 — Lower leading decoding error at fixed `[[980,398,6]]` parameters** | [Proof, matrices and Python replay](qldpc-980-low-noise/). At small independent depolarizing noise with perfect syndrome measurement and ML recovery, the leading coefficient is 3.869% smaller than for the existing code in PR #3867. |
 | **SciPy graph Laplacian integer overflow** | [Original issue #26549](https://github.com/scipy/scipy/issues/26549) · [proposed patch](scipy-26549/laplacian_dtype_promotion.patch). Local test evidence is reported; upstream acceptance/full CI are not claimed. |
 | **BLR determinant positivity: 26 proposed infinite families** | [Public arguments, scripts and finite certificates](blr-positivity-26-families/). Proposed partial result requires independent mathematical review; not a proof of the full conjecture. |
-| **QEC-12 — Two CSS code equivalence pairs** | [Explicit permutations and replay](qldpc-css-equivalences/) for `10-2-3` / `10-2-3-b` and `12-2-4` / `12-2-4-b`. Both X and Z row spaces agree at the pinned catalogue revision. |
 | Baum–Sweet / TheoremDB P2422 Hankel calculation | Reported finite modular non-vanishing checks for orders 1–30,000 in two fields. **Not a proof for all orders; novelty and literature priority unconfirmed.** Do not call this problem solved. |
 
 ### Recorded material not yet hosted with full public replay files
