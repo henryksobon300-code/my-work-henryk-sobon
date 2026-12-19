@@ -55,6 +55,7 @@ a.skip{position:absolute;left:-9999px;top:7px;background:#253651;color:#fff;padd
 .uses summary:hover,.uses details[open]{background:var(--panel)}
 .uses summary:focus-visible{outline:2px solid var(--link)}
 .uses summary strong{color:var(--link)}
+.uses details:target{scroll-margin-top:16px;outline:2px solid var(--link);outline-offset:2px}
 .record{padding:4px 16px 20px;max-width:820px}
 .record p{margin:6px 0}
 @media(max-width:720px){.uses summary{grid-template-columns:1fr 22px;gap:4px;padding:14px 4px}.uses summary::after{grid-column:2;grid-row:1/3}.overview a{flex-direction:column;align-items:flex-start;gap:4px}.overview b{text-align:left}.item{overflow-wrap:anywhere}}
@@ -131,10 +132,10 @@ a.skip{position:absolute;left:-9999px;top:7px;background:#253651;color:#fff;padd
 <div class="inline-links"><a href="https://github.com/henryksobon300-code/my-work-henryk-sobon/blob/main/research/CASE_QEC_INTERSECTION.md">Read case study ↗</a> · <a href="https://github.com/unitaryfoundation/qldpc-challenge/pull/2740">Original PR and conversation ↗</a> · <a href="https://github.com/unitaryfoundation/qldpc-challenge/pull/2740#pullrequestreview-5405628122">Independent review ↗</a></div>
 </article>
 <article class="item">
-<div class="overline">Author finding · Maintainer change merged 3 October 2026</div>
+<div class="overline">Author finding · Maintainer changes merged 3 October 2026</div>
 <h3>Four duplicate qLDPC code clusters</h3>
-<p>Provided explicit qubit permutations for four equivalence pairs. The maintainer independently rechecked the result and merged a separate PR removing redundant entries. The merged PR belongs to the maintainer.</p>
-<div class="inline-links"><a href="https://github.com/henryksobon300-code/my-work-henryk-sobon/blob/main/research/CASE_QEC_FOUR_CLUSTERS.md">Read case study ↗</a> · <a href="https://github.com/unitaryfoundation/qldpc-challenge/issues/2643">Original report ↗</a> · <a href="https://github.com/unitaryfoundation/qldpc-challenge/pull/2702">Maintainer PR ↗</a> · <a href="https://github.com/unitaryfoundation/qldpc-challenge/issues/2643#issuecomment-5970310657">Reviewer discussion ↗</a></div>
+<p>I showed that each of four flagged pairs represented the same quantum code under different qubit labels. Vincent Russo independently verified all four matches, added a checker and tests, and removed four duplicate entries.</p>
+<div class="inline-links"><a href="https://github.com/henryksobon300-code/my-work-henryk-sobon/blob/main/research/CASE_QEC_FOUR_CLUSTERS.md">Read case study ↗</a> · <a href="https://github.com/unitaryfoundation/qldpc-challenge/issues/2643">Original report ↗</a> · <a href="#vincent-russo">How Russo used the result ↓</a> · <a href="https://github.com/unitaryfoundation/qldpc-challenge/pull/2702">Correction #2702 ↗</a> · <a href="https://github.com/unitaryfoundation/qldpc-challenge/issues/2643#issuecomment-5970310657">Reviewer discussion ↗</a></div>
 </article>
 <article class="item">
 <div class="overline">Independently confirmed · 12 October 2026</div>
@@ -169,7 +170,15 @@ a.skip{position:absolute;left:-9999px;top:7px;background:#253651;color:#fff;padd
 <div class="uses">
 <details><summary><strong>@hirobumii</strong><span>Formalized the distance-six proof in Lean</span></summary><div class="record"><div class="overline">30 Oct 2026</div><p>@hirobumii formalized my proof for the existing [[1000,406,6]] code in Lean. He replaced parts of the search with algebraic and combinatorial arguments. The merged certificate establishes dX = dZ = 6. </p><div class="inline-links"><a href="https://github.com/unitaryfoundation/qldpc-challenge/pull/3863#issuecomment-6510333662">My proof ↗</a> · <a href="https://github.com/unitaryfoundation/qldpc-challenge/pull/4226">Certificate and credit ↗</a> · <a href="https://github.com/unitaryfoundation/qldpc-challenge/blob/b4e20c15483a58f65e97b09702f2f8a8d1a352b6/certs/1000-406-6.json">Credit in certificate ↗</a></div></div></details>
 <details><summary><strong>@Roshanraj2580</strong><span>Added the reported edge case to NetworkX tests</span></summary><div class="record"><div class="overline">13 Dec 2026</div><p>@Roshanraj2580 incorporated my two-edge example with weights of −1e308 into the spanning-arborescence tests and fixed the cancellation error. @rossbar merged the revised PR.</p><div class="inline-links"><a href="https://github.com/networkx/networkx/pull/8979#issuecomment-7143906292">Report ↗</a> · <a href="https://github.com/networkx/networkx/pull/8979#issuecomment-7184429671">Author response ↗</a> · <a href="https://github.com/networkx/networkx/pull/8979/files">Tests ↗</a></div></div></details>
-<details><summary><strong>Vincent Russo</strong><span>Removed four duplicate qLDPC entries</span></summary><div class="record"><div class="overline">3 Oct 2026</div><p>Vincent Russo used the four equivalences in my report to remove duplicate catalogue entries in his own PR. Mathys Rennela merged the correction.</p><div class="inline-links"><a href="https://github.com/unitaryfoundation/qldpc-challenge/issues/2643">Report ↗</a> · <a href="https://github.com/unitaryfoundation/qldpc-challenge/pull/2702">Correction ↗</a></div></div></details>
+<details id="vincent-russo">
+<summary><strong>Vincent Russo</strong><span>Built a checker for duplicate quantum codes and removed four entries</span></summary>
+<div class="record">
+<div class="overline">3 Oct 2026 · Unitary Foundation · qLDPC Challenge</div>
+<p>I resolved four open cases in the qLDPC Challenge catalogue by showing exactly how to relabel the qubits in each pair to obtain the same code.</p>
+<p>Vincent Russo independently verified all four matches. He credited me in the project notes, recorded the four permutations, and added a checker and tests so others can repeat the checks. He also documented the “One code, one entry” rule and removed four duplicates in a separate change.</p>
+<div class="inline-links"><a href="https://github.com/unitaryfoundation/qldpc-challenge/issues/2643">My report #2643 ↗</a> · <a href="https://github.com/unitaryfoundation/qldpc-challenge/blob/e1d62e3c600ab39c5c34e4f64d95e3fcc43898e7/fieldnotes/2026-10-03-four-duplicate-pairs-by-permutation.md">Russo’s research note ↗</a> · <a href="https://github.com/unitaryfoundation/qldpc-challenge/blob/e1d62e3c600ab39c5c34e4f64d95e3fcc43898e7/research/audits/permutation_equivalences.json#L1-L4">Attribution in the data ↗</a> · <a href="https://github.com/unitaryfoundation/qldpc-challenge/pull/2701">Rule and tools #2701 ↗</a> · <a href="https://github.com/unitaryfoundation/qldpc-challenge/blob/e1d62e3c600ab39c5c34e4f64d95e3fcc43898e7/research/audits/permutation_equivalence.py">Checker ↗</a> · <a href="https://github.com/unitaryfoundation/qldpc-challenge/blob/e1d62e3c600ab39c5c34e4f64d95e3fcc43898e7/research/audits/test_permutation_equivalence.py">Tests ↗</a> · <a href="https://github.com/unitaryfoundation/qldpc-challenge/pull/2702">Catalogue correction #2702 ↗</a></div>
+</div>
+</details>
 <details><summary><strong>Aaron Bembenek</strong><span>Corrected two Binary CHC benchmark verdicts</span></summary><div class="record"><div class="overline">12 Oct 2026</div><p>Aaron Bembenek updated demo/06 at O0 and O2 from unknown to UNSAT after independent replay. The project README links to my report.</p><div class="inline-links"><a href="https://github.com/aaronbembenek/binary-chc-problems/issues/1">Report ↗</a> · <a href="https://github.com/aaronbembenek/binary-chc-problems/commit/eb11112bbad26321e493acb1d637902493521f40">Verdict changes ↗</a> · <a href="https://github.com/aaronbembenek/binary-chc-problems#readme">README ↗</a></div></div></details>
 </div>
 <h3>Changes accepted by project maintainers</h3>
@@ -259,5 +268,13 @@ a.skip{position:absolute;left:-9999px;top:7px;background:#253651;color:#fff;padd
 <p>Henryk Soboń · Independent technical research · PR #9545 verified 15 December 2026; eight author PRs merged. See individual records for review scope.</p>
 
 </footer>
+<script>
+function openLinkedRecord() {
+  const entry = document.getElementById(location.hash.slice(1));
+  if (entry && entry.matches('.uses details')) entry.open = true;
+}
+openLinkedRecord();
+window.addEventListener('hashchange', openLinkedRecord);
+</script>
 </body>
 </html>

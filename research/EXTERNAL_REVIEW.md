@@ -1,6 +1,6 @@
 # External review — public record and claim boundaries
 
-**Selected review records updated 18 December 2026** · [Research results index](RESULTS_INDEX.md)
+**Selected review records updated 19 December 2026** · [Research results index](RESULTS_INDEX.md)
 
 This page records review that a visitor can independently inspect in **public primary sources**. Private correspondence is indexed separately and is **not posted or quoted without permission**. Technical correspondence is not equivalent to formal peer review.
 
@@ -16,7 +16,7 @@ This page records review that a visitor can independently inspect in **public pr
 
 ### Four quantum-code equivalence clusters
 
-[Original report #2643](https://github.com/unitaryfoundation/qldpc-challenge/issues/2643) and the separate [maintainer PR #2702](https://github.com/unitaryfoundation/qldpc-challenge/pull/2702) document an independently reviewed finding that resulted in removal of four duplicate entries. The maintainer authored the corrective PR.
+In [issue #2643](https://github.com/unitaryfoundation/qldpc-challenge/issues/2643) I supplied the qubit permutations that resolved four open equivalence cases. Vincent Russo [independently checked the results](https://github.com/unitaryfoundation/qldpc-challenge/issues/2643#issuecomment-5970310657) and credited me in his [research note](https://github.com/unitaryfoundation/qldpc-challenge/blob/e1d62e3c600ab39c5c34e4f64d95e3fcc43898e7/fieldnotes/2026-10-03-four-duplicate-pairs-by-permutation.md) and the [data file](https://github.com/unitaryfoundation/qldpc-challenge/blob/e1d62e3c600ab39c5c34e4f64d95e3fcc43898e7/research/audits/permutation_equivalences.json#L1-L4). His [PR #2701](https://github.com/unitaryfoundation/qldpc-challenge/pull/2701) added the “One code, one entry” rule, a [checker](https://github.com/unitaryfoundation/qldpc-challenge/blob/e1d62e3c600ab39c5c34e4f64d95e3fcc43898e7/research/audits/permutation_equivalence.py) and [tests](https://github.com/unitaryfoundation/qldpc-challenge/blob/e1d62e3c600ab39c5c34e4f64d95e3fcc43898e7/research/audits/test_permutation_equivalence.py). His [PR #2702](https://github.com/unitaryfoundation/qldpc-challenge/pull/2702) removed four duplicates. Both changes were merged on 3 October 2026.
 
 ### Two binary-CHC benchmark corrections
 
@@ -63,7 +63,7 @@ Selected public records checked on 18 December 2026. Each date refers to the ext
 
 - **Lean formalization** · 30 Oct 2026 — @hirobumii formalized my proof for the existing [[1000,406,6]] code in Lean. He replaced parts of the search with algebraic and combinatorial arguments. The merged certificate establishes dX = dZ = 6. The code construction and formalization are his work. [My proof](https://github.com/unitaryfoundation/qldpc-challenge/pull/3863#issuecomment-6510333662) · [Certificate and credit](https://github.com/unitaryfoundation/qldpc-challenge/pull/4226) · [Credit in certificate](https://github.com/unitaryfoundation/qldpc-challenge/blob/b4e20c15483a58f65e97b09702f2f8a8d1a352b6/certs/1000-406-6.json)
 - **NetworkX regression test** · 13 Dec 2026 — @Roshanraj2580 incorporated my two-edge example with weights of −1e308 into the spanning-arborescence tests and fixed the cancellation error. @rossbar merged the revised PR. [Report](https://github.com/networkx/networkx/pull/8979#issuecomment-7143906292) · [Author response](https://github.com/networkx/networkx/pull/8979#issuecomment-7184429671) · [Tests](https://github.com/networkx/networkx/pull/8979/files)
-- **Four duplicate qLDPC entries** · 3 Oct 2026 — Vincent Russo used the four equivalences in my report to remove duplicate catalogue entries in his own PR. Mathys Rennela merged the correction. [Report](https://github.com/unitaryfoundation/qldpc-challenge/issues/2643) · [Correction](https://github.com/unitaryfoundation/qldpc-challenge/pull/2702)
+- **Four duplicate qLDPC entries** · 3 Oct 2026 — Vincent Russo recorded my four permutations, added a checker and tests, and used the results to remove four duplicate catalogue entries. Mathys Rennela merged the correction. [Report](https://github.com/unitaryfoundation/qldpc-challenge/issues/2643) · [Research note and credit](https://github.com/unitaryfoundation/qldpc-challenge/blob/e1d62e3c600ab39c5c34e4f64d95e3fcc43898e7/fieldnotes/2026-10-03-four-duplicate-pairs-by-permutation.md) · [Rule, checker and tests](https://github.com/unitaryfoundation/qldpc-challenge/pull/2701) · [Correction](https://github.com/unitaryfoundation/qldpc-challenge/pull/2702)
 - **Two Binary CHC verdicts** · 12 Oct 2026 — Aaron Bembenek updated demo/06 at O0 and O2 from unknown to UNSAT after independent replay. The project README links to my report. [Report](https://github.com/aaronbembenek/binary-chc-problems/issues/1) · [Verdict changes](https://github.com/aaronbembenek/binary-chc-problems/commit/eb11112bbad26321e493acb1d637902493521f40) · [README](https://github.com/aaronbembenek/binary-chc-problems#readme)
 
 ### Changes accepted by project maintainers
