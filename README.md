@@ -117,11 +117,11 @@ Which residual dimensions fit the same signed graph of erasure interactions? The
 - [Dimension spectrum and proof · #4](https://github.com/henryksobon300-code/my-work-henryk-sobon/issues/4) · [Six-field verifier](research/css-erasure-interaction/verify_independent.mjs) · [Earlier CSS discussion · #3](https://github.com/henryksobon300-code/my-work-henryk-sobon/issues/3)
 - [Pair histograms and toric counting · #6](https://github.com/henryksobon300-code/my-work-henryk-sobon/issues/6) · [QEC Challenge proposal #12684](https://github.com/unitaryfoundation/qldpc-challenge/issues/12684) · [Implementation and tests](research/conditional-pair-loss/) · [Earlier CSS note](research/css-erasure-interaction/README.md) · [Binary verifier](research/css-erasure-interaction/verify.cjs)
 
-### Singular subsets in volume sampling
+### Covariance limits in volume-sampled least squares
 
-[Technical note · 8 pages](research/volume-sampling/Volume_sampling_note_v2.pdf) · [Covariance and exact Python check · #5](https://github.com/henryksobon300-code/my-work-henryk-sobon/issues/5)
+[Working paper · 12 pages](research/volume-sampling/Volume_sampling_covariance_limits.pdf) · [Discussion · #5](https://github.com/henryksobon300-code/my-work-henryk-sobon/issues/5) · [Reproduce both checks](research/volume-sampling/) · [Earlier note · 8 pages](research/volume-sampling/Volume_sampling_note_v2.pdf)
 
-Two triples with zero sampling probability account for the discrepancy in a five-row covariance example. The note derives a correction for each sample size and studies effective resistance in random graphs.
+How far can covariance move under an arbitrarily small change to the design? Theorem 8 gives a complete range for rotations around a doubled coordinate basis. The earlier note also studies effective resistance in random graphs.
 
 ## Ongoing external review
 

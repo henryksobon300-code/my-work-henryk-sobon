@@ -2,7 +2,7 @@
 
 Henryk Soboń · Independent researcher, Sandefjord, Norway · 20 December 2026
 
-Two working papers address three questions. Each discussion includes a worked example or a way to reproduce the calculation. These are research drafts awaiting independent assessment.
+Two research topics give rise to three questions. Each discussion includes a worked example or a way to reproduce the calculation. These are research drafts awaiting independent assessment.
 
 ## Choose a question
 
@@ -10,9 +10,9 @@ Two working papers address three questions. Each discussion includes a worked ex
 | --- | --- | --- |
 | [#4 · Dimension spectrum](https://github.com/henryksobon300-code/my-work-henryk-sobon/issues/4) | Which residual dimensions can produce the same signed graph? Check the construction for every intermediate dimension. | [Theorem 3.1](Erasure_pairs.pdf) |
 | [#6 · Counting erasures](https://github.com/henryksobon300-code/my-work-henryk-sobon/issues/6) | How can three X-sector pairs and four Z-sector pairs give six distinct failures? Run the 18-qubit example. | [Sections 7 and 8](Erasure_pairs.pdf) |
-| [#5 · Volume sampling](https://github.com/henryksobon300-code/my-work-henryk-sobon/issues/5) | How can two zero-probability triples explain an exact covariance discrepancy? Check the five-row example or the graph approximation. | [Technical note](../volume-sampling/Volume_sampling_note_v2.pdf) |
+| [#5 · Volume sampling](https://github.com/henryksobon300-code/my-work-henryk-sobon/issues/5) | How far can the covariance move when the set of possible samples changes? | [Theorems 1–2 and 6–8](../volume-sampling/Volume_sampling_covariance_limits.pdf) |
 
-**Version history.** [#3 · Original binary CSS discussion](https://github.com/henryksobon300-code/my-work-henryk-sobon/issues/3) documents the starting point and subsequent extensions. The [nine-page draft](archive/CSS_dimension_spectrum_2026-12-19.pdf) is superseded by the [15-page paper](Erasure_pairs.pdf). The [eight-page volume sampling note](../volume-sampling/Volume_sampling_note_v2.pdf) is a separate study.
+**Version history.** [#3 · Original binary CSS discussion](https://github.com/henryksobon300-code/my-work-henryk-sobon/issues/3) documents the starting point and subsequent extensions. The [nine-page draft](archive/CSS_dimension_spectrum_2026-12-19.pdf) is superseded by the [15-page paper](Erasure_pairs.pdf). The [eight-page volume sampling note](../volume-sampling/Volume_sampling_note_v2.pdf) precedes the [12-page covariance paper](../volume-sampling/Volume_sampling_covariance_limits.pdf) and includes a separate random-graph application.
 
 ## 1. Pairwise erasure interactions in quantum codes
 
@@ -24,7 +24,15 @@ Two working papers address three questions. Each discussion includes a worked ex
 
 **Feedback requested.** Does the construction of all intermediate dimensions in [step 5 of the proof](https://github.com/henryksobon300-code/my-work-henryk-sobon/issues/4) cover isolated coordinates correctly? For the [toric count](https://github.com/henryksobon300-code/my-work-henryk-sobon/issues/6), can you reproduce the overlap at edge pair (9, 11) by another method?
 
-## 2. Singular subsets in volume sampling
+## 2. Covariance limits in volume-sampled least squares
+
+[Working paper · 12 pages](../volume-sampling/Volume_sampling_covariance_limits.pdf) · [Two Python checks](../volume-sampling/) · [Discussion #5](https://github.com/henryksobon300-code/my-work-henryk-sobon/issues/5)
+
+A zero-probability subset can acquire positive probability under a small perturbation. Pages 2–5 study the size of the resulting jump. Pages 6–8 ask when the set of possible limits is connected. Pages 9–10 return to the eight-row example of Rhee, Byun and Seo.
+
+**Feedback requested.** In the five-of-eight case, does Theorem 8 account for every attainable limit under rotations? References to equivalent descriptions or counterexamples are welcome.
+
+### Earlier note · [Singular subsets in volume sampling](../volume-sampling/Volume_sampling_note_v2.pdf)
 
 **Question.** Why do subsets with zero sampling probability matter when a determinant cancels an inverse in a covariance calculation?
 
