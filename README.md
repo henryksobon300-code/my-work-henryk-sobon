@@ -106,7 +106,7 @@ These are intentionally separate from the eight merged author PRs listed above. 
 
 ## Working papers open for review
 
-[Paper guide and version history](research/papers/) · 20 December 2026 · Independent assessment pending
+[Three questions for reviewers and the original CSS discussion](research/papers/) · 20 December 2026 · Independent assessment pending
 
 ### Pairwise erasure interactions in quantum codes
 
@@ -114,12 +114,12 @@ These are intentionally separate from the eight merged author PRs listed above. 
 
 Which residual dimensions fit the same signed graph of erasure interactions? The expanded manuscript also counts pairs of erasures by their effect on the logical information.
 
-- [Theorem 3.1 and proof](https://github.com/henryksobon300-code/my-work-henryk-sobon/issues/4) · [Six-field verifier](research/css-erasure-interaction/verify_independent.mjs) · [Original discussion](https://github.com/henryksobon300-code/my-work-henryk-sobon/issues/3)
-- [QEC Challenge proposal #12684](https://github.com/unitaryfoundation/qldpc-challenge/issues/12684) · [Implementation and tests](research/conditional-pair-loss/) · [Earlier CSS note](research/css-erasure-interaction/README.md) · [Binary verifier](research/css-erasure-interaction/verify.cjs)
+- [Dimension spectrum and proof · #4](https://github.com/henryksobon300-code/my-work-henryk-sobon/issues/4) · [Six-field verifier](research/css-erasure-interaction/verify_independent.mjs) · [Earlier CSS discussion · #3](https://github.com/henryksobon300-code/my-work-henryk-sobon/issues/3)
+- [Pair histograms and toric counting · #6](https://github.com/henryksobon300-code/my-work-henryk-sobon/issues/6) · [QEC Challenge proposal #12684](https://github.com/unitaryfoundation/qldpc-challenge/issues/12684) · [Implementation and tests](research/conditional-pair-loss/) · [Earlier CSS note](research/css-erasure-interaction/README.md) · [Binary verifier](research/css-erasure-interaction/verify.cjs)
 
 ### Singular subsets in volume sampling
 
-[Technical note · 8 pages](research/volume-sampling/Volume_sampling_note_v2.pdf) · [Discussion and exact Python check](https://github.com/henryksobon300-code/my-work-henryk-sobon/issues/5)
+[Technical note · 8 pages](research/volume-sampling/Volume_sampling_note_v2.pdf) · [Covariance and exact Python check · #5](https://github.com/henryksobon300-code/my-work-henryk-sobon/issues/5)
 
 Two triples with zero sampling probability account for the discrepancy in a five-row covariance example. The note derives a correction for each sample size and studies effective resistance in random graphs.
 

@@ -2,26 +2,27 @@
 
 Henryk Soboń · Independent researcher, Sandefjord, Norway · 20 December 2026
 
-Two research questions are open for independent assessment. The earlier paper on quantum codes is included for version history. None of the drafts has completed peer review.
+Two working papers address three questions. Each discussion includes a worked example or a way to reproduce the calculation. These are research drafts awaiting independent assessment.
 
-| Topic | Current paper | Discussion and checks |
+## Choose a question
+
+| Discussion | What can a reader check? | Paper |
 | --- | --- | --- |
-| Quantum error correction | [Pairwise erasure interactions in quantum codes](Erasure_pairs.pdf) · 15 pages | [Proof of Theorem 3.1 and six-field checks](https://github.com/henryksobon300-code/my-work-henryk-sobon/issues/4) |
-| Statistics and random graphs | [Singular subsets in volume sampling](../volume-sampling/Volume_sampling_note_v2.pdf) · 8 pages | [Covariance identity and exact Python example](https://github.com/henryksobon300-code/my-work-henryk-sobon/issues/5) |
+| [#4 · Dimension spectrum](https://github.com/henryksobon300-code/my-work-henryk-sobon/issues/4) | Which residual dimensions can produce the same signed graph? Check the construction for every intermediate dimension. | [Theorem 3.1](Erasure_pairs.pdf) |
+| [#6 · Counting erasures](https://github.com/henryksobon300-code/my-work-henryk-sobon/issues/6) | How can three X-sector pairs and four Z-sector pairs give six distinct failures? Run the 18-qubit example. | [Sections 7 and 8](Erasure_pairs.pdf) |
+| [#5 · Volume sampling](https://github.com/henryksobon300-code/my-work-henryk-sobon/issues/5) | How can two zero-probability triples explain an exact covariance discrepancy? Check the five-row example or the graph approximation. | [Technical note](../volume-sampling/Volume_sampling_note_v2.pdf) |
+
+**Version history.** [#3 · Original binary CSS discussion](https://github.com/henryksobon300-code/my-work-henryk-sobon/issues/3) documents the starting point and subsequent extensions. The [nine-page draft](archive/CSS_dimension_spectrum_2026-12-19.pdf) is superseded by the [15-page paper](Erasure_pairs.pdf). The [eight-page volume sampling note](../volume-sampling/Volume_sampling_note_v2.pdf) is a separate study.
 
 ## 1. Pairwise erasure interactions in quantum codes
 
 **Question.** If all pairwise effects of additional erasures are known, which dimensions of the remaining logical space are possible? How many pairs are harmful together even though each erasure alone is harmless?
 
 - **Theorem 3.1 and Section 4** give the range over finite fields and a construction for every integer in it. Theorem 5.1 and Corollary 5.3 incorporate single-coordinate effects and prescribed CSS check ranks.
-- **Theorems 7.1 and 8.1** address two counting problems. The first gives the loss distribution for binary stabilizer codes. The second counts jointly harmful pairs in square toric codes using winding parity.
+- **[Theorems 7.1 and 8.1](https://github.com/henryksobon300-code/my-work-henryk-sobon/issues/6)** address two counting problems. The first gives the loss distribution for binary stabilizer codes. The second counts jointly harmful pairs in square toric codes using winding parity.
 - **Checks.** The [six-field verifier](https://github.com/henryksobon300-code/my-work-henryk-sobon/blob/main/research/css-erasure-interaction/verify_independent.mjs) tests the dimension spectrum. The [pair-counting module and tests](https://github.com/henryksobon300-code/my-work-henryk-sobon/tree/main/research/conditional-pair-loss) cover a separate computational question. The [21-page reading guide and manuscript](../Erasure_pairs_portfolio.pdf) provides a Polish contents page and two short English notes before the 15-page paper.
 
-**Feedback requested.** Does the construction of all intermediate dimensions in [step 5 of the proof](https://github.com/henryksobon300-code/my-work-henryk-sobon/issues/4) cover isolated coordinates correctly? References to equivalent results are welcome.
-
-### Earlier version · 19 December 2026
-
-[Complete dimension spectrum of signed erasure-interaction graphs in Calderbank–Shor–Steane codes](archive/CSS_dimension_spectrum_2026-12-19.pdf) · 9 pages. This draft established the scope of the original question. The 15-page paper above supersedes it. The [earlier CSS discussion](https://github.com/henryksobon300-code/my-work-henryk-sobon/issues/3) records how the question developed.
+**Feedback requested.** Does the construction of all intermediate dimensions in [step 5 of the proof](https://github.com/henryksobon300-code/my-work-henryk-sobon/issues/4) cover isolated coordinates correctly? For the [toric count](https://github.com/henryksobon300-code/my-work-henryk-sobon/issues/6), can you reproduce the overlap at edge pair (9, 11) by another method?
 
 ## 2. Singular subsets in volume sampling
 
@@ -35,6 +36,6 @@ Two research questions are open for independent assessment. The earlier paper on
 
 ## Review and attribution
 
-I developed the research framework and directed the studies. ChatGPT assisted substantially with the derivations, code, literature review and writing. The checks are author-side tests. I welcome references, corrections and counterexamples in the two linked discussions.
+I developed the research framework and directed the studies. ChatGPT assisted substantially with the derivations, code, literature review and writing. The checks are author-side tests. I welcome references, corrections and counterexamples in the three current discussions.
 
 [Research portfolio](https://henryksobon300-code.github.io/my-work-henryk-sobon/#papers)
