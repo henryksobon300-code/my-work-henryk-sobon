@@ -75,6 +75,14 @@ a.skip{position:absolute;left:-9999px;top:7px;background:#253651;color:#fff;padd
 .uses .inline-links a,.uses .meta a{padding:6px 0}
 .overview a{flex-direction:column;align-items:flex-start;gap:4px}.overview b{text-align:left}.item{overflow-wrap:anywhere}
 }
+#papers .dpp-feature{grid-column:1/-1;border-left:3px solid #7cd5c8;background:linear-gradient(108deg,#142732,#151e2c 78%)}
+#papers .dpp-feature h3{font-size:clamp(1.2rem,2.3vw,1.46rem);max-width:43em;text-wrap:balance}
+#papers .dpp-feature h3 a{color:var(--ink);text-decoration:none}
+#papers .dpp-feature h3 a:hover{text-decoration:underline}
+#papers .dpp-feature p{max-width:82ch}
+#papers .dpp-feature a{overflow-wrap:anywhere}
+#papers .dpp-feature div:last-child a{display:inline-flex;align-items:center;min-height:42px;padding:4px 0}
+#papers>p.small{margin-top:17px}
 </style>
 </head>
 <body>
@@ -416,8 +424,18 @@ a.skip{position:absolute;left:-9999px;top:7px;background:#253651;color:#fff;padd
 <section id="papers" aria-labelledby="papers-title">
 <div class="kicker">Open for independent assessment</div>
 <h2 id="papers-title">Working papers</h2>
-<p class="section-intro">Three questions for review across two research topics. Choose the dimension proof, the counting algorithms or the covariance limits. The earlier CSS discussion records how the first question developed.</p>
+<p class="section-intro">Four discussions cover three topics. Each links to a calculation or proof you can check. The original CSS thread preserves the version history.</p>
 <div class="grid">
+<article class="item dpp-feature" id="repeated-dpp">
+<div class="overline">Randomized least squares · Submitted for publication</div>
+<h3><a href="research/repeated-dpp/">Sharp second-order risk for pooled least squares with repeated projection DPPs</a></h3>
+<p>Can a sampling method that always covers both directions still give a higher probability for a particular event? Change the threshold to see the comparison reverse. Then check a separate risk bound for 28 pooled blocks.</p>
+<div class="inline-links review-links"><a href="research/repeated-dpp/#comparison">Two-point test</a>
+<a href="research/repeated-dpp/#risk">Risk formula</a>
+<a href="research/repeated-dpp/#certificate">Exact bound</a>
+<a href="research/repeated-dpp/#checks">11 checks and ZIP</a>
+<a href="https://github.com/henryksobon300-code/my-work-henryk-sobon/issues/7">Discussion · #7 ↗</a></div>
+</article>
 <article class="item" id="quantum-paper">
 <div class="overline">Quantum error correction · 20 Dec 2026</div>
 <h3>Pairwise erasure interactions in quantum codes</h3>
@@ -439,7 +457,7 @@ a.skip{position:absolute;left:-9999px;top:7px;background:#253651;color:#fff;padd
 <a href="research/volume-sampling/Volume_sampling_note_v2.pdf">Earlier note · 8 pages ↗</a></div>
 </article>
 </div>
-<p class="small"><a href="https://github.com/henryksobon300-code/my-work-henryk-sobon/tree/main/research/papers">All four discussions and paper versions ↗</a></p>
+<p class="small"><a href="https://github.com/henryksobon300-code/my-work-henryk-sobon/tree/main/research/papers">Research index and version history ↗</a></p>
 </section>
 <section id="review" aria-labelledby="review-title">
 <div class="kicker">Independent review pending</div>

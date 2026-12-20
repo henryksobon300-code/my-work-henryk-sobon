@@ -33,6 +33,10 @@ This is a **curated index of substantive public results and review requests**, n
 | B05 | HWMCC’25 Piccolo ADD inductive safety witness | Private technical confirmation; [website evidence status](https://henryksobon300-code.github.io/my-work-henryk-sobon/projects.html#piccolo-add) | **Confirmed correct for the original BTOR2 model, 3 Dec 2026.** Public witness files not located in this repository; no general solver or competition claim. |
 | B06 / QEC-12 | Two CSS catalogue pairs equivalent under qubit permutation | [My issue #5592](https://github.com/unitaryfoundation/qldpc-challenge/issues/5592) · [maintainer PR #6296](https://github.com/unitaryfoundation/qldpc-challenge/pull/6296) · [replay](qldpc-css-equivalences/) | **Maintainer correction merged 19 Nov 2026.** Mathys Rennela used both supplied permutations in the catalogue audit and deduplication; the PR is his, not mine. |
 
+## Working papers and questions for review
+
+The [paper index](papers/) separates the erasure dimension spectrum [#4](https://github.com/henryksobon300-code/my-work-henryk-sobon/issues/4), erasure counting [#6](https://github.com/henryksobon300-code/my-work-henryk-sobon/issues/6), covariance limits [#5](https://github.com/henryksobon300-code/my-work-henryk-sobon/issues/5) and repeated projection DPPs [#7](https://github.com/henryksobon300-code/my-work-henryk-sobon/issues/7). The [DPP research page](https://henryksobon300-code.github.io/my-work-henryk-sobon/research/repeated-dpp/) includes the two-point test, the proposed risk expansion and the finite moment calculation. [#3](https://github.com/henryksobon300-code/my-work-henryk-sobon/issues/3) records the earlier CSS discussion.
+
 ## Public evidence awaiting independent adoption or confirmation
 
 | ID | Scope | Evidence | Latest checked status |

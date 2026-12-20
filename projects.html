@@ -36,6 +36,14 @@ details{border:1px solid var(--line);border-radius:9px;padding:14px 20px}summary
 .small{font-size:.84rem}footer p{font-size:.85rem}
 @media(max-width:700px){.wrap{padding:0 19px}main{padding:32px 0 55px}.grid{grid-template-columns:1fr}section{padding-top:28px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+#papers .dpp-feature{grid-column:1/-1;border-left:3px solid #7cd5c8;background:linear-gradient(108deg,#142732,#151e2c 78%)}
+#papers .dpp-feature h3{font-size:clamp(1.2rem,2.3vw,1.46rem);max-width:43em;text-wrap:balance}
+#papers .dpp-feature h3 a{color:var(--ink);text-decoration:none}
+#papers .dpp-feature h3 a:hover{text-decoration:underline}
+#papers .dpp-feature p{max-width:82ch}
+#papers .dpp-feature a{overflow-wrap:anywhere}
+#papers .dpp-feature div:last-child a{display:inline-flex;align-items:center;min-height:42px;padding:4px 0}
+#papers>p.small{margin-top:17px}
 </style>
 </head>
 <body>
@@ -82,8 +90,18 @@ details{border:1px solid var(--line);border-radius:9px;padding:14px 20px}summary
 <section id="papers" aria-labelledby="papers-title">
 <div class="eyebrow">Open for independent assessment</div>
 <h2 id="papers-title">Working papers</h2>
-<p class="description">Three questions for review across two research topics. Choose the dimension proof, the counting algorithms or the covariance limits. The earlier CSS discussion records how the first question developed.</p>
+<p class="description">Four discussions cover three topics. Each links to a calculation or proof you can check. The original CSS thread preserves the version history.</p>
 <div class="grid">
+<article class="entry pending dpp-feature" id="repeated-dpp">
+<div class="status">Randomized least squares · Submitted for publication</div>
+<h3><a href="research/repeated-dpp/">Sharp second-order risk for pooled least squares with repeated projection DPPs</a></h3>
+<p>Can a sampling method that always covers both directions still give a higher probability for a particular event? Change the threshold to see the comparison reverse. Then check a separate risk bound for 28 pooled blocks.</p>
+<div class="refs"><a href="research/repeated-dpp/#comparison">Two-point test</a>
+<a href="research/repeated-dpp/#risk">Risk formula</a>
+<a href="research/repeated-dpp/#certificate">Exact bound</a>
+<a href="research/repeated-dpp/#checks">11 checks and ZIP</a>
+<a href="https://github.com/henryksobon300-code/my-work-henryk-sobon/issues/7">Discussion · #7 ↗</a></div>
+</article>
 <article class="entry pending" id="quantum-paper">
 <div class="status">Quantum error correction · 20 Dec 2026</div>
 <h3>Pairwise erasure interactions in quantum codes</h3>
@@ -105,7 +123,7 @@ details{border:1px solid var(--line);border-radius:9px;padding:14px 20px}summary
 <a href="research/volume-sampling/Volume_sampling_note_v2.pdf">Earlier note · 8 pages ↗</a></div>
 </article>
 </div>
-<p class="small"><a href="https://github.com/henryksobon300-code/my-work-henryk-sobon/tree/main/research/papers">All four discussions and paper versions ↗</a></p>
+<p class="small"><a href="https://github.com/henryksobon300-code/my-work-henryk-sobon/tree/main/research/papers">Research index and version history ↗</a></p>
 </section>
 <section id="pending" aria-labelledby="pending-title">
 <div class="eyebrow">Independent review pending</div><h2 id="pending-title">Results you can check yourself</h2>

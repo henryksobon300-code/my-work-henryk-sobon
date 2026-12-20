@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Repeated projection DPPs and pooled least squares · Henryk Soboń</title>
+<meta name="description" content="Compare two sampling laws, inspect the proposed worst-case risk expansion and check a finite lower bound for 28 blocks. Includes 11 reproducible Python checks.">
+<link rel="canonical" href="https://henryksobon300-code.github.io/my-work-henryk-sobon/research/repeated-dpp/">
+<meta property="og:title" content="Sharp second-order risk for pooled least squares with repeated projection DPPs">
+<meta property="og:url" content="https://henryksobon300-code.github.io/my-work-henryk-sobon/research/repeated-dpp/">
+<meta property="og:type" content="article">
+<meta property="og:description" content="Henryk Soboń · A two-point example, an exact lower bound on prediction risk and 11 reproducible checks.">
+<meta name="color-scheme" content="dark">
+<style>
+:root{--bg:#0e1420;--ink:#f2f6fc;--mute:#b7c5d9;--link:#a1cfff;--accent:#87e1d1;--warm:#f6c484;--edge:#334559;--slab:#152132}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.63 system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-text-size-adjust:100%}
+a{color:var(--link);text-decoration-thickness:1px;text-underline-offset:.21em}a:hover{color:white}
+:focus-visible{outline:3px solid var(--warm);outline-offset:4px}
+.wrap{max-width:1040px;margin:auto;padding:0 28px}header,nav,section{border-bottom:1px solid var(--edge)}header{background:#101927}
+.top,.trail,.actions,.navlinks,.byline,.pair{display:flex;align-items:center;flex-wrap:wrap;gap:4px 20px}
+.top{justify-content:space-between;min-height:66px}.top a,.navlinks a,.pair a,.actions a{padding:10px 0}
+.top a{text-decoration:none;font-size:.89rem}.top .home{color:var(--ink);font-weight:710;font-size:1rem}.top a:hover{text-decoration:underline}
+.hero{padding:48px 0 28px}.over{font-weight:690;text-transform:uppercase;font-size:.75rem;letter-spacing:.13em;color:var(--accent)}
+h1,h2,h3{line-height:1.17;letter-spacing:-.028em;text-wrap:balance}h1{font-size:clamp(2rem,4.5vw,3.1rem);font-weight:660;margin:13px 0 20px;max-width:32ch}
+h2{font-size:clamp(1.58rem,3.5vw,2.05rem);margin:0 0 18px}h3{font-size:1.23rem;margin:1.7em 0 .6em}
+p{margin:0 0 1em;max-width:70ch;color:var(--mute)}strong,b{color:var(--ink)}.byline{font-size:.92rem;color:var(--mute);gap:5px 12px}.byline a{padding:4px 0}
+nav{border-top:1px solid var(--edge)}.navlinks{font-weight:610;gap:0 28px;padding:4px 0}.navlinks a{font-size:.94rem;text-decoration:none}.navlinks a:hover{text-decoration:underline}
+section{padding:44px 0;scroll-margin-top:8px}.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px 42px;align-items:start}
+.demo{border-radius:12px;background:var(--slab);padding:22px;border:1px solid var(--edge);min-width:0}
+fieldset{padding:0;margin:0;border:0;min-width:0}legend{color:var(--mute);font-weight:600;font-size:.89rem;padding:0;margin-bottom:10px}
+.switch{display:flex;gap:8px}.switch label{position:relative;text-align:center;cursor:pointer;flex:1;display:grid}
+.switch input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}
+.switch span{font-weight:680;color:#cedbea;background:#0d1724;border:1px solid #526477;padding:10px;border-radius:6px;line-height:1.35;font-variant-numeric:tabular-nums}
+.switch input:checked+span{color:#09231f;background:var(--accent);border-color:var(--accent)}
+.switch input:focus-visible+span{outline:3px solid var(--warm);outline-offset:4px}.switch input:hover+span{border-color:white}
+.bar{text-align:left;margin:20px 0 0}.mark{display:flex;align-items:baseline;justify-content:space-between;gap:4px;font-size:.94rem}.mark b{font-size:1.3rem;font-variant-numeric:tabular-nums}
+.track{margin-top:5px;border-radius:3px;background:#304258;overflow:hidden}.track i{display:block;height:12px;background:var(--accent)}.other i{background:var(--warm)}
+.result{margin:18px 0 0;color:#dce9f8;font-size:.95rem;line-height:1.5;min-height:3em}
+.small,.actions,.pair,footer{font-size:.91rem}.actions{gap:0 20px}.actions a{font-weight:610}
+.math,.equation,.bigfrac{font-family:Cambria,"Times New Roman",serif;color:var(--ink);font-variant-numeric:lining-nums tabular-nums}
+.math{font-size:1.13em}.equation{display:flex;flex-wrap:wrap;align-items:center;gap:9px 12px;padding:22px 24px;margin:18px 0 23px;background:var(--slab);border-left:3px solid var(--accent);font-size:clamp(1.21rem,3vw,1.58rem);line-height:1.32}
+.frac{display:inline-flex;flex-direction:column;align-items:stretch;text-align:center;vertical-align:middle;white-space:nowrap;font-size:.93em}.frac span:first-child{border-bottom:1px solid;padding:0 5px 3px}.frac span:last-child{padding-top:2px}
+.term{display:inline-block;white-space:nowrap}.term.gap{color:var(--accent)}sub,sup{font-size:.7em;line-height:0}
+details{margin-top:18px;border-top:1px solid var(--edge);border-bottom:1px solid var(--edge)}summary{font-weight:620;cursor:pointer;color:var(--link);padding:15px 0;line-height:1.45}
+details p{margin-bottom:15px}details p:first-of-type{margin-top:5px}
+.moments{display:flex;gap:10px 25px;flex-wrap:wrap;font-size:1.18rem;margin:0 0 17px}.moments span{white-space:nowrap}
+code,pre{font-family:ui-monospace,"SFMono-Regular",Consolas,monospace;font-size:.92em;color:#e0eef9;overflow-wrap:anywhere}
+pre{background:#121f2f;border:1px solid #33475d;border-radius:7px;padding:16px;margin:16px 0;line-height:1.6;white-space:pre-wrap}
+.download{margin:4px 0 20px}.actions .primary{padding:11px 17px;color:#08251f;background:var(--accent);border-radius:7px;text-decoration:none;margin-right:2px}.actions .primary:hover{background:#b8f5e8}
+.list{padding:0;margin:24px 0 0;list-style:none}.list li{display:flex;gap:2px 15px;align-items:center;justify-content:space-between;border-top:1px solid var(--edge);padding:14px 0}
+.list li span{display:block;color:var(--mute);font-size:.9rem}.pair{gap:6px 18px;flex-wrap:nowrap}
+footer{padding:36px 0 50px}footer p{max-width:79ch}footer .actions{margin-top:14px}
+@media(max-width:760px){.two{grid-template-columns:1fr;gap:8px}.wrap{padding:0 19px}body{font-size:16px}.hero{padding:33px 0 20px}section{padding:31px 0}.top{gap:0;padding:7px 0}.trail{gap:0 14px}.top a{padding:7px 0}.navlinks{display:grid;grid-template-columns:auto auto;gap:0 10px}.navlinks a{padding:10px 0}.list li{display:block;padding:13px 0 5px}.pair a{padding:9px 0}.demo{padding:17px}.equation{padding:18px 14px;gap:12px 8px}.actions{gap:0 16px}.byline{gap:4px 10px}.actions .primary{margin-bottom:4px}.moments{font-size:1.1rem}.mark{font-size:.93rem}.result{min-height:3.1em}.over{font-size:.71rem}h1{font-size:clamp(1.83rem,7.5vw,2.55rem)}}
+@media print{body{background:#fff;font-size:11pt}*{color:black!important;background:white!important}header,nav,.switch,.track,.download{display:none}section,footer,.hero{padding:16px 0}.demo,.equation,.list li{break-inside:avoid}.list li{padding:3px 0}a{text-decoration:none}.two{display:block}details>*{display:block}}
+</style>
+</head>
+<body>
+<header><div class="wrap top"><a class="home" href="../../">Henryk Soboń</a><div class="trail"><a href="../../#papers">Working papers</a><a href="https://github.com/henryksobon300-code/my-work-henryk-sobon/issues/7">Discuss on GitHub ↗</a></div></div></header>
+<main class="wrap">
+<div class="hero">
+<div class="over">Numerical analysis · Research summary</div>
+<h1>Sharp second-order risk for pooled least squares with repeated projection DPPs</h1>
+<div class="byline"><a href="https://orcid.org/0009-0007-3910-8480">Henryk Soboń</a><span>Independent researcher</span><span>·</span><span>Submitted for publication</span></div>
+</div>
+<nav aria-label="On this page"><div class="navlinks"><a href="#comparison">Two-point test</a><a href="#risk">Risk formula</a><a href="#certificate">Exact lower bound</a><a href="#checks">11 checks &amp; ZIP</a></div></nav>
+<section id="comparison">
+<h2>Can the comparison reverse?</h2>
+<div class="two"><div>
+<p>Draw two points from two equally likely directions. A projection determinantal point process (DPP) picks each direction once. Independent draws can repeat a direction.</p>
+<p>Let <i>N</i> count how often the first direction appears. The DPP gives <i>N</i> = 1. With independent draws, the four equally likely ordered outcomes give counts <strong>2, 1, 1, 0</strong>.</p>
+<p>For <i>N</i> &lt; 3/2, both DPP orderings qualify. Only three of the four independent outcomes do. Lower the cutoff to 1/2 and the comparison reverses.</p>
+</div>
+<div class="demo">
+<fieldset id="cutoffs" hidden><legend>Choose the event</legend><div class="switch">
+<label><input type="radio" name="threshold" value="1.5" checked><span>N &lt; 3/2</span></label>
+<label><input type="radio" name="threshold" value="0.5"><span>N &lt; 1/2</span></label>
+</div></fieldset>
+<div id="default-event">Event · <i>N</i> &lt; 3/2</div>
+<div class="bar"><div class="mark"><span>Projection DPP</span><b id="dpp-value">100%</b></div><div class="track" aria-hidden="true"><i id="dpp-bar" style="width:100%"></i></div></div>
+<div class="bar other"><div class="mark"><span>Independent draws</span><b id="iid-value">75%</b></div><div class="track" aria-hidden="true"><i id="iid-bar" style="width:75%"></i></div></div>
+<p class="result" id="verdict" role="status" aria-live="polite">The DPP probability is higher by 25 percentage points.</p>
+<noscript>At N &lt; 1/2 the probabilities are 0% and 25%, respectively.</noscript>
+</div></div>
+<details><summary>How the example tests Conjecture 1, equation (5.1)</summary>
+<p>In <a href="https://doi.org/10.5802/smai-jcm.117">Nouy and Michel (2025), §5</a>, use two feature vectors √2&nbsp;<i>e</i><sub>1</sub> and √2&nbsp;<i>e</i><sub>2</sub>. The normalized Gram matrix is <span class="math">A = diag(N, 2 − N)</span>. The function <span class="math">F(A) = exp(−A<sub>11</sub>)</span> is positive, convex and nonincreasing in the Loewner order. Testing <span class="math">F(A) &gt; exp(−c)</span> is equivalent to testing <i>N</i> &lt; <i>c</i>.</p>
+<p>At <i>c</i> = 3/2, the probabilities 1 and 3/4 reverse the proposed inequality. The paper’s conditional implications remain intact. The question for readers is whether a narrower test class suffices for the lower-tail argument.</p>
+<p>This two-point space has zero residual energy. The risk ratio below requires positive residual energy and uses different examples.</p>
+</details>
+<div class="actions"><a href="https://github.com/henryksobon300-code/my-work-henryk-sobon/blob/27687af4209d33f1bdff387e60c39da20a0f126e/research/repeated-dpp/Checks/verify_sampling.py">Enumeration code</a><a href="https://github.com/henryksobon300-code/my-work-henryk-sobon/blob/27687af4209d33f1bdff387e60c39da20a0f126e/research/repeated-dpp/Checks/sampling_checks.txt">Results for (5.1)–(5.4)</a><a href="https://github.com/henryksobon300-code/my-work-henryk-sobon/issues/7">Discuss the comparison ↗</a></div>
+</section>
+<section id="risk">
+<h2>What changes when we fit all blocks together?</h2>
+<p>Pool <i>r</i> independent projection DPP samples of size <i>m</i> and fit one weighted least-squares model. The proposed expansion describes how quickly the worst expected excess prediction error shrinks as we add blocks.</p>
+<div class="equation" aria-label="Supremum of R sub r equals one over r, plus four times m minus one over three times m plus two times r squared, plus a remainder of order r to the minus three">
+<span class="term">sup <i>R</i><sub>r</sub> =</span>
+<span class="frac"><span>1</span><span><i>r</i></span></span>
+<span class="term">+ <span class="frac"><span>4(<i>m</i> − 1)</span><span>3(<i>m</i> + 2)<i>r</i>²</span></span></span>
+<span class="term">+ <i>O</i>(<i>r</i><sup>−3</sup>)</span></div>
+<p><strong>Range of the claim</strong> &nbsp; <span class="math">m ≥ 2, &nbsp;r ≥ 128 ln m.</span> The leading term is the same in every dimension. The second coefficient depends on <i>m</i>. The proposed remainder constant is independent of dimension. A finite check cannot establish that uniformity.</p>
+<details><summary>Definition of risk, sampling weights and matching design</summary>
+<p>Let <span class="math">Πf</span> be the best approximation to <i>f</i> in the chosen space and <span class="math">f̂</span> the pooled fit. Using the <span class="math">L²(μ)</span> norm, set</p>
+<p class="math">R<sub>r</sub> = 𝔼‖f̂ − Πf‖² / ‖f − Πf‖².</p>
+<p>At each fixed <i>m</i>, take the supremum over real orthonormal feature systems <span class="math">φ</span> of dimension <i>m</i> and square-integrable responses with <span class="math">‖f − Πf‖² &gt; 0</span>. Each rank-<i>m</i> projection block has marginal density <span class="math">ℓ = ‖φ‖²/m</span> relative to <i>μ</i>. Use weights <span class="math">1/ℓ</span> on the sampled support.</p>
+<p>Put mass <span class="math">β = (m + 6)/(3(m + 2))</span> uniformly on the signed coordinate axes and the rest uniformly on the normalized cube vertices. For a unit direction <i>u</i>, take <span class="math">φ = √m u</span> and let <i>f</i> be 1 on the axes and 0 on the cube. Then <span class="math">Πf = 0</span> and the residual energy is <i>β</i>. This family matches both displayed coefficients. The exact worst case at fixed <i>r</i> remains open here.</p>
+</details>
+<div class="actions"><a href="https://github.com/henryksobon300-code/my-work-henryk-sobon/blob/27687af4209d33f1bdff387e60c39da20a0f126e/research/repeated-dpp/Checks/verify_envelope.py">Coefficient calculation</a><a href="https://github.com/henryksobon300-code/my-work-henryk-sobon/blob/27687af4209d33f1bdff387e60c39da20a0f126e/research/repeated-dpp/Checks/envelope_results.txt">13 finite laws</a><a href="https://github.com/henryksobon300-code/my-work-henryk-sobon/issues/7">Discuss the expansion ↗</a></div>
+</section>
+<section id="certificate">
+<h2>An exact lower bound at 28 blocks</h2>
+<p>Could <span class="math">1/(r − 1)</span>, suggested by a spherical example, bound the risk for every design? In dimension 18, give the signed coordinate axes total mass 2/5 and the normalized cube vertices the remaining 3/5. Use the axis indicator as the response. With 28 blocks, the following bound exceeds 1/27.</p>
+<div class="equation">
+<span class="term"><i>R</i><sub>28</sub> ≥</span>
+<span class="frac"><span>31 049 957 407</span><span>838 338 336 000</span></span>
+<span class="term">= <span class="frac"><span>1</span><span>27</span></span></span>
+<span class="term gap">+ <span class="frac"><span>389 407</span><span>838 338 336 000</span></span></span>
+</div>
+<p><strong>The positive gap rules out a universal upper bound.</strong> The actual risk may be higher. At dimension 18, the expansion above requires at least 370 blocks. This calculation uses three exact moments and a polynomial inequality instead.</p>
+<details id="moments"><summary>Check the fraction from three moments</summary>
+<p>Write <span class="math">S = A<sub>1</sub> + ⋯ + A<sub>28</sub></span> for the sum of block Gram matrices, each a sum of unit projectors. Let 𝔼<sub>1</sub> condition on the first block containing the first coordinate axis with either sign. Sign symmetry and exchangeability give <span class="math">R<sub>28</sub> = 28 𝔼<sub>1</sub>[(S<sup>−2</sup>)<sub>11</sub>]</span>.</p>
+<p>Take powers of the matrix before reading its first diagonal entry. For <span class="math">μ<sub>k</sub> = 𝔼<sub>1</sub>[(S<sup>k</sup>)<sub>11</sub>]</span>, the <a href="https://github.com/henryksobon300-code/my-work-henryk-sobon/blob/27687af4209d33f1bdff387e60c39da20a0f126e/research/repeated-dpp/Checks/palm_results.txt">recorded moments</a> are</p>
+<div class="moments math"><span>μ<sub>1</sub> = 857/30</span><span>μ<sub>2</sub> = 376651/450</span><span>μ<sub>3</sub> = 1017050411/40500</span></div>
+<p>Choose the cubic <span class="math">p(x) = (1077516 − 76779x + 2034x² − 19x³) / 82798848</span>. For positive <i>x</i> we have</p>
+<p class="math">1 − x²p(x) = (1 + 114x/792) (x² − 57x + 792)² / 792² ≥ 0.</p>
+<p>Apply <span class="math">p(x) ≤ x<sup>−2</sup></span> to each eigenvalue of <i>S</i>. The lower bound is <span class="math">28 𝔼<sub>1</sub>[(p(S))<sub>11</sub>]</span>. This short Python calculation checks the final arithmetic from the supplied moments.</p>
+<pre><code>from fractions import Fraction as Q
+u = Q(857, 30)
+v = Q(376651, 450)
+w = Q(1017050411, 40500)
+b = 1077516 - 76779*u + 2034*v - 19*w
+lower = Q(28, 82798848) * b
+print(lower, lower - Q(1, 27))</code></pre>
+<p>The larger script checks the moment formulas on small designs by enumerating 33,470 ordered pairs in dimensions 2–4. In dimension 18 it evaluates the formulas for 28 and 50 blocks.</p>
+</details>
+<div class="actions"><a href="https://github.com/henryksobon300-code/my-work-henryk-sobon/blob/27687af4209d33f1bdff387e60c39da20a0f126e/research/repeated-dpp/Checks/verify_palm.py">Full calculation</a><a href="https://github.com/henryksobon300-code/my-work-henryk-sobon/blob/27687af4209d33f1bdff387e60c39da20a0f126e/research/repeated-dpp/Checks/palm_results.txt">Recorded fractions</a><a href="https://github.com/henryksobon300-code/my-work-henryk-sobon/issues/7">Discuss the bound ↗</a></div>
+</section>
+<section id="checks">
+<h2>Reproduce the 11 checks</h2>
+<p>All 11 scripts reproduced their recorded outputs in the author’s tests. The archive contains the scripts, outputs, instructions and checksums. Python 3.10 or later with the standard library is sufficient.</p>
+<div class="actions download"><a class="primary" href="DPP-checks.zip" download>Download all checks · ZIP</a><a href="DPP-checks.zip.sha256">SHA-256</a><a href="https://github.com/henryksobon300-code/my-work-henryk-sobon/tree/27687af4209d33f1bdff387e60c39da20a0f126e/research/repeated-dpp/Checks">Browse files ↗</a></div>
+<p>Extract the ZIP. In the folder containing <code>Checks</code>, run</p>
+<pre><code>python3 -IB Checks/reproduce.py</code></pre>
+<p class="small">The <a href="https://github.com/henryksobon300-code/my-work-henryk-sobon/blob/27687af4209d33f1bdff387e60c39da20a0f126e/research/repeated-dpp/Checks/reproduce.py">runner</a> stops at the first mismatch. The expected final line is <code>11 verification scripts agree with their recorded outputs.</code></p>
+<ul class="list">
+<li><div><strong>Two-point comparison</strong><span>24 finite designs and 746 weighted outcomes</span></div><div class="pair"><a href="https://github.com/henryksobon300-code/my-work-henryk-sobon/blob/27687af4209d33f1bdff387e60c39da20a0f126e/research/repeated-dpp/Checks/verify_sampling.py" aria-label="Two-point comparison — Python code">Code</a><a href="https://github.com/henryksobon300-code/my-work-henryk-sobon/blob/27687af4209d33f1bdff387e60c39da20a0f126e/research/repeated-dpp/Checks/sampling_checks.txt" aria-label="Two-point comparison — recorded output">Output</a></div></li>
+<li><div><strong>Finite risk bounds</strong><span>33,470 ordered pairs in dimensions 2–4 and two bounds in dimension 18</span></div><div class="pair"><a href="https://github.com/henryksobon300-code/my-work-henryk-sobon/blob/27687af4209d33f1bdff387e60c39da20a0f126e/research/repeated-dpp/Checks/verify_palm.py" aria-label="Finite risk bounds — Python code">Code</a><a href="https://github.com/henryksobon300-code/my-work-henryk-sobon/blob/27687af4209d33f1bdff387e60c39da20a0f126e/research/repeated-dpp/Checks/palm_results.txt" aria-label="Finite risk bounds — recorded output">Output</a></div></li>
+<li><div><strong>Second-order coefficients</strong><span>13 laws and 15,989 positive-probability blocks</span></div><div class="pair"><a href="https://github.com/henryksobon300-code/my-work-henryk-sobon/blob/27687af4209d33f1bdff387e60c39da20a0f126e/research/repeated-dpp/Checks/verify_envelope.py" aria-label="Second-order coefficients — Python code">Code</a><a href="https://github.com/henryksobon300-code/my-work-henryk-sobon/blob/27687af4209d33f1bdff387e60c39da20a0f126e/research/repeated-dpp/Checks/envelope_results.txt" aria-label="Second-order coefficients — recorded output">Output</a></div></li>
+<li><div><strong>Mixtures at finite sample sizes</strong><span>Nine weights and a two-dimensional derivative test</span></div><div class="pair"><a href="https://github.com/henryksobon300-code/my-work-henryk-sobon/blob/27687af4209d33f1bdff387e60c39da20a0f126e/research/repeated-dpp/Checks/verify_finite.py" aria-label="Mixtures at finite sample sizes — Python code">Code</a><a href="https://github.com/henryksobon300-code/my-work-henryk-sobon/blob/27687af4209d33f1bdff387e60c39da20a0f126e/research/repeated-dpp/Checks/finite_results.txt" aria-label="Mixtures at finite sample sizes — recorded output">Output</a></div></li>
+<li><div><strong>Pooled fits</strong><span>96 laws and 37,096 histograms</span></div><div class="pair"><a href="https://github.com/henryksobon300-code/my-work-henryk-sobon/blob/27687af4209d33f1bdff387e60c39da20a0f126e/research/repeated-dpp/Checks/verify_pooled.py" aria-label="Pooled fits — Python code">Code</a><a href="https://github.com/henryksobon300-code/my-work-henryk-sobon/blob/27687af4209d33f1bdff387e60c39da20a0f126e/research/repeated-dpp/Checks/pooled_results.txt" aria-label="Pooled fits — recorded output">Output</a></div></li>
+<li><div><strong>Conditioning on one block</strong><span>4,694 tests, including 521 active cases</span></div><div class="pair"><a href="https://github.com/henryksobon300-code/my-work-henryk-sobon/blob/27687af4209d33f1bdff387e60c39da20a0f126e/research/repeated-dpp/Checks/verify_leave.py" aria-label="Conditioning on one block — Python code">Code</a><a href="https://github.com/henryksobon300-code/my-work-henryk-sobon/blob/27687af4209d33f1bdff387e60c39da20a0f126e/research/repeated-dpp/Checks/leave_results.txt" aria-label="Conditioning on one block — recorded output">Output</a></div></li>
+<li><div><strong>144 pooled blocks</strong><span>10,585 histograms</span></div><div class="pair"><a href="https://github.com/henryksobon300-code/my-work-henryk-sobon/blob/27687af4209d33f1bdff387e60c39da20a0f126e/research/repeated-dpp/Checks/verify_long_run.py" aria-label="144 pooled blocks — Python code">Code</a><a href="https://github.com/henryksobon300-code/my-work-henryk-sobon/blob/27687af4209d33f1bdff387e60c39da20a0f126e/research/repeated-dpp/Checks/long_run_results.txt" aria-label="144 pooled blocks — recorded output">Output</a></div></li>
+<li><div><strong>Spherical moments</strong><span>23 cases and 1,336 tensor entries</span></div><div class="pair"><a href="https://github.com/henryksobon300-code/my-work-henryk-sobon/blob/27687af4209d33f1bdff387e60c39da20a0f126e/research/repeated-dpp/Checks/verify_sphere.py" aria-label="Spherical moments — Python code">Code</a><a href="https://github.com/henryksobon300-code/my-work-henryk-sobon/blob/27687af4209d33f1bdff387e60c39da20a0f126e/research/repeated-dpp/Checks/sphere_results.txt" aria-label="Spherical moments — recorded output">Output</a></div></li>
+<li><div><strong>Signed products</strong><span>592 checks, including a failed absolute-value variant</span></div><div class="pair"><a href="https://github.com/henryksobon300-code/my-work-henryk-sobon/blob/27687af4209d33f1bdff387e60c39da20a0f126e/research/repeated-dpp/Checks/verify_words.py" aria-label="Signed products — Python code">Code</a><a href="https://github.com/henryksobon300-code/my-work-henryk-sobon/blob/27687af4209d33f1bdff387e60c39da20a0f126e/research/repeated-dpp/Checks/words_results.txt" aria-label="Signed products — recorded output">Output</a></div></li>
+<li><div><strong>Conditional trace bounds</strong><span>64 conditional inequalities</span></div><div class="pair"><a href="https://github.com/henryksobon300-code/my-work-henryk-sobon/blob/27687af4209d33f1bdff387e60c39da20a0f126e/research/repeated-dpp/Checks/verify_trace.py" aria-label="Conditional trace bounds — Python code">Code</a><a href="https://github.com/henryksobon300-code/my-work-henryk-sobon/blob/27687af4209d33f1bdff387e60c39da20a0f126e/research/repeated-dpp/Checks/trace_results.txt" aria-label="Conditional trace bounds — recorded output">Output</a></div></li>
+<li><div><strong>Noncommuting matrices</strong><span>1,396 prefixes and 4,704 next outcomes</span></div><div class="pair"><a href="https://github.com/henryksobon300-code/my-work-henryk-sobon/blob/27687af4209d33f1bdff387e60c39da20a0f126e/research/repeated-dpp/Checks/verify_log.py" aria-label="Noncommuting matrices — Python code">Code</a><a href="https://github.com/henryksobon300-code/my-work-henryk-sobon/blob/27687af4209d33f1bdff387e60c39da20a0f126e/research/repeated-dpp/Checks/log_results.txt" aria-label="Noncommuting matrices — recorded output">Output</a></div></li>
+</ul>
+</section>
+<footer>
+<h2>Questions for independent review</h2>
+<p>Does a narrower class of functions support the comparison in §5? Can you derive the dimension-18 moments by a different route? Please include the relevant calculation or a reference in <a href="https://github.com/henryksobon300-code/my-work-henryk-sobon/issues/7">the discussion on GitHub</a>.</p>
+<p>Henryk Soboń directed this research. OpenAI ChatGPT assisted substantially with mathematical derivations, verification code, literature review and drafting. The general claims await independent assessment.</p>
+<div class="actions"><a href="../../#papers">← Working papers</a><a href="../../projects.html#papers">Research catalogue</a><a href="https://github.com/henryksobon300-code/my-work-henryk-sobon/tree/main/research/repeated-dpp">Source files ↗</a></div>
+</footer>
+</main>
+<script>
+(function () {
+  const get = id => document.getElementById(id);
+  const box = get('cutoffs');
+  const update = () => {
+    const c = Number(box.querySelector('input:checked').value);
+    const chance = counts => 100 * counts.filter(n => n < c).length / counts.length;
+    const dpp = chance([1,1]), iid = chance([2,1,1,0]);
+    for (const [id,value] of [['dpp',dpp],['iid',iid]]) {
+      get(id+'-value').textContent = value+'%';
+      get(id+'-bar').style.width = value+'%';
+    }
+    get('verdict').textContent = 'The DPP probability is '+(dpp > iid ? 'higher' : 'lower')+' by '+Math.abs(dpp-iid)+' percentage points.';
+  };
+  box.addEventListener('change', update);
+  window.addEventListener('pageshow',update);
+  update();
+  box.hidden=false;
+  get('default-event').hidden=true;
+}());
+</script>
+</body>
+</html>
