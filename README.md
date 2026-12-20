@@ -104,9 +104,15 @@ The portfolio links to accepted contributions, external uses, reproducible exper
 
 These are intentionally separate from the eight merged author PRs listed above. Private research bundles are not published here.
 
-## Working paper — research in progress (10 December 2026)
+## Working paper — Pairwise erasure interactions in quantum codes
 
-- **Conditional erasure-interaction graphs of CSS codes — author-side mathematical proof; independent review and novelty assessment pending.** Exact signed-graph realizability, sharp minimum and maximum remaining logical dimensions, all intermediate dimensions attainable, and extension to arbitrary finite fields. [Full research note](research/css-erasure-interaction/README.md) · [Standalone binary verifier](research/css-erasure-interaction/verify.cjs) · [Open specialist review request and complete-spectrum extension](https://github.com/henryksobon300-code/my-work-henryk-sobon/issues/3). Not peer-reviewed; no claim of scientific priority, new code or production decoder speedup.
+**20 December 2026 · Not peer reviewed.** [Read the 21-page research PDF](research/Erasure_pairs_portfolio.pdf). A Polish contents page links to two English research notes and the full 15-page manuscript. Independent assessment of the proof and originality is pending.
+
+- **Pages 2–5.** [Theorem 3.1 and proof](https://github.com/henryksobon300-code/my-work-henryk-sobon/issues/4) give the exact interval of residual dimensions compatible with a labelled interaction graph. The [six-field verifier](research/css-erasure-interaction/verify_independent.mjs) checks 366,400 nested-space and background combinations. Run `node verify_independent.mjs --all` with Node.js 18 or later.
+- **Page 6.** [QEC Challenge proposal #12684](https://github.com/unitaryfoundation/qldpc-challenge/issues/12684) describes how to count pairs of additional erasures by the dimension of the logical Pauli classes they expose. [Implementation and tests](research/conditional-pair-loss/) use Python and NumPy.
+- **Pages 7–21.** The manuscript develops the proofs, algorithms and computational checks. The full supplement is available from the author on request.
+
+[Earlier CSS note](research/css-erasure-interaction/README.md) · [Binary verifier](research/css-erasure-interaction/verify.cjs) · [Original discussion](https://github.com/henryksobon300-code/my-work-henryk-sobon/issues/3)
 
 ## Ongoing external review
 
