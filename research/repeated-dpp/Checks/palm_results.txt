@@ -1,0 +1,12 @@
+m 2 beta 2/3 bases 6 tagged 3 ordered pairs 18 strata 2
+m 3 beta 3/5 bases 29 tagged 13 ordered pairs 377 strata 3
+m 4 beta 5/9 bases 315 tagged 105 ordered pairs 33075 strata 4
+Total enumerated ordered pairs = 33470
+m 18 moments a b d v w j = 17/30 391/450 10183/8100 34/45 68/135 4964/3375
+m 18 beta 2/5 r 28 A 57 B 792
+  E[(S^k)_11 | tag], k=1,2,3 = 857/30 376651/450 1017050411/40500
+  risk lower bound = 31049957407/838338336000 > 1/27 by 389407/838338336000
+m 18 beta 2/5 r 50 A 100 B 2500
+  E[(S^k)_11 | tag], k=1,2,3 = 1517/30 1167551/450 5467783247/40500
+  risk lower bound = 645757439/31640625000 > 1/49 by 1489511/1550390625000
+PASS. Exact finite enumerations and two cubic certificates.

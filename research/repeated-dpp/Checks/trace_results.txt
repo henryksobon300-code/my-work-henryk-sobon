@@ -1,0 +1,8 @@
+Loewner counterexample  m=32  t=3  lhs>0.448  rhs<0.39
+rank=2  tilt=-3/2  bases=6  conditional=5  trace and binomial bounds certified
+rank=2  tilt=-1/3  bases=6  conditional=5  trace and binomial bounds certified
+rank=2  tilt= 1/3  bases=6  conditional=5  trace and binomial bounds certified
+rank=2  tilt=   1  bases=6  conditional=5  trace and binomial bounds certified
+rank=3  tilt=-2/3  bases=18  conditional=22  trace bound certified
+rank=3  tilt= 2/3  bases=18  conditional=22  trace bound certified
+Total conditional inequalities certified  64

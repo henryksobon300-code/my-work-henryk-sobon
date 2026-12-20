@@ -1,0 +1,5 @@
+t=10 q=2 matrix_inverse_ok leave_tests=93 active=11
+t=10 q=3 matrix_inverse_ok leave_tests=2254 active=216
+t=100 q=2 matrix_inverse_ok leave_tests=93 active=11
+t=100 q=3 matrix_inverse_ok leave_tests=2254 active=283
+verified: leave_tests=4694 active=521 tilt=1/2 r=3,4,5

@@ -1,0 +1,3 @@
+m 2 word checks 296 abs-inside failures 41 risk coefficients 481/10 140292/3125 pool identities OK
+m 3 word checks 296 abs-inside failures 41 risk coefficients 32 118/3 pool identities OK
+PASS. The absolute value cannot in general be moved inside the word expectation.

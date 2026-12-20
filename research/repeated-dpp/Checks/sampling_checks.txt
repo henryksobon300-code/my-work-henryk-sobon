@@ -1,0 +1,48 @@
+two atoms: (5.1) 1 vs 3/4; (5.2) 1 vs 3/4; (5.3) 3/2 vs 23/16
+two atoms: (5.4) 1 vs 1-2^(-q) for every q=2,...,64
+biased reference: old diagonal (2/3,2), corrected (1,1)
+weighted checks: 6 noncommuting cases, r=1, m=2,3,4, q=m or m+1, delta=1/2
+weighted enumeration: positive block + extra outcomes 746
+centering, matrix variance identity and conditional risk bounds passed
+m=2 axes       N= 2 noncommuting=0 sharp=0 generalized=[2, 3, 4]
+m=2 cube       N= 2 noncommuting=0 sharp=0 generalized=[2, 3, 4]
+m=2 sharp      N= 4 noncommuting=1 sharp=1 generalized=[2, 3, 4]
+m=2 mixed      N= 4 noncommuting=1 sharp=0 generalized=[2, 3, 4]
+m=2 asymmetric N= 6 noncommuting=1 sharp=0 generalized=[2, 3, 4]
+m=2 duplicate  N= 6 noncommuting=1 sharp=0 generalized=[2, 3, 4]
+m=3 axes       N= 3 noncommuting=0 sharp=0 generalized=[3, 4, 5]
+m=3 cube       N= 4 noncommuting=1 sharp=0 generalized=[3, 4, 5]
+m=3 sharp      N= 7 noncommuting=1 sharp=1 generalized=[3, 4, 5]
+m=3 mixed      N= 6 noncommuting=1 sharp=0 generalized=[3, 4, 5]
+m=3 asymmetric N= 9 noncommuting=1 sharp=0 generalized=[3, 4, 5]
+m=3 duplicate  N= 9 noncommuting=1 sharp=0 generalized=[3, 4, 5]
+m=4 axes       N= 4 noncommuting=0 sharp=0 generalized=[4, 5, 6]
+m=4 cube       N= 8 noncommuting=1 sharp=0 generalized=[4, 5, 6]
+m=4 sharp      N=12 noncommuting=1 sharp=1 generalized=[]
+m=4 mixed      N= 8 noncommuting=1 sharp=0 generalized=[4, 5, 6]
+m=4 asymmetric N=12 noncommuting=1 sharp=0 generalized=[]
+m=4 duplicate  N=12 noncommuting=1 sharp=0 generalized=[]
+m=5 axes       N= 5 noncommuting=0 sharp=0 generalized=[5, 6, 7]
+m=5 cube       N=16 noncommuting=1 sharp=0 generalized=[]
+m=5 sharp      N=21 noncommuting=1 sharp=1 generalized=[]
+m=5 mixed      N=10 noncommuting=1 sharp=0 generalized=[]
+m=5 asymmetric N=15 noncommuting=1 sharp=0 generalized=[]
+m=5 duplicate  N=15 noncommuting=1 sharp=0 generalized=[]
+DPP positive subsets 19555
+DPP subsets 32874
+IID multisets 99376
+PSD principal minors 336
+frames 24
+generalized comparisons incl. q=m 48
+generalized q-multisets 12318
+matrix reciprocal-tail reversals 16
+noncommuting frames 19
+noncommuting projector pairs 732
+nondiagonal DPP second moments 9
+one-point masses 200
+second-moment ordered entries 324
+sharp equality frames 4
+two-point masses (unordered incl. diagonal) 1216
+two-sided scalar crossings 48
+PASS. Exact integer and rational arithmetic, no floating-point tolerance.
+Scope: finite real frames only. No proof of universal or continuous-law claims.

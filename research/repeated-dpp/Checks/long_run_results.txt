@@ -1,0 +1,2 @@
+q=2 r=144 histograms=10585 risk=1.005996833311
+threshold_offset=1 bad_histograms=2084 bad_excess=7.89108312e-75 upper_bound_rounded=1.028167718408

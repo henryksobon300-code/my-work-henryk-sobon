@@ -1,0 +1,11 @@
+rank=2  bases=6  ordered prefixes=5  next outcomes=16
+rank=3  bases=18  ordered prefixes=37  next outcomes=144
+rank=4  bases=28  ordered prefixes=254  next outcomes=925
+rank=5  bases=21  ordered prefixes=1100  next outcomes=3619
+Conditional inequalities certified 1396
+Prefixes by residual rank {1: 1078, 2: 259, 3: 50, 4: 8, 5: 1}
+Next outcomes checked 4704
+Noncommuting M and Mprime certified 1392 of 1392 pairs
+Minimum full trace gap at least 25131730057251/31250000000000000000000
+Invalid stale denominator, trace multiplier 16/9
+Invalid choice after revealing x, trace multiplier 32/25
