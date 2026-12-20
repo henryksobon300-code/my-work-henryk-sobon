@@ -47,7 +47,7 @@ details{border:1px solid var(--line);border-radius:9px;padding:14px 20px}summary
 <p class="lead">Research results produced with the MathemaSpace workflow: quantum-code proofs, formal verification, software fixes and structural findings. Explore the original evidence, review status and public verifiers. <a href="./#framework">About MathemaSpace</a>.</p>
 <p class="small">Editorial policy: <a href="https://github.com/henryksobon300-code/my-work-henryk-sobon/blob/main/research/PORTFOLIO_REVIEW_STANDARD.md">Evidence and review standard</a>.</p>
 <p class="note"><strong>How to read this page:</strong> The categories distinguish merged contributions, independently checked findings, reproducible results and submissions awaiting review.</p>
-<nav class="jump" aria-label="On this page"><a href="#merged">Merged PRs</a><a href="#maintainers">Confirmed findings</a><a href="./#impact">Uses and references</a><a href="#pending">Reproduce results</a><a href="#other">Awaiting review</a><a href="#archive">Historical work</a><a href="#publication-queue">Publication queue</a></nav>
+<nav class="jump" aria-label="On this page"><a href="#merged">Merged PRs</a><a href="#maintainers">Confirmed findings</a><a href="./#impact">Uses and references</a><a href="#papers">Working papers</a><a href="#pending">Reproduce results</a><a href="#other">Awaiting review</a><a href="#archive">Historical work</a><a href="#publication-queue">Publication queue</a></nav>
 <section id="merged" aria-labelledby="merged-title">
 <div class="eyebrow">Accepted software changes</div><h2 id="merged-title">Eight merged pull requests authored by me</h2>
 <p class="description">Each source PR has a <strong>Conversation</strong> tab for discussion and a <strong>Files changed</strong> tab for reviewed code.</p>
@@ -79,6 +79,31 @@ details{border:1px solid var(--line);border-radius:9px;padding:14px 20px}summary
 
 <article class="entry"><div class="status">Formal certificate merged · 30 Oct 2026</div><h3>Quantum CSS code [[1000,406,6]] — accepted exact-distance proof</h3><p>MathemaSpace produced the exact-distance proof that Henryk Soboń supplied for @hirobumii’s 1,000-qubit code. The original code author independently verified the proof, formalized it in Lean, and merged an exact-distance formal certificate in PR #4226 on 30 October 2026.</p><div class="refs"><a href="https://github.com/henryksobon300-code/my-work-henryk-sobon/blob/main/research/qldpc-1000-406-d6/PROOF.md">Lower-bound argument</a><a href="https://github.com/henryksobon300-code/my-work-henryk-sobon/blob/main/MathemaSpace_D6_PUBLIC.zip">Public verifier ZIP</a><a href="https://github.com/unitaryfoundation/qldpc-challenge/pull/3863">Original code PR</a><a href="https://github.com/unitaryfoundation/qldpc-challenge/pull/4226">Merged formal certificate #4226</a></div></article>
 </div></section>
+<section id="papers" aria-labelledby="papers-title">
+<div class="eyebrow">Open for independent assessment</div>
+<h2 id="papers-title">Working papers</h2>
+<p class="description">Both papers are research drafts. Comments, references and counterexamples are welcome in the linked discussions.</p>
+<div class="grid">
+<article class="entry pending" id="quantum-paper">
+<div class="status">Quantum error correction · 20 Dec 2026</div>
+<h3>Pairwise erasure interactions in quantum codes</h3>
+<p>The 9-page draft studied the dimensions compatible with a fixed graph of erasure interactions. The expanded paper incorporates individual erasure effects, prescribed check ranks, stabilizer loss histograms and a geometric algorithm for square toric codes.</p>
+<p><a href="research/papers/Erasure_pairs.pdf"><strong>Read the expanded paper · 15 pages ↗</strong></a></p>
+<div class="refs"><a href="https://github.com/henryksobon300-code/my-work-henryk-sobon/issues/4">Proof and discussion ↗</a>
+<a href="research/papers/archive/CSS_dimension_spectrum_2026-12-19.pdf">Archived draft · 9 pages ↗</a>
+<a href="#css-erasure-interaction">Code and tests ↗</a></div>
+</article>
+<article class="entry pending" id="volume-sampling">
+<div class="status">Statistics and random graphs · 20 Dec 2026</div>
+<h3>Singular subsets in volume sampling</h3>
+<p>Pages 2–4 derive a covariance correction by grouping singular row subsets. The Python check uses exact arithmetic for the five-row example. Pages 5–7 study expected effective resistance after adding random edges to a uniform spanning tree.</p>
+<p><a href="research/volume-sampling/Volume_sampling_note_v2.pdf"><strong>Read the technical note · 8 pages ↗</strong></a></p>
+<div class="refs"><a href="https://github.com/henryksobon300-code/my-work-henryk-sobon/issues/5">Discussion and Python check ↗</a>
+<a href="research/volume-sampling/Volume_sampling_note_v2.pdf#page=4">Example on page 4 ↗</a></div>
+</article>
+</div>
+<p class="small"><a href="https://github.com/henryksobon300-code/my-work-henryk-sobon/tree/main/research/papers">Paper guide and version history on GitHub ↗</a></p>
+</section>
 <section id="pending" aria-labelledby="pending-title">
 <div class="eyebrow">Independent review pending</div><h2 id="pending-title">Results you can check yourself</h2>
 <p class="description">Each of these four results includes a public check. The descriptions specify what you can verify and what still needs expert review.</p>
@@ -86,8 +111,8 @@ details{border:1px solid var(--line);border-radius:9px;padding:14px 20px}summary
 <article class="entry pending" id="qec-09"><div class="status">Reproducible evidence · upstream review pending</div><h3>QEC-09 — Two tighter Campaign 7 distance bounds</h3><p>The supplied witnesses give d ≤ 16 for [[360,10]] and d ≤ 14 for [[180,6]]. Run the Python verifier to check both bounds and the negative controls.</p><div class="refs"><a href="research/qcode-distance-bounds/">Both certificates and the Python verifier</a><a href="https://github.com/qiskit-community/qcode-discovery/issues/21">Original public submission</a></div></article>
 <article class="entry pending" id="qec-11"><div class="status">Reproducible evidence · external review pending</div><h3>QEC-11 — Lower leading decoding error at fixed [[980,398,6]] parameters</h3><p>Extract the archive and run <code>python3 replay.py</code>. The leading coefficient falls by 3.869% under ideal maximum-likelihood decoding with independent depolarizing noise.</p><div class="refs"><a href="research/qldpc-980-low-noise/">Proof, matrices and Python replay</a></div></article>
 <article class="entry pending" id="css-erasure-interaction">
-<div class="status">Working manuscript · 20 December 2026 · Not peer reviewed</div>
-<h3>Pairwise erasure interactions in quantum codes</h3>
+<div class="status">Computational checks · 20 December 2026</div>
+<h3>Verifying pairwise erasure interactions</h3>
 <p>Which residual dimensions are compatible with a fixed graph of pair interactions? Theorem 3.1 gives both bounds and constructs every intermediate dimension over finite fields. A separate algorithm counts how many pairs of further erasures expose each possible dimension of logical Pauli operators.</p>
 <p><a href="research/Erasure_pairs_portfolio.pdf"><strong>Read the 21-page research PDF ↗</strong></a> The Polish contents page links to the proof on pages 2–5, the QEC Challenge proposal on page 6 and the English manuscript on pages 7–21.</p>
 <p>Run <code>node verify_independent.mjs --all</code> to repeat the six-field census. It found no discrepancies across 366,400 nested-space and background combinations. To test the pair counter, run <code>python3 -m unittest -v test_pair_loss</code> in the Python module directory with NumPy installed.</p>

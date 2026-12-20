@@ -106,6 +106,7 @@ a.skip{position:absolute;left:-9999px;top:7px;background:#253651;color:#fff;padd
 <a href="#other"><b>9</b> Other pending research records in catalogue</a>
 </nav>
 <div class="links">
+<a href="#papers">Working papers ↓</a>
 <a href="https://github.com/henryksobon300-code">GitHub profile ↗</a>
 <a href="https://orcid.org/0009-0007-3910-8480" rel="me">ORCID iD: 0009-0007-3910-8480 ↗</a>
 <a href="projects.html">Projects &amp; public discussions ↗</a>
@@ -412,6 +413,31 @@ a.skip{position:absolute;left:-9999px;top:7px;background:#253651;color:#fff;padd
 </div>
 <p class="small">Updated 19 December 2026. Dates refer to the external action or publication in each record.</p>
 </section>
+<section id="papers" aria-labelledby="papers-title">
+<div class="kicker">Open for independent assessment</div>
+<h2 id="papers-title">Working papers</h2>
+<p class="section-intro">Both papers are research drafts. Comments, references and counterexamples are welcome in the linked discussions.</p>
+<div class="grid">
+<article class="item" id="quantum-paper">
+<div class="overline">Quantum error correction · 20 Dec 2026</div>
+<h3>Pairwise erasure interactions in quantum codes</h3>
+<p>Which pairs of erasures destroy information when either one alone is harmless? The expanded paper gives a dimension spectrum and algorithms for counting pairs.</p>
+<p><a href="research/papers/Erasure_pairs.pdf"><strong>Read the expanded paper · 15 pages ↗</strong></a></p>
+<div class="inline-links review-links"><a href="https://github.com/henryksobon300-code/my-work-henryk-sobon/issues/4">Proof and discussion ↗</a>
+<a href="research/papers/archive/CSS_dimension_spectrum_2026-12-19.pdf">Archived draft · 9 pages ↗</a>
+<a href="#css-erasure-interaction">Code and tests ↗</a></div>
+</article>
+<article class="item" id="volume-sampling">
+<div class="overline">Statistics and random graphs · 20 Dec 2026</div>
+<h3>Singular subsets in volume sampling</h3>
+<p>How can two subsets that are never sampled explain a discrepancy in a covariance formula? The note also studies effective resistance in random graphs.</p>
+<p><a href="research/volume-sampling/Volume_sampling_note_v2.pdf"><strong>Read the technical note · 8 pages ↗</strong></a></p>
+<div class="inline-links review-links"><a href="https://github.com/henryksobon300-code/my-work-henryk-sobon/issues/5">Discussion and Python check ↗</a>
+<a href="research/volume-sampling/Volume_sampling_note_v2.pdf#page=4">Example on page 4 ↗</a></div>
+</article>
+</div>
+<p class="small"><a href="https://github.com/henryksobon300-code/my-work-henryk-sobon/tree/main/research/papers">Paper guide and version history on GitHub ↗</a></p>
+</section>
 <section id="review" aria-labelledby="review-title">
 <div class="kicker">Independent review pending</div>
 <h2 id="review-title">Results you can check yourself</h2>
@@ -423,11 +449,11 @@ a.skip{position:absolute;left:-9999px;top:7px;background:#253651;color:#fff;padd
 <article class="item"><div class="overline">Python 3.10+ · Offline replay</div><h3>Two [[980,398,6]] codes at low noise</h3>
 <p>Extract the archive and run <code>python3 replay.py</code>. The leading coefficient falls by 3.869% under ideal maximum-likelihood decoding with independent depolarizing noise.</p>
 <div class="inline-links"><a href="research/qldpc-980-low-noise/">View comparison and replay package ↗</a></div></article>
-<article class="item" id="css-erasure-interaction"><div class="overline">Working paper · 20 December 2026</div>
-<h3>Pairwise erasure interactions in quantum codes</h3>
+<article class="item" id="css-erasure-interaction"><div class="overline">Node.js and Python · Two checks</div>
+<h3>Checking erasure pairs in quantum codes</h3>
 <p>After one erasure in the seven-qubit Steane code, any one of the six remaining qubits can be lost safely. Losing two more prevents recovery in 3 of the 15 possible pairs.</p>
-<p>The paper characterizes the dimensions compatible with a given interaction graph and counts losses without listing every pair. Independent review is pending.</p>
-<div class="inline-links"><a href="research/Erasure_pairs_portfolio.pdf"><strong>Open the research PDF · 21 pages ↗</strong></a></div>
+<p>The six-field verifier checks the dimension spectrum. Separate Python tests compare the pair counts with direct calculations.</p>
+<div class="inline-links"><a href="research/Erasure_pairs_portfolio.pdf"><strong>Reading guide and paper · 21 pages ↗</strong></a></div>
 <div class="inline-links review-links"><a href="https://github.com/henryksobon300-code/my-work-henryk-sobon/issues/4">Proof and verifier ↗</a> <a href="https://github.com/unitaryfoundation/qldpc-challenge/issues/12684">QEC Challenge proposal ↗</a> <a href="projects.html#css-erasure-interaction">Code and tests ↗</a></div></article>
 <article class="item"><div class="overline">Python 3 and C++17 · Two checks</div><h3>BLR determinants for 26 families</h3>
 <p>Run the certificate generator and the separate checker for j = 3 through 28. The checker includes 4,129 finite checks. The argument covering every k ≥ j still needs mathematical review.</p>

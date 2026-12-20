@@ -8,7 +8,7 @@ MathemaSpace is my relational reasoning architecture behind the research results
 
 The portfolio links to accepted contributions, external uses, reproducible experiments and pending research. [About MathemaSpace and its public research evidence](https://henryksobon300-code.github.io/my-work-henryk-sobon/#framework).
 
-[ORCID iD: 0009-0007-3910-8480](https://orcid.org/0009-0007-3910-8480) · [Research website](https://henryksobon300-code.github.io/my-work-henryk-sobon/) · [Uses and references](https://henryksobon300-code.github.io/my-work-henryk-sobon/#impact) · **[Website projects & public discussions](https://henryksobon300-code.github.io/my-work-henryk-sobon/projects.html)** · [Full GitHub source register](research/RESULTS_INDEX.md) · **[Publication status and missing proof packages](research/PUBLICATION_STATUS.md)** · [Evidence and status register](RESEARCH_STATUS.md) · [Experimental research catalogue](research/EXPERIMENTAL_RESEARCH_INDEX.md) · [External review record](research/EXTERNAL_REVIEW.md) · [Evidence and presentation standard](research/PORTFOLIO_REVIEW_STANDARD.md)
+[ORCID iD: 0009-0007-3910-8480](https://orcid.org/0009-0007-3910-8480) · **[Working papers and version history](research/papers/)** · [Research website](https://henryksobon300-code.github.io/my-work-henryk-sobon/) · [Uses and references](https://henryksobon300-code.github.io/my-work-henryk-sobon/#impact) · **[Website projects & public discussions](https://henryksobon300-code.github.io/my-work-henryk-sobon/projects.html)** · [Full GitHub source register](research/RESULTS_INDEX.md) · **[Publication status and missing proof packages](research/PUBLICATION_STATUS.md)** · [Evidence and status register](RESEARCH_STATUS.md) · [Experimental research catalogue](research/EXPERIMENTAL_RESEARCH_INDEX.md) · [External review record](research/EXTERNAL_REVIEW.md) · [Evidence and presentation standard](research/PORTFOLIO_REVIEW_STANDARD.md)
 
 ## Merged pull requests authored by me
 
@@ -104,15 +104,24 @@ The portfolio links to accepted contributions, external uses, reproducible exper
 
 These are intentionally separate from the eight merged author PRs listed above. Private research bundles are not published here.
 
-## Working paper — Pairwise erasure interactions in quantum codes
+## Working papers open for review
 
-**20 December 2026 · Not peer reviewed.** [Read the 21-page research PDF](research/Erasure_pairs_portfolio.pdf). A Polish contents page links to two English research notes and the full 15-page manuscript. Independent assessment of the proof and originality is pending.
+[Paper guide and version history](research/papers/) · 20 December 2026 · Independent assessment pending
 
-- **Pages 2–5.** [Theorem 3.1 and proof](https://github.com/henryksobon300-code/my-work-henryk-sobon/issues/4) give the exact interval of residual dimensions compatible with a labelled interaction graph. The [six-field verifier](research/css-erasure-interaction/verify_independent.mjs) checks 366,400 nested-space and background combinations. Run `node verify_independent.mjs --all` with Node.js 18 or later.
-- **Page 6.** [QEC Challenge proposal #12684](https://github.com/unitaryfoundation/qldpc-challenge/issues/12684) describes how to count pairs of additional erasures by the dimension of the logical Pauli classes they expose. [Implementation and tests](research/conditional-pair-loss/) use Python and NumPy.
-- **Pages 7–21.** The manuscript develops the proofs, algorithms and computational checks. The full supplement is available from the author on request.
+### Pairwise erasure interactions in quantum codes
 
-[Earlier CSS note](research/css-erasure-interaction/README.md) · [Binary verifier](research/css-erasure-interaction/verify.cjs) · [Original discussion](https://github.com/henryksobon300-code/my-work-henryk-sobon/issues/3)
+[Current manuscript · 15 pages](research/papers/Erasure_pairs.pdf) · [Archived draft · 9 pages](research/papers/archive/CSS_dimension_spectrum_2026-12-19.pdf) · [Reading guide and manuscript · 21 pages](research/Erasure_pairs_portfolio.pdf)
+
+Which residual dimensions fit the same signed graph of erasure interactions? The expanded manuscript also counts pairs of erasures by their effect on the logical information.
+
+- [Theorem 3.1 and proof](https://github.com/henryksobon300-code/my-work-henryk-sobon/issues/4) · [Six-field verifier](research/css-erasure-interaction/verify_independent.mjs) · [Original discussion](https://github.com/henryksobon300-code/my-work-henryk-sobon/issues/3)
+- [QEC Challenge proposal #12684](https://github.com/unitaryfoundation/qldpc-challenge/issues/12684) · [Implementation and tests](research/conditional-pair-loss/) · [Earlier CSS note](research/css-erasure-interaction/README.md) · [Binary verifier](research/css-erasure-interaction/verify.cjs)
+
+### Singular subsets in volume sampling
+
+[Technical note · 8 pages](research/volume-sampling/Volume_sampling_note_v2.pdf) · [Discussion and exact Python check](https://github.com/henryksobon300-code/my-work-henryk-sobon/issues/5)
+
+Two triples with zero sampling probability account for the discrepancy in a five-row covariance example. The note derives a correction for each sample size and studies effective resistance in random graphs.
 
 ## Ongoing external review
 
