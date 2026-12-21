@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite this record and the relevant version. Independent review status is described in the research record."
+title: "Henryk Soboń — Independent Research and Technical Contributions"
+type: software
+authors:
+  - family-names: "Soboń"
+    given-names: "Henryk"
+    orcid: "https://orcid.org/0009-0007-3910-8480"
+url: "https://github.com/henryksobon300-code/my-work-henryk-sobon"
+repository-code: "https://github.com/henryksobon300-code/my-work-henryk-sobon"

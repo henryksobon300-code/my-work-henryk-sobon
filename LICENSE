@@ -1,0 +1,14 @@
+# Licensing scope
+
+Copyright 2026 Henryk Soboń, to the extent he holds copyright.
+
+The Creative Commons Attribution 4.0 International license (CC BY 4.0) applies only to the author's own text in the following already-public manuscripts:
+
+- research/papers/Erasure_pairs.pdf
+- research/papers/archive/CSS_dimension_spectrum_2026-12-19.pdf
+- research/volume-sampling/Volume_sampling_covariance_limits.pdf
+- research/volume-sampling/Volume_sampling_note_v2.pdf
+
+License: https://creativecommons.org/licenses/by/4.0/legalcode
+
+The MIT license in LICENSE-MIT applies only to original author-owned portions of the Python verification scripts under research/volume-sampling/ and research/repeated-dpp/Checks/. Existing third-party notices and rights are unaffected. No blanket license is granted to other files, photographs, third-party contributions, private manuscripts, private software or the MathemaSpace engine. No patent license is granted by this notice. Citation is encouraged independently of copyright permissions. Mathematical facts are not made proprietary by this notice.

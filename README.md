@@ -158,3 +158,7 @@ I distinguish: **(1)** code merged into a third-party repository, **(2)** findin
 For technical details, rejected proposals, known limitations and the current status of outstanding reports, see the [evidence register](RESEARCH_STATUS.md). The [curated public outcomes index](research/RESULTS_INDEX.md) collects substantive accepted results, outstanding validation requests and selected experiments. Superseded and rejected attempts are not advertised as discoveries. The [external review summary](research/EXTERNAL_REVIEW.md) links publicly inspectable review; private emails are not published.
 
 *Portfolio documentation updated: 15 December 2026 (eight author PR merges recorded). A distance upper bound is not an exact-distance certificate.*
+
+## Citation and archival records
+
+[How to cite this portfolio](CITATION.cff) · [Licensing scope](LICENSE) · [Versioned research and archival procedure](research/ARCHIVING.md). Individual works have separate citation records. No journal acceptance or DOI is implied by a GitHub record.

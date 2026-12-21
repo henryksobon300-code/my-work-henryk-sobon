@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite this record and the relevant version. Independent review status is described in the research record."
+title: "Covariance limits in volume-sampled least squares — research materials"
+type: software
+authors:
+  - family-names: "Soboń"
+    given-names: "Henryk"
+    orcid: "https://orcid.org/0009-0007-3910-8480"
+url: "https://github.com/henryksobon300-code/my-work-henryk-sobon/blob/b8814dfc1d762b136437541de097fd7aec09c4ce/research/volume-sampling/Volume_sampling_covariance_limits.pdf"
+repository-code: "https://github.com/henryksobon300-code/my-work-henryk-sobon"
+preferred-citation:
+  type: unpublished
+  title: "Covariance limits in volume-sampled least squares"
+  authors:
+    - family-names: "Soboń"
+      given-names: "Henryk"
+      orcid: "https://orcid.org/0009-0007-3910-8480"
+  year: 2026
