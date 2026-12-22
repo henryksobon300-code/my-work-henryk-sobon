@@ -6,6 +6,8 @@ Henryk Soboń · Sandefjord, Norway · 20 December 2026
 
 What can happen to the covariance of an ordinary least-squares fit when a tiny change in the design gives a formerly impossible sample positive probability?
 
+**Rounding correction, 22 December 2026.** On [page 10](Volume_sampling_covariance_limits.pdf#page=10), the second diagonal entry for h = (3, 3, −3, −3, 1) rounds to 0.166668. The [original version](https://github.com/henryksobon300-code/my-work-henryk-sobon/blob/b8814dfc1d762b136437541de097fd7aec09c4ce/research/volume-sampling/Volume_sampling_covariance_limits.pdf#page=10) displayed 0.166667. The limiting covariance remains I₂/6.
+
 ## Start with eight rows
 
 In [Rhee, Byun and Seo, §7.4, equation (157)](https://arxiv.org/pdf/2608.26877v3#page=32), a block rotation changes the limiting trace for five of eight rows from 3/4 to 5/4. Theorem 8 (page 9) considers other rotations around the same doubled basis. The full Gram matrix, row leverages, response, full fit and loss stay fixed. The proposed range of limiting traces is **[3/4, 9/4]**.
