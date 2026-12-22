@@ -44,7 +44,7 @@ a.skip{position:absolute;left:-9999px;top:7px;background:#253651;color:#fff;padd
 .overview a:hover{border-color:var(--link)}
 #contributions .kicker,.overview a:first-child b{color:#8ddcb5}
 #review .kicker,.overview a:nth-child(3) b{color:#95c9fc}
-#other .kicker,.overview a:last-child b{color:#f3d083}
+#other .kicker,.overview a[href="#other"] b{color:#f3d083}
 #impact h3{margin:32px 0 14px}
 .uses{display:grid;gap:16px}
 .uses details{min-width:0;overflow-wrap:anywhere;border:1px solid var(--rule);border-radius:9px;scroll-margin-top:16px;background:var(--panel2)}
@@ -74,6 +74,36 @@ a.skip{position:absolute;left:-9999px;top:7px;background:#253651;color:#fff;padd
 .uses .inline-links{gap:4px 16px}
 .uses .inline-links a,.uses .meta a{padding:6px 0}
 .overview a{flex-direction:column;align-items:flex-start;gap:4px}.overview b{text-align:left}.item{overflow-wrap:anywhere}
+}
+.overview .calc-link{grid-column:1/-1;display:grid;grid-template-columns:142px minmax(0,1fr) auto;gap:18px;padding:15px 18px;border-color:#438b8b;background:linear-gradient(108deg,#133338,#142333);color:#d2e5e8}
+.calc-link>svg{color:#84dfce}
+.calc-graphs{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:12px}
+.calc-graphs svg{display:block;width:100%}
+.calc-stage{display:block;margin-bottom:3px;color:#f3d083;font-size:.67rem;line-height:1.3;text-transform:uppercase;letter-spacing:.13em;font-weight:700}
+.calc-link strong{display:block;color:#97e9d9;font-size:1.08rem;margin-bottom:3px}
+.overview .calc-link:hover,.overview .calc-link:focus-visible{border-color:#97e9d9;background:#193a43}
+@media(max-width:720px){
+.hero{grid-template-columns:minmax(0,1fr) clamp(68px,20vw,94px);gap:0 12px;padding-top:26px}
+.hero>div{display:contents}
+.hero img{grid-column:2;grid-row:1/3;width:100%;height:auto}
+.hero .kicker{font-size:.68rem;letter-spacing:.11em}
+.hero h1{font-size:clamp(1.65rem,8.5vw,2.4rem);margin:6px 0 0}
+.hero .strap,.overview,.hero .lead,.hero .links{grid-column:1/-1}
+.hero .strap{margin:14px 0 0;line-height:1.5}
+.overview{margin:18px 0 22px;gap:8px}
+.overview a{padding:10px;line-height:1.3}
+.overview .calc-link{grid-template-columns:clamp(42px,13vw,55px) minmax(0,1fr) 20px;gap:10px;padding:14px 12px;align-items:center;font-size:.86rem}
+.calc-link strong{font-size:1rem}
+.calc-graphs{grid-template-columns:1fr;gap:7px}
+}
+@media(max-width:380px){
+.navlinks{row-gap:4px}
+.hero{padding-top:15px}
+.overview{margin-top:11px;gap:6px}
+.overview a{font-size:.86rem;padding:8px}
+.overview .calc-link{padding:10px 9px;gap:8px}
+.calc-link strong{font-size:.95rem}
+.calc-link>svg{width:20px}
 }
 #papers .paper-feature{grid-column:1/-1;border-left:3px solid #7cd5c8;background:linear-gradient(108deg,#142732,#151e2c 78%)}
 #papers .paper-feature h3{font-size:clamp(1.2rem,2.3vw,1.46rem);max-width:43em;text-wrap:balance}
@@ -106,13 +136,29 @@ a.skip{position:absolute;left:-9999px;top:7px;background:#253651;color:#fff;padd
 <div class="kicker">Creator of MathemaSpace · Independent research</div>
 <h1>Henryk Soboń</h1>
 <p class="strap">Quantum error correction · qLDPC codes · SAT / CHC · Formal verification</p>
-<p class="lead">MathemaSpace is my original relational reasoning architecture behind the research presented here, including quantum-code proofs, formal verification, structural equivalences and scientific software fixes. I develop the architecture, direct the research and submit results for external review. The portfolio documents accepted changes, independent checks and reproducible evidence. <a href="#framework">About MathemaSpace</a>.</p>
 <nav class="overview" aria-label="Portfolio sections">
 <a href="#contributions"><b>14</b> Accepted or confirmed research records</a>
 <a href="#impact"><b>12</b> Uses and references</a>
 <a href="#review"><b>4</b> Self-contained replay packages</a>
 <a href="#other"><b>9</b> Other pending research records in catalogue</a>
+<a class="calc-link" href="research/kemeny/#calculator">
+<span class="calc-graphs" aria-hidden="true">
+<svg viewBox="15 54 190 102" focusable="false" fill="#8be5d4">
+<path d="M110 105 74 81M110 105 74 129M110 105 28 67M110 105 28 143M74 81 74 129M74 81 28 67M74 81 28 143M74 129 28 67M74 129 28 143M28 67 28 143M110 105 146 81M110 105 146 129M110 105 192 67M110 105 192 143M146 81 146 129M146 81 192 67M146 81 192 143M146 129 192 67M146 129 192 143M192 67 192 143" fill="none" stroke="#7ca6b5" stroke-width="3.4"/>
+<circle cx="74" cy="81" r="7.3"/><circle cx="74" cy="129" r="7.3"/><circle cx="28" cy="67" r="7.3"/><circle cx="28" cy="143" r="7.3"/><circle cx="146" cy="81" r="7.3"/><circle cx="146" cy="129" r="7.3"/><circle cx="192" cy="67" r="7.3"/><circle cx="192" cy="143" r="7.3"/>
+<circle cx="110" cy="105" r="14" fill="none" stroke="#f9c686" stroke-opacity=".55" stroke-width="2.8"/><circle cx="110" cy="105" r="9.5" fill="#f9c686"/>
+</svg>
+<svg viewBox="235 26 190 165" focusable="false" fill="#8be5d4">
+<path d="M330 105 363 144M330 105 415 138M330 105 388 181M363 144 415 138M363 144 388 181M415 138 388 181M330 105 297 144M330 105 245 138M330 105 272 181M297 144 245 138M297 144 272 181M245 138 272 181M330 105 303 36M330 105 357 36M303 36 357 36" fill="none" stroke="#7ca6b5" stroke-width="3.4"/>
+<circle cx="363" cy="144" r="7.3"/><circle cx="415" cy="138" r="7.3"/><circle cx="388" cy="181" r="7.3"/><circle cx="297" cy="144" r="7.3"/><circle cx="245" cy="138" r="7.3"/><circle cx="272" cy="181" r="7.3"/><circle cx="303" cy="36" r="7.3"/><circle cx="357" cy="36" r="7.3"/>
+<circle cx="330" cy="105" r="14" fill="none" stroke="#f9c686" stroke-opacity=".55" stroke-width="2.8"/><circle cx="330" cy="105" r="9.5" fill="#f9c686"/>
+</svg>
+</span>
+<span><span class="calc-stage">Prototype</span><strong>Try the Kemeny calculator</strong>Exact values for 3 to 1,000,000&nbsp;vertices.</span>
+<svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M3 12H21M14 5L21 12 14 19"/></svg>
+</a>
 </nav>
+<p class="lead">MathemaSpace is my original relational reasoning architecture behind the research presented here, including quantum-code proofs, formal verification, structural equivalences and scientific software fixes. I develop the architecture, direct the research and submit results for external review. The portfolio documents accepted changes, independent checks and reproducible evidence. <a href="#framework">About MathemaSpace</a>.</p>
 <div class="links">
 <a href="#papers">Working papers ↓</a>
 <a href="https://github.com/henryksobon300-code">GitHub profile ↗</a>
