@@ -56,10 +56,6 @@ figure{margin:0}
 .tie{text-align:center;background:radial-gradient(ellipse at 50% 40%,#20374c,#142233 74%);border:1px solid #354b63;border-radius:16px;overflow:hidden;padding:25px 16px 21px}
 .tie .eyebrow{color:var(--mute);font-size:.72rem}
 .tie svg{width:100%;height:auto;display:block;max-width:520px;margin:0 auto}
-.tie .beam{stroke:#709eae;stroke-width:1.5;fill:none}
-.tie .point{stroke:#152434;stroke-width:1.8;fill:var(--mint)}
-.tie .hub{fill:var(--gold);stroke:#172538;stroke-width:2}
-.tie .ring{fill:none;stroke:var(--gold);stroke-opacity:.3;stroke-width:1.6}
 .tie .split{display:grid;grid-template-columns:1fr 1fr;color:var(--ink);font-family:var(--serif);font-size:clamp(1.23rem,2.05vw,1.56rem)}
 .tie .score{margin:20px 0 12px;padding-top:12px;border-top:1px solid #3b5168;color:var(--ink);font-size:1.14rem}
 .tie .number{font:1.45em var(--serif);color:var(--gold);margin-left:4px;white-space:nowrap}
@@ -192,25 +188,69 @@ footer p{max-width:85ch;font-size:.92rem}
           <svg viewBox="0 0 440 207" role="img" aria-labelledby="tie-title tie-description">
             <title id="tie-title">The two proposed maximizers at order nine</title>
             <desc id="tie-description">The left graph has two disjoint cliques of size four joined to an extra hub. The right graph has clique sizes two, three and three and a ninth vertex joined to all eight others.</desc>
-            <defs>
-              <circle id="vertex" class="point" r="5.7"/>
-              <g id="center"><circle class="ring" r="12"/><circle class="hub" r="7.5"/></g>
-              <g id="four">
-                <path class="beam" d="M0 0L-36 -24L-82 -38L-82 38L-36 24L0 0L-82 -38L-36 24L-36 -24L-82 38L0 0"/>
-                <use href="#vertex" x="-36" y="-24"/><use href="#vertex" x="-36" y="24"/>
-                <use href="#vertex" x="-82" y="-38"/><use href="#vertex" x="-82" y="38"/>
-              </g>
-              <g id="three">
-                <path class="beam" d="M0 0L33 39L85 33L58 76L33 39M0 0L85 33M0 0L58 76"/>
-                <use href="#vertex" x="33" y="39"/><use href="#vertex" x="85" y="33"/><use href="#vertex" x="58" y="76"/>
-              </g>
-            </defs>
-            <g transform="translate(110 105)"><use href="#four"/><use href="#four" transform="scale(-1 1)"/><use href="#center"/></g>
-            <g transform="translate(330 105)">
-              <use href="#three"/><use href="#three" transform="scale(-1 1)"/>
-              <path class="beam" d="M0 0L-27 -69H27Z"/>
-              <use href="#vertex" x="-27" y="-69"/><use href="#vertex" x="27" y="-69"/><use href="#center"/>
+            <g fill="none" stroke="#7ca6b5" stroke-width="1.55">
+              <line x1="110" y1="105" x2="74" y2="81"/>
+              <line x1="110" y1="105" x2="74" y2="129"/>
+              <line x1="110" y1="105" x2="28" y2="67"/>
+              <line x1="110" y1="105" x2="28" y2="143"/>
+              <line x1="74" y1="81" x2="74" y2="129"/>
+              <line x1="74" y1="81" x2="28" y2="67"/>
+              <line x1="74" y1="81" x2="28" y2="143"/>
+              <line x1="74" y1="129" x2="28" y2="67"/>
+              <line x1="74" y1="129" x2="28" y2="143"/>
+              <line x1="28" y1="67" x2="28" y2="143"/>
+              <line x1="110" y1="105" x2="146" y2="81"/>
+              <line x1="110" y1="105" x2="146" y2="129"/>
+              <line x1="110" y1="105" x2="192" y2="67"/>
+              <line x1="110" y1="105" x2="192" y2="143"/>
+              <line x1="146" y1="81" x2="146" y2="129"/>
+              <line x1="146" y1="81" x2="192" y2="67"/>
+              <line x1="146" y1="81" x2="192" y2="143"/>
+              <line x1="146" y1="129" x2="192" y2="67"/>
+              <line x1="146" y1="129" x2="192" y2="143"/>
+              <line x1="192" y1="67" x2="192" y2="143"/>
             </g>
+            <g fill="#8be5d4" stroke="#152434" stroke-width="1.8">
+              <circle cx="74" cy="81" r="5.7"/>
+              <circle cx="74" cy="129" r="5.7"/>
+              <circle cx="28" cy="67" r="5.7"/>
+              <circle cx="28" cy="143" r="5.7"/>
+              <circle cx="146" cy="81" r="5.7"/>
+              <circle cx="146" cy="129" r="5.7"/>
+              <circle cx="192" cy="67" r="5.7"/>
+              <circle cx="192" cy="143" r="5.7"/>
+            </g>
+            <circle cx="110" cy="105" r="12" stroke="#f9c686" stroke-opacity=".4" fill="none" stroke-width="1.6"/>
+            <circle cx="110" cy="105" r="7.5" fill="#f9c686" stroke="#172538" stroke-width="2"/>
+            <g fill="none" stroke="#7ca6b5" stroke-width="1.55">
+              <line x1="330" y1="105" x2="363" y2="144"/>
+              <line x1="330" y1="105" x2="415" y2="138"/>
+              <line x1="330" y1="105" x2="388" y2="181"/>
+              <line x1="363" y1="144" x2="415" y2="138"/>
+              <line x1="363" y1="144" x2="388" y2="181"/>
+              <line x1="415" y1="138" x2="388" y2="181"/>
+              <line x1="330" y1="105" x2="297" y2="144"/>
+              <line x1="330" y1="105" x2="245" y2="138"/>
+              <line x1="330" y1="105" x2="272" y2="181"/>
+              <line x1="297" y1="144" x2="245" y2="138"/>
+              <line x1="297" y1="144" x2="272" y2="181"/>
+              <line x1="245" y1="138" x2="272" y2="181"/>
+              <line x1="330" y1="105" x2="303" y2="36"/>
+              <line x1="330" y1="105" x2="357" y2="36"/>
+              <line x1="303" y1="36" x2="357" y2="36"/>
+            </g>
+            <g fill="#8be5d4" stroke="#152434" stroke-width="1.8">
+              <circle cx="363" cy="144" r="5.7"/>
+              <circle cx="415" cy="138" r="5.7"/>
+              <circle cx="388" cy="181" r="5.7"/>
+              <circle cx="297" cy="144" r="5.7"/>
+              <circle cx="245" cy="138" r="5.7"/>
+              <circle cx="272" cy="181" r="5.7"/>
+              <circle cx="303" cy="36" r="5.7"/>
+              <circle cx="357" cy="36" r="5.7"/>
+            </g>
+            <circle cx="330" cy="105" r="12" stroke="#f9c686" stroke-opacity=".4" fill="none" stroke-width="1.6"/>
+            <circle cx="330" cy="105" r="7.5" fill="#f9c686" stroke="#172538" stroke-width="2"/>
           </svg>
           <div class="split"><span>W(4, 4)</span><span>W(2, 3, 3)</span></div>
           <div class="score">Both give <span class="number">K = 48/5</span></div>
