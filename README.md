@@ -73,7 +73,7 @@ The portfolio links to accepted contributions, external uses, reproducible exper
 
 ### ABS Tools — await conjunction normalization
 
-- [My proposal #481](https://github.com/abstools/abstools/pull/481) closed without merge; maintainer thanked the contribution and merged [an alternative #486](https://github.com/abstools/abstools/pull/486). [Issue #330](https://github.com/abstools/abstools/issues/330) closed as completed.
+- [My proposal #481](https://github.com/abstools/abstools/pull/481) closed without merge; the maintainer thanked me for my contribution and merged [an alternative #486](https://github.com/abstools/abstools/pull/486). [Issue #330](https://github.com/abstools/abstools/issues/330) closed as completed.
 
 ### HWMCC’25 — Piccolo ADD safety certificate
 
