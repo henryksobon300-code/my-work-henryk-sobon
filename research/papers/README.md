@@ -60,9 +60,9 @@ Two equally likely directions give a probability of 1 under a projection DPP and
 
 I propose that every maximizer except the five-cycle consists of a hub joined to disjoint cliques whose sizes differ by at most one. The proposed classification combines exact searches through order 11, degree certificates for orders 12–399 and a structural argument from order 400. Independent review is pending.
 
-- **[Resistance](https://henryksobon300-code.github.io/my-work-henryk-sobon/research/kemeny/#resistance)** · Does the argument for the degree bound account for all equality cases?
-- **[Clique sizes](https://henryksobon300-code.github.io/my-work-henryk-sobon/research/kemeny/#windmills)** · Has an earlier optimization explained why nearest-integer rounding fails in opposite directions at orders 17 and 19?
-- **[Degree certificates](https://henryksobon300-code.github.io/my-work-henryk-sobon/research/kemeny/#certificate)** · Is the endpoint argument valid when a coefficient changes sign within one interval of degree sums?
+- **[Resistance](https://henryksobon300-code.github.io/my-work-henryk-sobon/research/kemeny/#resistance)** · [#8](https://github.com/henryksobon300-code/my-work-henryk-sobon/issues/8) · Does the argument for the degree bound account for all equality cases?
+- **[Clique sizes](https://henryksobon300-code.github.io/my-work-henryk-sobon/research/kemeny/#windmills)** · [#9](https://github.com/henryksobon300-code/my-work-henryk-sobon/issues/9) · Has an earlier optimization explained why nearest-integer rounding fails in opposite directions at orders 17 and 19?
+- **[Degree certificates](https://henryksobon300-code.github.io/my-work-henryk-sobon/research/kemeny/#certificate)** · [#10](https://github.com/henryksobon300-code/my-work-henryk-sobon/issues/10) · Is the endpoint argument valid when a coefficient changes sign within one interval of degree sums?
 
 [Reproduce the calculations](https://henryksobon300-code.github.io/my-work-henryk-sobon/research/kemeny/#checks) or consult the [verification files](../kemeny/).
 
