@@ -1,0 +1,477 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="description" content="A proposed classification of the graphs of diameter two maximizing Kemeny’s constant. Compare two maximizers on nine vertices, compute exact values and check the proof.">
+<title>Kemeny’s constant on graphs of diameter two · Henryk Soboń</title>
+<style>
+:root{--bg:#0e1420;--panel:#142132;--ink:#f2f6fc;--mute:#bdcde0;--edge:#33465e;--link:#a8d4ff;--mint:#8be5d4;--gold:#f9c686;--serif:Cambria,"Times New Roman",serif}
+*{box-sizing:border-box}
+html{scroll-padding-top:12px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-text-size-adjust:100%}
+a{color:var(--link);text-underline-offset:.2em;text-decoration-thickness:1px}
+a:hover{color:white}
+:focus-visible{outline:3px solid var(--gold);outline-offset:4px}
+::selection{background:#aff5e4;color:#08181c}
+button,input{font:inherit}
+button,.button{cursor:pointer;display:inline-flex;justify-content:center;align-items:center;color:#091c22;background:var(--mint);border:1px solid transparent;padding:10px 16px;min-height:44px;font-size:.94rem;line-height:1.35;font-weight:700;text-decoration:none;border-radius:7px}
+button:hover,.button:hover{color:#071619;background:#b5f9ed}
+.skip{position:absolute;top:-100px;left:1rem;padding:8px 18px;background:var(--ink);color:var(--bg);z-index:2}
+.skip:focus{top:8px;color:var(--bg)}
+h1,h2,h3{font-weight:670;line-height:1.15;letter-spacing:-.03em;margin:0;text-wrap:balance}
+h1{font-size:clamp(2.2rem,4vw,3.5rem);letter-spacing:-.04em;max-width:20ch;margin:16px 0 20px;line-height:1.08}
+h2{font-size:clamp(1.6rem,3vw,2.18rem);margin:7px 0 16px}
+h3{font-size:1.19rem;line-height:1.3;margin:0 0 9px}
+p{margin:0 0 15px;max-width:70ch;color:var(--mute)}
+p:last-child{margin-bottom:0}
+b,strong{color:var(--ink)}
+small,.small,figcaption{font-size:.9rem;line-height:1.55;color:var(--mute)}
+small{display:block}
+sub,sup{font-size:.68em;line-height:0}
+code{font-size:.93em;color:var(--ink);overflow-wrap:anywhere}
+.wrap{max-width:1150px;margin:auto;padding:0 34px}
+.flex,.links,.top{display:flex;flex-wrap:wrap;align-items:center;gap:6px 20px}
+.top{justify-content:space-between;min-height:68px;font-size:.92rem}
+.top a,nav a,.links a{padding:10px 0}
+.top a,nav a{text-decoration:none}
+.top a:hover,nav a:hover{text-decoration:underline}
+.brand{font-weight:720;color:var(--ink);font-size:1.06rem;letter-spacing:-.02em}
+header{background:#101927;border-bottom:1px solid var(--edge)}
+.hero{border-top:1px solid var(--edge);padding:50px 0 38px}
+.eyebrow{font-size:.76rem;font-weight:730;letter-spacing:.125em;text-transform:uppercase;color:var(--mint);line-height:1.5}
+.intro{font-size:1.19rem;line-height:1.48;color:var(--ink);max-width:48ch}
+.status{display:flex;gap:10px 13px;align-items:baseline;flex-wrap:wrap;font-size:.9rem;color:var(--mute);line-height:1.3}
+.status span{color:var(--gold)}
+.actions{margin:24px 0 20px;font-size:.94rem;font-weight:655;gap:8px 19px}
+.actions a:not(.button){padding:8px 0}
+nav{border-top:1px solid var(--edge);font-size:.95rem;font-weight:620;background:var(--bg)}
+nav .flex{gap:0 26px;padding-top:5px;padding-bottom:5px}
+nav a{display:flex;align-items:baseline;gap:9px}
+nav a b{color:var(--mint);font-size:.8rem}
+.duo{display:grid;grid-template-columns:minmax(0,1.16fr) minmax(0,1fr);align-items:start;gap:28px 46px}
+.hero .duo{align-items:center;grid-template-columns:minmax(0,1fr) minmax(0,.9fr)}
+figure{margin:0}
+.tie{text-align:center;background:radial-gradient(ellipse at 50% 40%,#20374c,#142233 74%);border:1px solid #354b63;border-radius:16px;overflow:hidden;padding:25px 16px 21px}
+.tie .eyebrow{color:var(--mute);font-size:.72rem}
+.tie svg{width:100%;height:auto;display:block;max-width:520px;margin:0 auto}
+.tie .beam{stroke:#709eae;stroke-width:1.5;fill:none}
+.tie .point{stroke:#152434;stroke-width:1.8;fill:var(--mint)}
+.tie .hub{fill:var(--gold);stroke:#172538;stroke-width:2}
+.tie .ring{fill:none;stroke:var(--gold);stroke-opacity:.3;stroke-width:1.6}
+.tie .split{display:grid;grid-template-columns:1fr 1fr;color:var(--ink);font-family:var(--serif);font-size:clamp(1.23rem,2.05vw,1.56rem)}
+.tie .score{margin:20px 0 12px;padding-top:12px;border-top:1px solid #3b5168;color:var(--ink);font-size:1.14rem}
+.tie .number{font:1.45em var(--serif);color:var(--gold);margin-left:4px;white-space:nowrap}
+.tie figcaption{max-width:45ch;margin:0 auto}
+.gold{color:var(--gold)}
+main>section{border-bottom:1px solid var(--edge);padding:46px 0 39px}
+main>section:target>.wrap>.eyebrow{color:var(--gold)}
+main>section:target>.wrap>.eyebrow::before{content:"";border-left:3px solid var(--gold);padding-right:9px}
+.links{font-size:.91rem;font-weight:640;gap:0 19px}
+.math{font:1.15em var(--serif);color:var(--ink);font-variant-numeric:lining-nums tabular-nums}
+.equation{font:clamp(1.29rem,2.4vw,1.58rem)/1.45 var(--serif);background:var(--panel);border-left:3px solid var(--mint);margin:18px 0 20px;padding:13px 18px}
+.frac{display:inline-flex;flex-direction:column;text-align:center;vertical-align:middle;white-space:nowrap;font-size:.9em;line-height:1.28}
+.frac>span:first-child{border-bottom:1px solid;padding:0 4px 2px}
+.frac>span+span{padding-top:2px}
+.root{white-space:nowrap}
+.root span{border-top:1px solid currentColor;padding:0 .15em}
+.panel{background:var(--panel);border-radius:12px;padding:22px 23px;border:1px solid var(--edge)}
+.panel p{font-size:.97rem}
+.check{border-left:2px solid var(--gold);margin:20px 0 9px;padding-left:16px;color:#e0ebfa}
+.check strong{font-size:.76rem;display:block;text-transform:uppercase;letter-spacing:.09em;color:var(--gold);margin-bottom:6px}
+.mini{display:block;margin:8px auto 15px;width:100%;max-width:292px;height:auto}
+table{width:100%;border-collapse:collapse;margin:15px 0 18px;font-size:.94rem;font-variant-numeric:tabular-nums}
+th,td{border-bottom:1px solid var(--edge);padding:9px 8px;text-align:left}
+th{font-weight:660;color:var(--mute)}
+td:first-child,th:first-child{padding-left:0}
+td:last-child,th:last-child{padding-right:0}
+td:last-child{color:var(--mint)}
+.demo{margin-top:12px}
+.demo label{font-size:.96rem;color:var(--ink);font-weight:630}
+.entry{display:flex;gap:10px;margin:9px 0 13px}
+.entry input{flex:1;min-width:0;width:100%;padding:9px 12px;background:#0d1624;color:var(--ink);border:1px solid #64819b;border-radius:6px;font-size:1.08rem;font-variant-numeric:tabular-nums}
+.presets{display:flex;gap:7px;flex-wrap:wrap;margin:0 0 19px}
+.presets button{padding:6px 10px;min-width:41px;min-height:40px;border:1px solid #54718d;background:#0e1b2b;color:var(--link);font-size:.92rem;flex:1;font-variant-numeric:tabular-nums}
+.presets button[aria-pressed=true],.presets button:hover{background:#24444e;color:var(--mint);border-color:var(--mint)}
+output{display:block;overflow-wrap:anywhere;border-top:1px solid var(--edge);padding:16px 0 12px;color:var(--mute);font-size:.97rem}
+output .value{display:block;font:1.65rem/1.3 var(--serif);color:var(--mint);margin:0 0 9px}
+output .parts{display:block;margin-bottom:3px}
+output .extra{display:block;margin-top:10px;color:var(--gold)}
+details{border-top:1px solid var(--edge);margin-top:17px;font-size:.95rem}
+summary{cursor:pointer;color:var(--link);font-weight:650;padding:14px 0 3px}
+details p{margin-top:12px}
+.ranges{padding:0;list-style:none;margin:0 0 18px}
+.ranges li{display:grid;grid-template-columns:98px 1fr;gap:6px 19px;padding:15px 0;border-bottom:1px solid var(--edge)}
+.ranges li:first-child{padding-top:0}
+.ranges span{color:var(--mute)}
+.ranges b{color:var(--mint);font-variant-numeric:tabular-nums}
+.files{margin:0;padding:0;list-style:none}
+.files li{padding:12px 0;border-bottom:1px solid var(--edge)}
+.files li:last-child{border-bottom:0;padding-bottom:0}
+.files li:first-child{padding-top:0}
+.files a{display:inline-block;font-weight:650}
+.files small{margin-top:2px}
+footer{padding:30px 0 40px}
+footer p{max-width:85ch;font-size:.92rem}
+[hidden]{display:none!important}
+@media(max-width:865px){
+ .duo,.hero .duo{grid-template-columns:minmax(0,1fr)}
+ .wrap{max-width:725px;padding:0 24px}
+ .hero{padding:32px 0 27px}
+ .tie{max-width:535px;margin:0 auto;width:100%}
+ .hero .duo{gap:23px}
+ .intro{max-width:55ch}
+ nav .flex{gap:0 19px}
+ main>section{padding:33px 0}
+ .panel{padding:19px}
+}
+@media(max-width:560px){
+ body{font-size:16px}
+ .wrap{padding:0 17px}
+ .top{gap:0 12px;min-height:60px}
+ .top .flex{gap:0 12px}
+ .top a{font-size:.84rem}
+ .top .brand{font-size:.98rem}
+ .hero{padding-top:24px}
+ h1{font-size:clamp(2rem,8.5vw,2.65rem)}
+ .intro{font-size:1.09rem}
+ .status{gap:6px 12px}
+ .actions{gap:4px 14px;margin:16px 0 14px}
+ .actions a{font-size:.89rem}
+ .tie{padding:19px 13px}
+ .tie .score{margin-top:13px;font-size:1rem}
+ .tie .number{font-size:1.36em}
+ nav .flex{display:grid;grid-template-columns:1fr 1fr;gap:0 8px}
+ nav a{font-size:.86rem;gap:6px}
+ .duo{gap:16px}
+ .panel{padding:16px}
+ .ranges li{grid-template-columns:70px 1fr;gap:10px}
+ .links{gap:0 14px}
+ .equation{padding:12px;margin:13px 0}
+ table{font-size:.88rem}
+ td,th{padding:8px 5px}
+ .presets button{min-width:30px;padding:6px 5px}
+ .entry button{padding:9px 11px}
+}
+@media(max-width:360px){.top{padding:6px 0}.top a{padding:4px 0}nav a{font-size:.81rem}.tie .score{display:grid;gap:2px}}
+@media print{
+ :root{--bg:white;--panel:white;--ink:#101921;--mute:#244458;--edge:#afb9c9;--link:#1a5474;--mint:#186959;--gold:#874d0c}
+ body{font-size:11pt}
+ .top,nav,.demo,.actions,.skip,.links{display:none}
+ header,.tie,.panel{background:white}
+ .check{color:var(--ink)}
+ .hero,main>section{padding:12pt 0}
+ .tie,.panel,table{break-inside:avoid}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the review questions</a>
+<header id="top">
+  <div class="wrap">
+    <div class="top"><a class="brand" href="../../">Henryk Soboń</a>
+      <div class="flex"><a href="../../#papers">All working papers</a><a href="https://orcid.org/0009-0007-3910-8480">ORCID ↗</a></div>
+    </div>
+    <div class="hero">
+      <div class="duo">
+        <div>
+          <div class="eyebrow">Graph theory &nbsp; / &nbsp; Random walks</div>
+          <h1>Kemeny’s constant on graphs of diameter two</h1>
+          <p class="intro">Among graphs on the same number of vertices, which ones make a random walker wait the longest to reach a random target?</p>
+          <p>Consider finite, simple, connected, undirected graphs of diameter exactly two. The walk chooses a neighbor uniformly at each step. The target is drawn from the stationary distribution. Starting at the target costs zero steps.</p>
+          <div class="flex actions">
+            <a class="button" href="Kemeny_All_Orders.pdf">Read the preprint</a>
+            <a href="#checks">Check the calculations</a>
+            <a href="https://doi.org/10.5281/zenodo.25515577">Cite this version ↗</a>
+          </div>
+          <div class="status">Computer-assisted preprint · v1.0 · 22 December 2026 <span>Independent review pending</span></div>
+        </div>
+        <figure class="tie">
+          <div class="eyebrow">Two graphs on nine vertices</div>
+          <svg viewBox="0 0 440 207" role="img" aria-labelledby="tie-title tie-description">
+            <title id="tie-title">The two proposed maximizers at order nine</title>
+            <desc id="tie-description">The left graph has two disjoint cliques of size four joined to an extra hub. The right graph has clique sizes two, three and three and a ninth vertex joined to all eight others.</desc>
+            <defs>
+              <circle id="vertex" class="point" r="5.7"/>
+              <g id="center"><circle class="ring" r="12"/><circle class="hub" r="7.5"/></g>
+              <g id="four">
+                <path class="beam" d="M0 0L-36 -24L-82 -38L-82 38L-36 24L0 0L-82 -38L-36 24L-36 -24L-82 38L0 0"/>
+                <use href="#vertex" x="-36" y="-24"/><use href="#vertex" x="-36" y="24"/>
+                <use href="#vertex" x="-82" y="-38"/><use href="#vertex" x="-82" y="38"/>
+              </g>
+              <g id="three">
+                <path class="beam" d="M0 0L33 39L85 33L58 76L33 39M0 0L85 33M0 0L58 76"/>
+                <use href="#vertex" x="33" y="39"/><use href="#vertex" x="85" y="33"/><use href="#vertex" x="58" y="76"/>
+              </g>
+            </defs>
+            <g transform="translate(110 105)"><use href="#four"/><use href="#four" transform="scale(-1 1)"/><use href="#center"/></g>
+            <g transform="translate(330 105)">
+              <use href="#three"/><use href="#three" transform="scale(-1 1)"/>
+              <path class="beam" d="M0 0L-27 -69H27Z"/>
+              <use href="#vertex" x="-27" y="-69"/><use href="#vertex" x="27" y="-69"/><use href="#center"/>
+            </g>
+          </svg>
+          <div class="split"><span>W(4, 4)</span><span>W(2, 3, 3)</span></div>
+          <div class="score">Both give <span class="number">K = 48/5</span></div>
+          <figcaption>Remove the <span class="gold">gold hub</span> and the remaining clique sizes give the numbers in each label.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </div>
+  <nav aria-label="Review questions and files">
+    <div class="wrap flex">
+      <a href="#resistance"><b>A</b> Resistance</a>
+      <a href="#windmills"><b>B</b> Clique sizes</a>
+      <a href="#certificate"><b>C</b> Degree bounds</a>
+      <a href="#checks">Files and checks ↓</a>
+    </div>
+  </nav>
+</header>
+<main id="main">
+  <section aria-labelledby="claim">
+    <div class="wrap duo">
+      <div>
+        <div class="eyebrow">The proposed classification</div>
+        <h2 id="claim">One hub and nearly equal cliques</h2>
+        <p>For every order <span class="math">n ≥ 3</span>, I propose that a maximizing graph can be built by joining a single extra vertex to disjoint cliques whose sizes differ by at most one. The number of cliques depends on <span class="math">n</span>.</p>
+        <p>The proposed list has just two ties up to isomorphism. At <b>five vertices</b> the five-cycle ties with two triangles sharing a vertex. At <b>nine vertices</b> both graphs above attain the maximum. The five-cycle is the only proposed maximizer without a hub.</p>
+      </div>
+      <div>
+        <h3>Where the question comes from</h3>
+        <p><a href="https://arxiv.org/abs/2309.05171">Kim and coauthors</a> conjectured a linear bound at diameter two. <a href="https://arxiv.org/abs/2608.08797">Li, Sun and Yang</a> proved such a bound. The present question asks for the exact maximum at each order and every graph attaining it.</p>
+        <p>The three checks below concern different parts of the proof. I welcome counterexamples, earlier references and corrections to any single step.</p>
+        <div class="links"><a href="Kemeny_All_Orders.pdf#page=1">Main theorem · p. 1</a><a href="#calculator">Try an order ↓</a></div>
+      </div>
+    </div>
+  </section>
+  <section id="resistance" aria-labelledby="resistance-title">
+    <div class="wrap">
+      <div class="eyebrow">A &nbsp; / &nbsp; Effective resistance · §3</div>
+      <h2 id="resistance-title">When is the resistance bound tight?</h2>
+      <div class="duo">
+        <div>
+          <p>Give every edge unit conductance. For distinct vertices <i>u</i> and <i>v</i> of degrees <i>a</i> and <i>b</i> in a graph of diameter two, the proposed upper bound is</p>
+          <div class="equation" aria-label="R of u and v is at most two over a plus one, plus two over b plus one">
+            R(<i>u</i>, <i>v</i>) ≤ <span class="frac"><span>2</span><span><i>a</i> + 1</span></span> + <span class="frac"><span>2</span><span><i>b</i> + 1</span></span>.
+          </div>
+          <p>I claim equality holds exactly when deleting a universal vertex separates the two terminals and each terminal is adjacent to every other vertex in its remaining component.</p>
+          <p class="check"><strong>Question for review</strong>In the voltage argument, both endpoints can select the same crossing edge. Does the strict surplus on such an edge exclude all other equality cases?</p>
+          <div class="links"><a href="Kemeny_All_Orders.pdf#page=3">Read §3 · pp. 3–4</a></div>
+        </div>
+        <aside class="panel" aria-label="An equality example">
+          <h3>Two cliques sharing one vertex</h3>
+          <svg viewBox="0 0 300 120" role="img" aria-label="Two copies of the complete graph on four vertices meeting at one hub. Terminals u and v lie on opposite sides." class="mini">
+            <defs><g id="k4"><path d="M0 0L-95 -40L-110 37L0 0L-70 0L-95 -40M-70 0L-110 37" fill="none" stroke="#83adbc" stroke-width="2"/>
+              <g fill="#8be5d4" stroke="#142132" stroke-width="2"><circle cx="-95" cy="-40" r="6.5"/><circle cx="-110" cy="37" r="6.5"/><circle cx="-70" r="6.5"/></g></g></defs>
+            <g transform="translate(150 60)"><use href="#k4"/><use href="#k4" transform="scale(-1 1)"/><circle r="8" fill="#f9c686"/></g>
+            <g fill="#f2f6fc" font-family="serif" font-style="italic" font-size="23"><text x="17" y="101">u</text><text x="274" y="101">v</text></g>
+          </svg>
+          <p>Pick a nonshared terminal in each copy of <span class="math">K<sub>4</sub></span>. Each terminal has degree 3. The resistance to the hub is 1/2 on each side, so the two resistances in series give <b>R = 1</b>. The proposed bound gives the same value.</p>
+          <p class="small">The question about sharpening a resistance estimate appears in <a href="https://arxiv.org/pdf/2608.08797v2#page=13">Li, Sun and Yang, §6</a>.</p>
+        </aside>
+      </div>
+    </div>
+  </section>
+  <section id="windmills" aria-labelledby="windmills-title">
+    <div class="wrap">
+      <div class="eyebrow">B &nbsp; / &nbsp; Windmill graphs · §§7–9</div>
+      <h2 id="windmills-title">When rounding picks the wrong windmill</h2>
+      <div class="duo">
+        <div>
+          <p>Keep one hub and divide the remaining <span class="math">n − 1</span> vertices as evenly as possible among <i>h</i> cliques. A natural estimate for <i>h</i> rounds the following number to the nearest integer.</p>
+          <div class="equation"><i>h</i><sub>0</sub> = <span class="frac"><span>1 + <span class="root">√<span>2<i>n</i> − 1</span></span></span><span>2</span></span></div>
+          <p>Rounding fails in opposite directions in two small examples. The entries below are the clique sizes after deleting the hub. The last column gives the exact increase in Kemeny’s constant over the rounded choice.</p>
+          <table aria-label="Two reversals of nearest-integer rounding">
+            <thead><tr><th scope="col"><i>n</i></th><th scope="col">Rounded</th><th scope="col">Better split</th><th scope="col">Gain</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">17</th><td>5, 5, 6</td><td>4, 4, 4, 4</td><td>29/1785</td></tr>
+              <tr><th scope="row">19</th><td>4, 4, 5, 5</td><td>6, 6, 6</td><td>29/1050</td></tr>
+            </tbody>
+          </table>
+          <p>For equal parts, see <a href="https://doi.org/10.1016/j.dam.2020.05.033">Kooij and Dubbeldam</a>. Formula (11) for general sizes follows from the <a href="https://arxiv.org/pdf/2108.01061#page=5">one-separation formula of Faught, Kempton and Knudson</a>.</p>
+          <p class="check"><strong>Question for review</strong>Has an earlier optimization at fixed order given the same choice of <i>h</i> when the clique sizes may differ?</p>
+          <div class="links"><a href="Kemeny_All_Orders.pdf#page=9">Read §§7–9 · pp. 9–13</a></div>
+        </div>
+        <aside class="panel" id="calculator" aria-labelledby="calc-title">
+          <h3 id="calc-title">Try a graph order</h3>
+          <p>The calculator evaluates the proposal in §1 using exact fractions. It also compares the nearest-integer choice when it differs.</p>
+          <div class="demo" hidden>
+            <form id="order-form" novalidate>
+              <label for="order">Number of vertices</label>
+              <small id="limits">Choose a whole number from 3 to 1,000,000.</small>
+              <div class="entry">
+                <input id="order" inputmode="numeric" value="17" autocomplete="off" aria-describedby="limits" required>
+                <button type="submit">Calculate</button>
+              </div>
+              <div class="presets" role="group" aria-label="Sample orders">
+                <button type="button" data-n="5">5</button>
+                <button type="button" data-n="9">9</button>
+                <button type="button" data-n="17">17</button>
+                <button type="button" data-n="19">19</button>
+                <button type="button" data-n="400">400</button>
+              </div>
+              <output id="answer" for="order" aria-live="polite" aria-atomic="true"></output>
+            </form>
+          </div>
+          <noscript><p>At order 17, four cliques of size 4 give K = 112/5. Enable JavaScript for other orders.</p></noscript>
+          <details>
+            <summary>The proposed selection rule</summary>
+            <p>Let <span class="math">a = ⌊h<sub>0</sub>⌋</span> and <span class="math">u = n − 1 − 2a²</span>. Use <span class="math">h = a + 1</span> when <span class="math">u = −2</span> or <span class="math">u ≥ 1</span>. Otherwise use <span class="math">h = a</span>.</p>
+            <p>At orders 3 and 7 use only two cliques. At order 9 both two and three cliques maximize K. At order 5 the five-cycle is an additional maximizer.</p>
+            <p>For clique sizes <i>s</i><sub>j</sub>, write <span class="math">m = n − 1</span>. Equation (11) gives</p>
+            <p><span class="math">K = 2 ∑<sub>j</sub> s<sub>j</sub>²/(s<sub>j</sub> + 1) − (∑<sub>j</sub> s<sub>j</sub>³)/(m + ∑<sub>j</sub> s<sub>j</sub>²).</span></p>
+          </details>
+        </aside>
+      </div>
+    </div>
+  </section>
+  <section id="certificate" aria-labelledby="certificate-title">
+    <div class="wrap">
+      <div class="eyebrow">C &nbsp; / &nbsp; Degree certificates · §§11–12</div>
+      <h2 id="certificate-title">A sign change in the bound for nonedges</h2>
+      <div class="duo">
+        <div>
+          <p>To exclude graphs without a universal vertex, §11 sums lower bounds over pairs of nonadjacent vertices. Let <i>a</i> and <i>b</i> be their degrees, <i>V</i> the sum of all degrees and <span class="math">D = V/n</span>. Use the minimum-degree bound <span class="math">m = 2</span>.</p>
+          <p>The entries of the vector <i>z</i> satisfy <span class="math">z<sub>i</sub> ≥ Z(a)</span> and <span class="math">z<sub>j</sub> ≥ Z(b)</span>. Write <span class="math">r = Z(a) + Z(b) − D</span>. Since the resistance gap <span class="math">W<sub>ij</sub></span> is nonnegative,</p>
+          <div class="equation">(<i>z</i><sub>i</sub> + <i>z</i><sub>j</sub> − <i>D</i>) <i>W</i><sub>ij</sub> ≥ <i>rW</i><sub>ij</sub>.</div>
+          <p>To bound the right side from below, use the lower bound on the gap for nonnegative <i>r</i> and the upper bound for negative <i>r</i>. Both slopes of the resulting function of <i>r</i> are nonnegative.</p>
+          <p class="check"><strong>Question for review</strong>Is it valid to take the largest <i>V</i> in an interval before choosing which bound on the gap to use, even if <i>r</i> changes sign inside the interval?</p>
+          <div class="links"><a href="Kemeny_All_Orders.pdf#page=15">Read §§11–12 · pp. 15–17</a></div>
+        </div>
+        <aside class="panel" aria-label="Twelve-vertex calculation">
+          <h3>Check one interval by hand</h3>
+          <p>In <code>degree.txt</code>, take <b>n = 12</b>, <b>a = b = 3</b> and <b>70 ≤ V ≤ 76</b>. Then <span class="math">Z(3) = 181/60</span> and the gap lies in <span class="math">[1/13, 1/3]</span>.</p>
+          <table aria-label="Bounds for the four even degree sums">
+            <thead><tr><th scope="col"><i>V</i></th><th scope="col"><i>r</i></th><th scope="col">Gap used</th><th scope="col">Lower bound on <i>rW</i><sub>ij</sub></th></tr></thead>
+            <tbody>
+              <tr><th scope="row">70</th><td>1/5</td><td>1/13</td><td>1/65</td></tr>
+              <tr><th scope="row">72</th><td>1/30</td><td>1/13</td><td>1/390</td></tr>
+              <tr><th scope="row">74</th><td>−2/15</td><td>1/3</td><td>−2/45</td></tr>
+              <tr><th scope="row">76</th><td>−3/10</td><td>1/3</td><td>−1/10</td></tr>
+            </tbody>
+          </table>
+          <p>The smallest bound is <b>−1/10</b> at <i>V</i> = 76. This is one term in a sum. The certificate tests the full inequality for each degree pair, including pairs that may never occur in a graph.</p>
+          <details><summary>How the gap is bounded</summary>
+            <p>Here <span class="math">W<sub>ij</sub> = 1 − R<sub>ij</sub></span>. The upper bound in §10 gives <span class="math">R<sub>ij</sub> ≤ 12/13</span>. Shorting all other vertices together gives <span class="math">R<sub>ij</sub> ≥ 2/3</span>. Subtract from one to get the gap interval.</p>
+          </details>
+        </aside>
+      </div>
+    </div>
+  </section>
+  <section id="checks" aria-labelledby="checks-title">
+    <div class="wrap">
+      <div class="eyebrow">Evidence &nbsp; / &nbsp; Version 1.0</div>
+      <h2 id="checks-title">Reproduce the calculations</h2>
+      <div class="duo">
+        <div>
+          <ul class="ranges">
+            <li><b>n = 3–11</b><span>Exact graph searches, including a separate threshold argument at order 11. <a href="Kemeny_All_Orders.pdf#page=18">§13</a></span></li>
+            <li><b>n = 12–399</b><span>Degree certificates cover 6,328 intervals. Two implementations check 214,637,177 degree-pair inequalities. <a href="Kemeny_All_Orders.pdf#page=14">§§10–12</a></span></li>
+            <li><b>n ≥ 400</b><span>A structural argument forces a universal vertex. A rational check covers 4,096 rectangles in the proof. <a href="Kemeny_All_Orders.pdf#page=2">§§2–5</a></span></li>
+          </ul>
+          <p><a href="Kemeny_All_Orders.pdf#page=9">Sections 6–9</a> treat graphs with a universal vertex at every order. The computational checks support the finite steps. The analytic arguments still need independent review.</p>
+        </div>
+        <div class="panel">
+          <ul class="files">
+            <li><a href="Kemeny_All_Orders.pdf">Preprint · PDF</a><small>The theorem, proof and replication guide.</small></li>
+            <li><a href="Kemeny_Verification.ipynb" download>Download the verification notebook</a><small>Python and C++ checks with the certificate data embedded.</small></li>
+            <li><a href="https://github.com/henryksobon300-code/my-work-henryk-sobon/blob/main/research/kemeny/README.md">Read the replication notes</a><small>Scope, environment and expected checks.</small></li>
+            <li><a href="CITATION.cff" download>Download the citation</a><small>Author, version and preferred citation in CFF format.</small></li>
+            <li><a href="SHA256SUMS" download>Download SHA-256 checksums</a><small>Compare the files against this version’s manifest.</small></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="wrap">
+  <p><strong>Version 1.0</strong> · 22 December 2026 · First public version · <a href="https://doi.org/10.5281/zenodo.25515577">DOI 10.5281/zenodo.25515577</a></p>
+  <h3>Author and contributions</h3>
+  <p><a href="LICENSE">Text and verification data · CC BY 4.0</a> · <a href="LICENSE-MIT">Verification code · MIT</a></p>
+  <p>I am Henryk Soboń, an independent researcher in Sandefjord, Norway. I directed the research and used OpenAI ChatGPT extensively for derivations, proof development, code, computations, literature searches and writing. The preprint awaits independent review. Priority has not been established.</p>
+  <div class="links"><a href="../../">Research portfolio</a><a href="../../#papers">All working papers</a><a href="https://orcid.org/0009-0007-3910-8480">ORCID ↗</a><a href="#top">Back to top ↑</a></div>
+</footer>
+<script>
+(() => {
+  'use strict';
+  // All calculations use integers. In particular, the order never passes through a floating-point square root.
+  const form = document.getElementById('order-form');
+  const field = document.getElementById('order');
+  const output = document.getElementById('answer');
+  const samples = [...form.querySelectorAll('[data-n]')];
+  function isqrt(x) {
+    let lo = 0n, hi = x + 1n;
+    while (hi - lo > 1n) {
+      const mid = (hi + lo) / 2n;
+      if (mid * mid <= x) lo = mid;
+      else hi = mid;
+    }
+    return lo;
+  }
+  function fraction(p, q) {
+    let a = p < 0n ? -p : p, b = q;
+    while (b) [a,b] = [b,a%b];
+    return q === a ? String(p/a) : String(p/a) + '/' + String(q/a);
+  }
+  function value(n, h) {
+    const m = n - 1n, s = m / h, b = m % h, c = h - b, t = s + 1n;
+    const volume = m + c*s*s + b*t*t;
+    const cube = c*s*s*s + b*t*t*t;
+    const denom = (s+1n)*(t+1n);
+    const sum = 2n*(c*s*s*(t+1n) + b*t*t*(s+1n));
+    return {p:sum*volume-cube*denom, q:denom*volume, s,b,c,t,h};
+  }
+  function evaluateOrder(n) {
+    const T2 = 2n*n-1n;
+    const a = (1n + isqrt(T2)) / 2n, u = n - 1n - 2n*a*a;
+    let h = (u === -2n || u >= 1n) ? a + 1n : a;
+    if (n === 3n || n === 7n) h = 2n;
+    const choices = (n === 9n ? [2n,3n] : [h]).map(k => value(n,k));
+    const nearest = a + (T2 > 4n*a*a ? 1n : 0n);
+    return {choices, nearest};
+  }
+  function parts(v) {
+    const group = (k,s) => k + (k === 1n ? ' clique of size ' : ' cliques of size ') + s;
+    return group(v.c,v.s) + (v.b ? ' and ' + group(v.b,v.t) : '');
+  }
+  function line(text, className) {
+    const el = document.createElement('span');
+    el.className = className;
+    el.textContent = text;
+    output.append(el);
+  }
+  function show() {
+    const raw = field.value.trim();
+    const n = /^[0-9]{1,7}$/.test(raw) ? BigInt(raw) : 0n;
+    const valid = n >= 3n && n <= 1000000n;
+    samples.forEach(button => button.setAttribute('aria-pressed',String(valid && BigInt(button.dataset.n) === n)));
+    field.setAttribute('aria-invalid',String(!valid));
+    output.replaceChildren();
+    if (!valid) {
+      line('Enter a whole number from 3 to 1,000,000 using digits only.', 'extra');
+      return;
+    }
+    const {choices,nearest} = evaluateOrder(n), best = choices[0];
+    line('K = ' + fraction(best.p,best.q),'value');
+    choices.forEach(v => line('One hub + ' + parts(v) + '.', 'parts'));
+    if (n === 5n) line('The five-cycle gives the same value.','extra');
+    if (n === 9n) line('Both splits give the same value.','extra');
+    if (!choices.some(v => v.h === nearest)) {
+      if (nearest < 2n) line('Rounding gives a complete graph of diameter one.','extra');
+      else {
+        const other = value(n,nearest);
+        const gain = fraction(best.p*other.q-other.p*best.q,best.q*other.q);
+        line('Rounding gives ' + nearest + ' cliques and K = ' + fraction(other.p,other.q) + '. The proposed choice gains ' + gain + '.', 'extra');
+      }
+    }
+  }
+  form.addEventListener('submit', event => {event.preventDefault();show();});
+  field.addEventListener('input',show);
+  samples.forEach(button => button.addEventListener('click',() => {field.value = button.dataset.n;show();}));
+  show();
+  form.closest('.demo').hidden = false;
+})();
+</script>
+</body>
+</html>

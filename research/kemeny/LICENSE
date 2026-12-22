@@ -1,0 +1,11 @@
+Kemeny’s constant on graphs of diameter two
+Version 1.0 · Henryk Soboń · 2026
+
+Copyright © 2026 Henryk Soboń, to the extent he holds the rights.
+
+The author's original paper, documentation, explanatory notebook text and verification data, including the supplied coefficients, plot coordinates and reference outputs, are offered under Creative Commons Attribution 4.0 International (CC BY 4.0) to the extent rights apply.
+https://creativecommons.org/licenses/by/4.0/legalcode
+
+The author's original verification code in the notebook, including the Python, C++ and shell source it contains, is offered under the MIT License. The full notice is in LICENSE-MIT.
+
+Each license applies only to the material specified above. This notice does not change any third-party rights or the terms of external dependencies and cited works.

@@ -75,13 +75,13 @@ a.skip{position:absolute;left:-9999px;top:7px;background:#253651;color:#fff;padd
 .uses .inline-links a,.uses .meta a{padding:6px 0}
 .overview a{flex-direction:column;align-items:flex-start;gap:4px}.overview b{text-align:left}.item{overflow-wrap:anywhere}
 }
-#papers .dpp-feature{grid-column:1/-1;border-left:3px solid #7cd5c8;background:linear-gradient(108deg,#142732,#151e2c 78%)}
-#papers .dpp-feature h3{font-size:clamp(1.2rem,2.3vw,1.46rem);max-width:43em;text-wrap:balance}
-#papers .dpp-feature h3 a{color:var(--ink);text-decoration:none}
-#papers .dpp-feature h3 a:hover{text-decoration:underline}
-#papers .dpp-feature p{max-width:82ch}
-#papers .dpp-feature a{overflow-wrap:anywhere}
-#papers .dpp-feature div:last-child a{display:inline-flex;align-items:center;min-height:42px;padding:4px 0}
+#papers .paper-feature{grid-column:1/-1;border-left:3px solid #7cd5c8;background:linear-gradient(108deg,#142732,#151e2c 78%)}
+#papers .paper-feature h3{font-size:clamp(1.2rem,2.3vw,1.46rem);max-width:43em;text-wrap:balance}
+#papers .paper-feature h3 a{color:var(--ink);text-decoration:none}
+#papers .paper-feature h3 a:hover{text-decoration:underline}
+#papers .paper-feature p{max-width:82ch}
+#papers .paper-feature a{overflow-wrap:anywhere}
+#papers .paper-feature div:last-child a{display:inline-flex;align-items:center;min-height:42px;padding:4px 0}
 #papers>p.small{margin-top:17px}
 </style>
 </head>
@@ -424,9 +424,20 @@ a.skip{position:absolute;left:-9999px;top:7px;background:#253651;color:#fff;padd
 <section id="papers" aria-labelledby="papers-title">
 <div class="kicker">Open for independent assessment</div>
 <h2 id="papers-title">Working papers</h2>
-<p class="section-intro">Four discussions cover three topics. Each links to a calculation or proof you can check. The original CSS thread preserves the version history.</p>
+<p class="section-intro">Each topic links to a calculation or proof you can check. The original CSS thread preserves the version history.</p>
 <div class="grid">
-<article class="item dpp-feature" id="repeated-dpp">
+<article class="item paper-feature" id="kemeny">
+<div class="overline">Graph theory · 22 December 2026 · Independent review pending</div>
+<h3><a href="research/kemeny/">Kemeny’s constant on graphs of diameter two</a></h3>
+<p>Which graph of diameter two makes a random walk wait longest for a target drawn from stationarity? On nine vertices two different arrangements of cliques give the same value, 48/5. Explore the proposed classification and calculate the value for another order.</p>
+<div class="inline-links review-links"><a href="research/kemeny/Kemeny_All_Orders.pdf">Read the preprint ↗</a>
+<a href="research/kemeny/#calculator">Exact calculator</a>
+<a href="research/kemeny/#resistance">Resistance</a>
+<a href="research/kemeny/#windmills">Clique sizes</a>
+<a href="research/kemeny/#certificate">Degree bounds</a>
+<a href="research/kemeny/#checks">Notebook and checks</a></div>
+</article>
+<article class="item paper-feature dpp-feature" id="repeated-dpp">
 <div class="overline">Randomized least squares</div>
 <h3><a href="research/repeated-dpp/">Sharp second-order risk for pooled least squares with repeated projection DPPs</a></h3>
 <p>Can a sampling method that always covers both directions still give a higher probability for a particular event? Change the threshold to see the comparison reverse. Then check a separate risk bound for 28 pooled blocks.</p>

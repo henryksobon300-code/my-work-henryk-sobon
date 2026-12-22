@@ -1,13 +1,14 @@
 # Working papers
 
-Henryk Soboń · Independent researcher, Sandefjord, Norway · 21 December 2026
+Henryk Soboń · Independent researcher, Sandefjord, Norway · 22 December 2026
 
-Four discussions cover three research topics. Each discussion includes a worked example or a way to reproduce the calculation. These are research drafts awaiting independent assessment.
+Each topic includes a worked example or a way to reproduce the calculation. These research drafts await independent assessment.
 
 ## Choose a question
 
-| Discussion | What can a reader check? | Paper or calculation |
+| Topic | What can a reader check? | Paper or calculation |
 | --- | --- | --- |
+| [Kemeny’s constant](https://henryksobon300-code.github.io/my-work-henryk-sobon/research/kemeny/) | Which graphs of diameter two maximize the expected hitting time of a stationary target? Compare the tie on nine vertices. | [Preprint](../kemeny/Kemeny_All_Orders.pdf) · [Exact calculator](https://henryksobon300-code.github.io/my-work-henryk-sobon/research/kemeny/#calculator) |
 | [#4 · Dimension spectrum](https://github.com/henryksobon300-code/my-work-henryk-sobon/issues/4) | Which residual dimensions can produce the same signed graph? Check the construction for every intermediate dimension. | [Theorem 3.1](Erasure_pairs.pdf) |
 | [#6 · Counting erasures](https://github.com/henryksobon300-code/my-work-henryk-sobon/issues/6) | How can three X-sector pairs and four Z-sector pairs give six distinct failures? Run the 18-qubit example. | [Sections 7 and 8](Erasure_pairs.pdf) |
 | [#5 · Volume sampling](https://github.com/henryksobon300-code/my-work-henryk-sobon/issues/5) | How far can the covariance move when the set of possible samples changes? | [Theorems 1–2 and 6–8](../volume-sampling/Volume_sampling_covariance_limits.pdf) |
@@ -53,8 +54,20 @@ Two equally likely directions give a probability of 1 under a projection DPP and
 
 **Feedback requested.** Does the two-point example meet the intended assumptions? Can the finite bound be recovered independently from [the three moments](../repeated-dpp/Checks/palm_results.txt)? The proposed general expansion still awaits independent review.
 
+## 4. Kemeny’s constant on graphs of diameter two
+
+[Preprint](../kemeny/Kemeny_All_Orders.pdf) · [Version 1.0 on Zenodo](https://doi.org/10.5281/zenodo.25515577) · [Worked examples](https://henryksobon300-code.github.io/my-work-henryk-sobon/research/kemeny/) · [Verification notebook](../kemeny/Kemeny_Verification.ipynb) · [Replication notes](../kemeny/README.md)
+
+I propose that every maximizer except the five-cycle consists of a hub joined to disjoint cliques whose sizes differ by at most one. The proposed classification combines exact searches through order 11, degree certificates for orders 12–399 and a structural argument from order 400. Independent review is pending.
+
+- **[Resistance](https://henryksobon300-code.github.io/my-work-henryk-sobon/research/kemeny/#resistance)** · Does the argument for the degree bound account for all equality cases?
+- **[Clique sizes](https://henryksobon300-code.github.io/my-work-henryk-sobon/research/kemeny/#windmills)** · Has an earlier optimization explained why nearest-integer rounding fails in opposite directions at orders 17 and 19?
+- **[Degree certificates](https://henryksobon300-code.github.io/my-work-henryk-sobon/research/kemeny/#certificate)** · Is the endpoint argument valid when a coefficient changes sign within one interval of degree sums?
+
+[Reproduce the calculations](https://henryksobon300-code.github.io/my-work-henryk-sobon/research/kemeny/#checks) or consult the [verification files](../kemeny/).
+
 ## Review and attribution
 
-I developed the research framework and directed the studies. ChatGPT assisted substantially with the derivations, code, literature review and writing. The checks are author-side tests. I welcome references, corrections and counterexamples in the four current discussions.
+I developed the research framework and directed the studies. ChatGPT assisted substantially with the derivations, code, literature review and writing. The checks are author-side tests. I welcome references, corrections and counterexamples on any of these questions.
 
 [Research portfolio](https://henryksobon300-code.github.io/my-work-henryk-sobon/#papers)

@@ -106,7 +106,15 @@ These are intentionally separate from the eight merged author PRs listed above. 
 
 ## Working papers open for review
 
-[Four discussions across three topics, with CSS version history](research/papers/) · 21 December 2026 · Independent assessment pending
+[Research questions and version history](research/papers/) · 22 December 2026 · Independent assessment pending
+
+### Kemeny’s constant on graphs of diameter two
+
+[Read the preprint](research/kemeny/Kemeny_All_Orders.pdf) · [Version 1.0 on Zenodo](https://doi.org/10.5281/zenodo.25515577) · [Explore the two graphs on nine vertices](https://henryksobon300-code.github.io/my-work-henryk-sobon/research/kemeny/) · [Exact calculator](https://henryksobon300-code.github.io/my-work-henryk-sobon/research/kemeny/#calculator) · [Verification files](research/kemeny/)
+
+For a fixed number of vertices and diameter exactly two, which graphs maximize the expected time for a simple random walk to reach a target drawn from stationarity? I propose a classification for every order from three onwards. Two distinct graphs tie at order five and another two at order nine. This computer-assisted preprint awaits independent review.
+
+[Check the resistance bound](https://henryksobon300-code.github.io/my-work-henryk-sobon/research/kemeny/#resistance) · [Compare clique sizes](https://henryksobon300-code.github.io/my-work-henryk-sobon/research/kemeny/#windmills) · [Inspect a degree certificate](https://henryksobon300-code.github.io/my-work-henryk-sobon/research/kemeny/#certificate) · [Reproduce the calculations](https://henryksobon300-code.github.io/my-work-henryk-sobon/research/kemeny/#checks)
 
 ### Sharp second-order risk for pooled least squares with repeated projection DPPs
 

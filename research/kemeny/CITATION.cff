@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: Please cite the working paper below when using the results or verification materials.
+type: software
+title: Verification notebook for Kemeny’s constant on graphs of diameter two — Exact maximizers for every order
+version: '1.0'
+authors:
+- family-names: Soboń
+  given-names: Henryk
+  orcid: https://orcid.org/0009-0007-3910-8480
+keywords:
+- Kemeny constant
+- random walks
+- effective resistance
+- extremal graph theory
+- computer-assisted proof
+preferred-citation:
+  type: unpublished
+  authors:
+  - family-names: Soboń
+    given-names: Henryk
+    orcid: https://orcid.org/0009-0007-3910-8480
+  title: Kemeny’s constant on graphs of diameter two — Exact maximizers for every order
+  year: 2026
+  version: '1.0'
+  notes: Working paper. Independent review pending.
+  doi: 10.5281/zenodo.25515577
+  license: CC-BY-4.0
+url: https://doi.org/10.5281/zenodo.25515577
+license:
+- MIT
+- CC-BY-4.0
+date-released: '2026-12-22'
