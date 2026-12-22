@@ -1,78 +1,36 @@
-# MathemaSpace: dokładny wynik dla opublikowanego kodu kwantowego
+# Dokładna odległość kodu CSS na 1000 kubitach
 
-Data badania: 28 października 2026.
+**Wynik.** Dla ustalonych macierzy kodu `[[1000,406,6]]` zachodzi **d_X = d_Z = d = 6**. Kod ma 1000 kubitów fizycznych i 406 logicznych. Najmniejszy nietrywialny operator logiczny działa na sześciu kubitach.
 
-**Wynik:** dla konkretnych macierzy kodu `[[1000,406,≤6]]` autorstwa @hirobumii wykazaliśmy `d_X=d_Z=d=6`. Publiczny katalog podawał świadectwa `d≤6`, a przy certyfikacie informację „none yet”. Uzupełnieniem jest dowód, że nie istnieje niezerowy błąd z zerowym syndromem o wadze od 1 do 5. Kod i operatory o wadze 6 nie są naszym wynalazkiem.
+## Co zostało udowodnione
 
-## Co jest nowe, a co było znane
+Autor kodu, @hirobumii, opublikował [macierze i dwa operatory wagi sześć](https://github.com/unitaryfoundation/qldpc-challenge/pull/3863). Każdy z nich ma zerowy syndrom i leży poza odpowiednią przestrzenią stabilizatorów. To daje górną granicę sześć.
 
-- Znane: konstrukcja lifted product, grupa `C5⋊C20`, parametry 1000 i 406, macierze kontroli, waga kontroli 8 i operatory o wadze 6. Autor kodu: **@hirobumii**, PR #3863.
-- Otrzymane w tym badaniu: jawny dowód dolnej granicy 6 dla dokładnie tych macierzy, sprawdzalny certyfikat i osobny weryfikator.
-- Status nowości: w sprawdzonym wpisie, notatce autora, PR i komentarzach nie znalazłem takiego dowodu. Wyszukiwanie parametrów i identyfikatora nie znalazło wcześniejszego certyfikatu. To **kandydat na nowy wynik certyfikacyjny dla znanej instancji**, nie potwierdzone pierwszeństwo światowe ani nowa ogólna metoda matematyczna.
-- Nie dowiedziono przewagi MathemaSpace nad pracą bez silnika. Drugi program potwierdza matematykę także bez niego. Jeden poprawny wynik nie dowodzi uniwersalnej poprawności całego procesu odkrywania.
+Henryk Soboń przedstawił 28 października 2026 r. [dowód dolnej granicy](PROOF.md) przygotowany z pomocą GPT. Dla wskazanych macierzy żaden niezerowy wektor o wadze od jednego do pięciu nie należy do odpowiedniego jądra. Obie granice wyznaczają dokładną odległość.
 
-## Znaczenie praktyczne
+Autor kodu niezależnie sprawdził argument, sformalizował go w Lean i zgłosił certyfikat. Projekt przyjął [PR #4226](https://github.com/unitaryfoundation/qldpc-challenge/pull/4226) 30 października 2026 r.
 
-W standardowym modelu stabilizatorowym odległość 6 oznacza możliwość wykrycia dowolnego niezerowego błędu Pauliego o wadze do 5 oraz istnienie procedury korygującej dowolne błędy o wadze do 2. Nie jest to pomiar działania procesora, czas dekodowania ani ocena odporności na błędy obwodu. Wykluczenie wszystkich małych błędów daje mocniejsze uzasadnienie niż samo to, że losowa heurystyka nie znalazła kontrprzykładu.
+## Dlaczego dolna granica wynosi sześć
 
-## Proces: zależności przed poszukiwaniem reprezentacji
+W każdym sektorze rozpatrujemy macierz o 900 kolumnach typu VV i 100 typu CC. Kolumna VV odpowiada krawędzi w jednym z trzech rozłącznych grafów. Kolumna CC wyznacza parę końców w każdym z nich. Aby syndrom zniknął, wierzchołki nieparzystego stopnia wybranych krawędzi VV muszą w każdym grafie pokrywać się z końcami występującymi nieparzystą liczbę razy w wybranych kolumnach CC.
 
-1. **Zamrożenie obiektu.** Ustalamy commit i sumę SHA-256 wejścia. Nie pracujemy na samej etykiecie `[[1000,406,6]]`, bo etykieta nie jest dowodem.
-2. **Odtworzenie relacji.** Z definicji grupy i generatorów budujemy wszystkie 300 kontroli w każdym sektorze. Wykazujemy zgodność przestrzeni wierszy z 297 opublikowanymi kontrolami. Skrócenie macierzy nie może zmienić rozważanego jądra.
-3. **Podział po strukturze, nie po dziedzinie danych.** Pierwsze 900 współrzędnych to krawędzie VV w trzech rozłącznych blokach syndromu; ostatnie 100 to CC, których każdy wybór wytwarza po dwa końce w każdym z trzech bloków.
-4. **Minimalne zależności potrzebne do dolnej granicy.** Potrzebujemy: braku cykli VV krótszych niż 6, braku małych zbiorów niezmienniczych CC, kosztu co najmniej 5 krawędzi dla jednego CC oraz niezgodności warunków dla pary CC. Te cztery zobowiązania są osobno sprawdzane.
-5. **Dostarczona silnikowi reprezentacja.** Podajemy 100 stanów grupy, sześć przejść i obserwacje `j mod m`. Sprawdzamy `m=1,2,4,5,10,20`. V13 buduje ilorazy i weryfikuje zachowanie przejść oraz obserwacji.
-6. **Zbyt mało informacji.** Ilorazy do `m=10` zachowują swoje obserwacje, ale dają za słabą granicę długości ścieżek. Nie nazywamy tego dowodem niemożliwości zadania.
-7. **Wystarczający iloraz.** `m=20` daje sumy kosztów VV co najmniej 7 i 5. Użycie tych wartości wymaga dowodu, że obraz każdej ścieżki jest ścieżką tej samej długości. Granica działa w kierunku: odległość w ilorazie ≤ odległość oryginalna.
-8. **Dowód globalny.** Rozpatrujemy wszystkie możliwe liczby CC w błędzie wagi ≤5: 0,1,2,3,4,5. Każdy przypadek prowadzi do sprzeczności. Pełny argument jest w `PROOF.md`.
-9. **Górna granica.** Oryginalne operatory wagi 6 sprawdzamy algebraicznie: zerowy syndrom i brak przynależności do przestrzeni stabilizatorów. Z `d≥6` i `d≤6` otrzymujemy `d=6`.
-10. **Osobny sprawdzian.** Drugi program buduje kolumny zamiast wierszy, używa innej eliminacji GF(2), sprawdza brak krótkich cykli przez dwudzielność i wspólnych sąsiadów, wylicza odległości bez ilorazu i sprawdza wszystkie 4950 par CC. Oba programy zgadzają się co do wyniku.
+| Liczba wybranych kolumn CC | Dlaczego łączna waga nie może wynosić od 1 do 5 |
+| --- | --- |
+| 0 | Niepusty zbiór krawędzi o parzystych stopniach zawiera cykl. Każdy cykl ma co najmniej sześć krawędzi. |
+| 1 | W każdym grafie trzeba połączyć dwa końce. Najmniejsza suma trzech odległości wynosi 7 w obu sektorach. Do dowodu wystarcza 5. |
+| 2 | Każdy graf wymaga co najmniej jednej krawędzi. Do dyspozycji są najwyżej trzy. Żadna z 4950 par nie daje po dwa końce we wszystkich trzech grafach jednocześnie. |
+| 3, 4 lub 5 | Cykle odpowiednich permutacji mają długość 20. Tak mały, niepusty zbiór nie może być niezmienniczy. Potrzebna jest co najmniej jedna krawędź w każdym grafie, więc łączna waga wynosi co najmniej sześć. |
 
-## Co dokładnie zrobił silnik
+Pełny dowód zawiera definicje grafów, sprawdzenie równoważności przestrzeni wierszy i przejście od obu sektorów do odległości kwantowej. Wniosek dotyczy ustalonego modelu stabilizatorowego. Nie wyznacza odporności konkretnego urządzenia ani czasu dekodowania.
 
-Użyty oryginał to `V13.py`, SHA-256:
+## Jak sprawdzić wynik
 
-`d7b7a130d12432b6a6add9c65fee6195a8353cab21d335dcdc61600095c2ea54`.
-
-Wywołaliśmy `minimize_moore` 12 razy oraz `verify_bridge` 12 razy. Pełne argumenty i odpowiedzi wszystkich 24 wywołań są w JSONL. Rodzinę obserwacji oraz twierdzenie o małych błędach przygotował asystent. V13 nie został przedstawiony jako generator dowolnych praw naukowych. W tym badaniu nie wykonywaliśmy V12, V14 ani CORE013; ich kopie w części prywatnej są materiałem pomocniczym wyraźnie oznaczonym jako nieużyty w dowodzie.
-
-## Zakres zadania z GitHuba
-
-Wybrano otwarte [#4162](https://github.com/unitaryfoundation/qldpc-challenge/issues/4162), dotyczące kodów o dużej liczbie kubitów logicznych. Sprawdzono jego stan: otwarte, bez komentarzy. Istniejący kod `[[1000,406,≤6]]` pasuje do wskazanego obszaru. Nasz wynik uzupełnia jego certyfikację, ale **nie stanowi nowego kodu, nowego punktu Pareto ani zamknięcia całego zgłoszenia**.
-
-Pierwszy pomysł z prostym produktem hipergrafowym został odrzucony: znana konstrukcja dawała gorszy kod niż już istniejący wpis. To odrzucenie oraz pozostałe sprawdzone tropy zapisano w `RESEARCH_LOG.json`. Nie oznaczamy ich jako odkryć.
-
-## Jak odtworzyć wynik bez wiedzy z tej rozmowy
-
-W części pełnej:
+Pobierz [pakiet weryfikacyjny](../../MathemaSpace_D6_PUBLIC.zip), rozpakuj go i uruchom w jego katalogu poniższe polecenie. Wystarczy Python od wersji 3.10 z biblioteką standardową. Po pobraniu pakietu obliczenia działają bez internetu.
 
 ```sh
-python3 reproduce.py
-python3 independent_check.py
+python3 independent_check.py --math-only --out rerun
 ```
 
-W części publicznej:
+Porównaj `rerun/independent_check.json` z dołączonym `results/independent_check.json`. Oczekiwane rangi wynoszą 297 i 297, a liczba kubitów logicznych wynosi 1000 − 297 − 297 = 406. Program sprawdza oba operatory wagi sześć oraz założenia lematu dla obu sektorów. W próbie kontrolnej odrzuca podstawioną permutację identycznościową.
 
-```sh
-python3 independent_check.py --math-only
-```
-
-Potrzebny jest Python ≥3.10. Bez instalowania bibliotek, internetu i kont. Pełna paczka ma też pojedynczy plik `.py`, który rozpakowuje wszystkie źródła i wykonuje oba programy. Końcowe wyniki, sumy plików i log odtworzenia są dołączone. Dowód nie polega na pełnym przeglądzie około `binom(1000,5)` podpór; wykorzystuje lemat grafowy wykluczający je jednocześnie.
-
-## Prywatność i kompletność
-
-Paczka **PUBLIC** zawiera publiczny kod kwantowy, nowy tekst dowodu, mój niezależny weryfikator i wyniki matematyczne. Nie zawiera źródeł prywatnego silnika, maili ani zawartości Drive. Można ją pokazać publicznie z zachowaniem dołączonych informacji o autorze i licencji materiału z repozytorium.
-
-Paczka **PRIVATE_FULL** oraz pojedynczy pełny `.py` zawierają oryginalne kody MathemaSpace i pełne ślady ich wywołań. Traktuj je jako prywatne; sam wynik matematyczny nie wymaga ujawnienia tych kodów.
-
-Kompletność dotyczy tego wyniku: wejścia, użytego V13, obu programów, wszystkich 24 wywołań silnika, odrzuconych ilorazów, dowodu, certyfikatu, środowiska i procedury. To nie jest kopia wszystkich Twoich kont, wszystkich poprzednich rozmów ani całego stanu wewnętrznego modelu. Nie wykonano nowego pełnego audytu Gmaila, Drive i wszystkich notatników Colab w ramach tego eksperymentu. Wstępne wyszukiwania i pierwszy test struktury nie mają pełnego surowego dziennika każdej czynności; luka jest jawna. Cały rdzeń końcowego wyniku odtwarza się z dołączonych źródeł.
-
-## Źródła i sprawdzenie nowości
-
-- [Zamrożony kod](https://github.com/unitaryfoundation/qldpc-challenge/blob/9587d1aa54e98aa49caacf4a2cb358424e70160e/codes/1000-406-6.json) i [notatka autora](https://github.com/unitaryfoundation/qldpc-challenge/blob/9587d1aa54e98aa49caacf4a2cb358424e70160e/notes/1000-406-6.md).
-- [PR #3863 i przegląd](https://github.com/unitaryfoundation/qldpc-challenge/pull/3863): opublikowano `upper_bound`; komentarz zatwierdzający nie zawiera dowodu dolnej granicy.
-- [Aktualna karta kodu](https://qecchallenge.com/codes/1000-406-6.html): `certificate none yet`, oba sektory `≤6` w dniu sprawdzenia.
-- Panteleev–Kalachev, [arXiv:2111.03654v2](https://arxiv.org/abs/2111.03654v2): znane podstawy nieabelowego lifted product. Nie przypisujemy sobie tej konstrukcji.
-- Bhardwaj i in., [arXiv:2607.28795v2](https://arxiv.org/html/2607.28795v2): znane nieabelowe kody, reprezentacje lewa/prawa i ograniczenia odległości. Nie znaleziono tam dokładnego rozpatrywanego certyfikatu; sam brak trafienia nie dowodzi pierwszeństwa.
-
-Stan publicznego katalogu oraz odpowiedzi API zapisano w `provenance/`. Pełny tekst prac nie jest przedrukowywany. Nie wysłano publikacji ani komentarza na GitHubie. Wynik czeka na niezależny przegląd zewnętrzny i ewentualne przyjęcie certyfikatu przez organizatorów.
+Plik `MANIFEST_SHA256.json` pozwala sprawdzić zgodność plików z wykazem. Uzasadnienie matematyczne wyniku podają lemat i analiza przypadków w [tekście dowodu](PROOF.md).

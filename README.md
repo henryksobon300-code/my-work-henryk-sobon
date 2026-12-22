@@ -4,7 +4,7 @@
 
 **Quantum error correction · qLDPC codes · formal verification · reproducible computational research**
 
-MathemaSpace is my relational reasoning architecture behind the research results presented here, including quantum-code proofs, formal verification, structural equivalences and scientific software fixes. GPT acts as a natural-language agent for operating the research tools. I develop the architecture, direct the research and submit the evidence for external review. The core engine is developed privately.
+I created MathemaSpace for computational research in quantum error correction, formal verification and scientific software. I develop the research tools, direct the work and submit results for external review. I use GPT extensively for mathematical reasoning, code and writing. The research software remains private. Individual records link to proofs, data, public verification code and independent reviews where available.
 
 The portfolio links to accepted contributions, external uses, reproducible experiments and pending research. [About MathemaSpace and its public research evidence](https://henryksobon300-code.github.io/my-work-henryk-sobon/#framework).
 

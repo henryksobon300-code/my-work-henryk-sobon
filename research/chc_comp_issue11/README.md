@@ -10,7 +10,6 @@ This page is a focused technical evidence index for [CHC-COMP issue #11](https:/
 - [Standalone generator + expected hashes](CHC_COMP_8X_STANDALONE_REPRODUCER_20261012.zip)
 - [Original discussion and Gidon's reproducibility request](https://github.com/chc-comp/chc-comp26-benchmarks/issues/11#issuecomment-6109149693)
 - [Published instructions supplied on 12 October](https://github.com/chc-comp/chc-comp26-benchmarks/issues/11#issuecomment-6119161771)
-- [Successful author-run GitHub Actions evidence](https://github.com/henryksobon300-code/Mathemaspace/actions/runs/36849827697)
 
 Reported ZIP SHA-256:
 

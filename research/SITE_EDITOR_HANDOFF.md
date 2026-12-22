@@ -47,7 +47,7 @@ Recommended menu: About / Verified contributions / Submitted results / Research 
 - Never present `CLOSED` as `MERGED` or external review as formal peer review.
 - Avoid ranking positions, invented publication counts, fabricated DOI/ORCID, company logos, institutional affiliations or unsupported performance percentages.
 - Latest statuses require a fresh GitHub check before updating.
-- No unpublished algorithms, patent-sensitive rotor internals or private project research sources without a separate IP review.
+- Keep unpublished methods, internal project records and private correspondence out of the public portfolio.
 - Private Gmail and research archives are *not* in this public repository.
 
 ## Next evidence milestones

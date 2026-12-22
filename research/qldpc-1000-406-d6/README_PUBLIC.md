@@ -1,23 +1,21 @@
-# Public exact-distance certificate
+# Exact distance of the 1,000-qubit CSS code
 
-The known @hirobumii code previously recorded as `[[1000,406,≤6]]` has
-`d_X=d_Z=d=6` for the fixed matrices bundled here.
+For the fixed matrices of the code constructed by @hirobumii, the minimum logical weights in the X and Z sectors are both six. Hence **d_X = d_Z = d = 6**.
 
-1. Read [`PROOF.md`](PROOF.md) for the proposed graph lemma and lower-bound argument.
-2. Download the [public ZIP archive](../../MathemaSpace_D6_PUBLIC.zip). The executable verifier, frozen matrices and `results/` outputs are **inside the ZIP**, not separately present in this GitHub folder.
-3. Extract the ZIP, locate `independent_check.py`, and run `python3 independent_check.py --math-only` with Python 3.10 or later from the extracted package. Review its run instructions and all dependency/input paths before use.
-4. Compare `results/independent_check.json` with the frozen input SHA-256 and the claims in the proof. This package is the original author-side replay. Subsequently @hirobumii independently checked the mathematical proof, implemented its core CC-support argument in Lean and merged a formal-tier certificate in [PR #4226](https://github.com/unitaryfoundation/qldpc-challenge/pull/4226) on 30 October 2026.
+The [original code and weight-six witnesses](https://github.com/unitaryfoundation/qldpc-challenge/pull/3863) establish the upper bound. Henryk Soboń supplied the [lower-bound proof](PROOF.md). The code author independently checked the argument, formalized it in Lean and contributed the formal certificate in [PR #4226](https://github.com/unitaryfoundation/qldpc-challenge/pull/4226), merged on 30 October 2026.
 
-No internet, additional private software, email, Drive or Colab access is intended to be needed for the packaged verification steps. This public package deliberately contains the independent
-mathematical check rather than the private engine implementation.
+[Wynik, dowód i instrukcja po polsku](WYNIK_I_PROCEDURA.md)
 
-The source quantum code and its weight-six logical operators are credited to
-@hirobumii, PR #3863 in `unitaryfoundation/qldpc-challenge`.
-The contribution here is the original exact-distance lower-bound proof by Henryk Soboń. The formal Lean adaptation and merged cert were authored by @hirobumii with explicit credit to Soboń for the original proof. Do not attribute the code construction or the certificate PR to Soboń, and do not claim a new code or a new worldwide mathematical theorem.
+## Check the result
 
-`MACHINE_HANDOFF.json` explains the representations and proof dependencies.
-`WYNIK_I_PROCEDURA.md` gives the Polish report; references to full/private
-reproduction files there describe the separate PRIVATE_FULL package.
+1. Download and extract the [public verifier ZIP](../../MathemaSpace_D6_PUBLIC.zip). It includes the frozen input, the proof, a Python verifier, the reference output, a checksum manifest and attribution files.
+2. From the extracted directory, run the following command with Python 3.10 or later. It uses only the standard library and writes to a separate directory so the reference output is preserved.
 
-This public archive is intended to exclude private research implementation and correspondence.
-Keep the included Apache license and attributions with the public source input.
+```sh
+python3 independent_check.py --math-only --out rerun
+```
+
+3. Compare `rerun/independent_check.json` with `results/independent_check.json`. Both ranks must be 297. The checker validates both weight-six witnesses, tests 4,950 pairs in each sector and rejects the identity permutation in the negative control.
+4. Read the case analysis in [§3 of the proof](PROOF.md). It shows why the checked graph conditions exclude errors of weight one through five. The separate Lean formalization is linked in the merged PR above.
+
+The claim concerns this code and these matrices. It gives no circuit-level performance guarantee. Keep the included license and attribution with the source input.

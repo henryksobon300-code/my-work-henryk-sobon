@@ -1,11 +1,11 @@
 # PUBLIC MATH-ONLY PROOF: TWO TRUSTED-CATALOGUE UPPER BOUNDS
 # Public source: qiskit-community/qcode-discovery, commit da9178fd65ffc2eec3dab46089f9879eb02d4b23.
 # Contains public polynomial parameters, explicit Pauli witnesses and an independently
-# implemented verifier. No original MathemaSpace engine, emails, GOLD or search heuristics.
+# implemented verifier. All inputs needed for verification are included below.
 # Upper bounds only. Repository novelty is a candidate status; global priority is not proved.
 """Standalone exact PBB Pauli-pair verifier. Python standard library only.
 
-Does not import the finder, its GF2 basis routines, or saved matrices.
+The check uses only the public inputs included here.
 Builds rows directly as sets of (X/Z, block, x, y) and checks commutation.
 An anticommuting pair in the centralizer proves both are non-stabilizers.
 """
