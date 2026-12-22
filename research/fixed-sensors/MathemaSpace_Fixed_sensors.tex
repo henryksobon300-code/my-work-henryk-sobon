@@ -1,0 +1,118 @@
+\documentclass[a4paper,11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,geometry,xcolor,hyperref,fancyhdr}
+\geometry{left=22mm,right=22mm,top=24mm,bottom=24mm,headheight=17pt,headsep=12pt,footskip=28pt}
+\definecolor{teal}{HTML}{006C69}
+\definecolor{navy}{HTML}{142C42}
+\definecolor{tint}{HTML}{E2F3EF}
+\hypersetup{colorlinks=true,urlcolor=teal,pdftitle={Loss of identifiability with fixed sensors},pdfauthor={Henryk Sobo\'n},pdfsubject={MathemaSpace research notes}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\bfseries\color{teal}MathemaSpace\quad / \quad IDENTIFIABILITY}
+\fancyhead[R]{\small\sffamily\color{navy}22 DEC 2026}
+\fancyfoot[L]{\small\sffamily\color{navy}HENRYK SOBO\'N\quad / \quad WORKING PAPER}
+\fancyfoot[R]{\small\sffamily\color{teal}\bfseries\thepage}
+\renewcommand{\headrulewidth}{.45pt}\renewcommand{\footrulewidth}{.45pt}
+\setlength{\parskip}{5pt}\setlength{\parindent}{0pt}
+\newcommand{\hd}[1]{\par\vspace{4pt}{\large\sffamily\bfseries\color{teal}#1}\par}
+\newcommand{\ttl}[1]{{\LARGE\bfseries\color{navy}#1\par}}
+\newcommand{\card}[1]{\lvert #1\rvert}
+\newcommand{\spt}{\operatorname{supp}}
+\begin{document}
+\raggedbottom
+\ttl{Loss of identifiability with fixed sensors}
+{\sffamily\bfseries\href{https://orcid.org/0009-0007-3910-8480}{Henryk Sobo\'n} \enspace $\cdot$ \enspace
+\href{https://henryksobon300-code.github.io/my-work-henryk-sobon/}{MathemaSpace} \enspace $\cdot$ \enspace Independent researcher, Norway}
+
+\textbf{Abstract.} Sending a single internal flow rate to infinity can destroy identifiability of a positive linear compartment model while both sensors and the input remain in place. In a four-state example all eight original rates are recovered globally. The three-state reduction has one-dimensional parameter fibres although every remaining rate affects the outputs individually. We determine sharp initial Markov data lengths and prove minimality under the stated sensor assumptions.
+
+{\small\textbf{Keywords.} structural identifiability, compartment model, parameter limit, Markov parameters}
+
+\textbf{Question.} Haque and Eisenberg [1, Conjecture 3.18] ask whether this loss must be due to insensitivity. Our example gives a negative answer in the original rate coordinates of Definition 2.7. The single-output restriction remains outside this claim.
+\hd{1 \quad A four-compartment model}
+Number the compartments $1,2,3,4$. Take zero initial values, one input $u$, outputs $(x_1,x_2)$ and eight independent positive rates $a,b,c,d,e,h,m,k$. With $w=a+h$, $v=b+c+m$ and $z=d+e$, let
+\[
+\begin{aligned}
+ x'_1&=-w x_1+d x_3+kx_4+u, & x'_2&=-v x_2+e x_3,\\
+ x'_3&=a x_1+b x_2-zx_3, & x'_4&=c x_2-kx_4 .
+\end{aligned}
+\]
+The leaks are $h$ and $m$. In the limit $k\to\infty$ along edge $4\to 1$, remove compartment 4 and redirect $2\to4$ to $2\to1$ with rate $c$ as in [1, Definitions 3.1--3.2]. Thus $kx_4$ becomes $cx_2$ in the first equation, and the second and third equations are unchanged. Both graphs are strongly connected. No rates merge.
+
+\hd{2 \quad Global recovery before the limit}
+Write $H_i=X_i/U$ for the two transfer functions with Laplace variable $s$, and put
+\[
+ P=ae,\quad q=d/e,\quad R(s)=(s+v)(s+z)-be=s^2+r_1s+r_0.
+\]
+Eliminating $X_3$ and $X_4$ gives identities of rational functions
+\[
+ T=\frac{H_2}{H_1}=\frac{P}{R(s)},\qquad
+ F=\frac{s+w-1/H_1}{T}=q(s+v)+\frac{kc}{s+k}.
+\]
+Indeed $(s+v)X_2=eX_3$ and $(s+k)X_4=cX_2$. As $TF=O(1/s)$, the limit of $1/H_1-s$ at infinity gives $w$. Since $P>0$ and $R$ is monic, $T$ determines $P,r_1,r_0$. The simple pole of $F$ at $-k$ has nonzero residue $kc$, giving $k,c$. Its polynomial part determines $q,v$. Finally
+\[
+\begin{aligned}
+ z&=r_1-v, & e&=z/(1+q), & d&=qe, & b&=(vz-r_0)/e,\\
+ a&=P/e, & h&=w-a, & m&=v-b-c .
+\end{aligned}
+\]
+This inverse works at every strictly positive point. The use of transfer ratios does not require the individual transfer functions to have uncancelled denominators.
+
+\hd{3 \quad What changes}
+For the reduced model $T$ is unchanged and $F_*=qs+B$, where $B=qv+c$. The pole that distinguished $c$ from $qv$ has disappeared. The data now determine precisely $(w,P,r_1,r_0,q,B)$, since conversely $H_{1*}=1/(s+w-TF_*)$ and $H_{2*}=TH_{1*}$.
+
+\newpage
+\ttl{The ambiguity and the exact data threshold}
+\hd{4 \quad A full one-dimensional family}
+Fix the six quantities recovered after the limit. Replace $v$ by $v+t$ and $c$ by $c-qt$. Recompute $z,e,d,b,a,h,m$ by the inverse formulas in Section 2. All rates stay positive for sufficiently small $|t|$, and both transfer functions are unchanged. Conversely every compatible positive rate vector arises this way, because choosing $v$ fixes $c=B-qv$ and then all other rates. The six quantities together with $v$ form smooth coordinates on the positive domain.
+
+Changing $a$ or $h$ alone changes $w$. Changing any one of $b,c,m,d,e$ alone changes $r_1=b+c+m+d+e$. In each case the indicated identifiable combination has derivative one. Hence no original rate has identically zero output sensitivity. The ambiguity comes from coordinated changes along a curve.
+
+For example, in the order $(a,b,c,d,e,h,m)$, the two vectors
+\[
+ (2,3,4,5,6,7,8),\qquad
+ (44/21,11/4,43/12,105/22,63/11,145/21,55/6)
+\]
+give identical reduced outputs. They correspond to $t=1/2$ and are distinguishable before reduction with the same $k>0$.
+
+\textbf{State-space check.} Let $A$ denote either state matrix, $b_0$ the first coordinate vector and $C$ the first two rows of the identity. By direct expansion the determinants of $[b_0,Ab_0,\ldots,A^{n-1}b_0]$ in dimensions four and three are $-a^3ce^2$ and $-a^2e$, respectively. For the four-state model the determinant of the stacked rows of $C$ and $CA$ is $-ek$. For the reduced model the first three such rows have determinant $d$. Both models are therefore controllable and observable throughout the positive domain.
+\hd{5 \quad Exactly how many initial coefficients suffice?}
+Let $M_j$ be the two-component coefficient of $s^{-j-1}$ in $(H_1,H_2)^\top$ at infinity, starting at $j=0$. Count the known leading vector $M_0=(1,0)^\top$. The shortest initial segments determining the entire transfer vector are \textbf{six vectors before reduction and five after reduction}.
+
+For $n=5$ or $6$, knowing $M_0,\ldots,M_{n-1}$ determines $1/H_1$ up to $O(s^{1-n})$ and $T$ up to $O(s^{-n})$, since $H_1\sim s^{-1}$ and $H_2\sim P s^{-3}$. We obtain $w$ from the constant term of $1/H_1$, and $P,r_1,r_0$ from the first three terms of $T$. The numerator of $F$ is $O(s^{-1})$ and $T\sim P s^{-2}$, so $F$ is known up to $O(s^{3-n})$. For $n=6$ we recover
+\[
+ F=qs+qv+kc\,s^{-1}-k^2c\,s^{-2}+O(s^{-3}).
+\]
+Dividing the coefficient of $s^{-2}$ by that of $s^{-1}$ gives $-k$, hence all eight rates follow. After reduction $n=5$ determines the entire affine $F_*$.
+
+\textbf{Sharpness.} Before reduction vary $c$ slightly, keeping $kc$ and $v$ fixed by adjusting $k,m$. Then $T$ stays fixed and the first change in $F$ is at $s^{-2}$. From $H_1=1/(s+w-TF)$ the first change in $H_1$ is at $s^{-6}$, and $H_2$ changes later. After reduction vary $b$ and compensate in $m$ to keep $v$ fixed. Then $F_*$ stays fixed, $r_0$ changes and $T$ first changes at $s^{-4}$. Consequently $H_{1*}$ and $H_{2*}$ first change at $s^{-5}$. All perturbations can be chosen strictly inside the positive domain. \hfill$\square$
+
+\newpage
+\ttl{Minimality and an independent check}
+\hd{6 \quad Minimal size under the same sensor assumptions}
+With two distinct retained state sensors, one unit input at a node and strong connectivity after a one-node contraction, a reduction from three states to two would measure the entire reduced state. Up to a known reordering, $C=I$ and the first three vectors give $b_0,Ab_0,A^2b_0$. A positive flow out of the input node to the other node makes $[b_0,Ab_0]$ invertible. Hence
+\[
+ A=[Ab_0,A^2b_0]\,[b_0,Ab_0]^{-1}.
+\]
+With one rate per edge or leak and no merging, off-diagonal entries and column sums recover all reduced rates. Four original states are thus necessary under these restrictions.
+
+\hd{7 \quad Reproducing the example from the state matrix}
+To check the family directly, write the reduced matrix as
+\[
+ A=\begin{pmatrix}-w&c&d\\0&-v&e\\a&b&-z\end{pmatrix}.
+\]
+Let $A_t$ denote the perturbed matrix of Section 4 and let $e_t=(z-t)/(1+q)$. The second state equation forces the new third state to be $(t x_2+e x_3)/e_t$ when the first two states stay fixed. In particular the map
+\[
+ L_t=\begin{pmatrix}1&0&0\\0&1&0\\0&t/e_t&e/e_t\end{pmatrix}
+\]
+is invertible on the positive domain. Direct multiplication gives $A_t L_t=L_t A$, $L_t b_0=b_0$ and $C L_t=C$. In the last row the only nontrivial simplification uses $b_t e_t=(v+t)(z-t)-r_0$. Thus $C A_t^j b_0=C A^j b_0$ for every $j\ge 0$, an independent verification of equality of the two impulse responses.
+
+The relevant distinction is between a family on which parameter combinations are fixed and an individual rate which has no effect at all. Identifiable combinations have a broader history in linear compartment models [2]. Here the same pair of state sensors survives the graph contraction, and the explicit inverse holds on the entire strictly positive domain. These results concern exact data. They give no noise tolerance guarantee when the flow rate is large but finite.
+\hd{Project and disclosure}
+{\small This work is part of Henryk Sobo\'n's MathemaSpace research project. OpenAI's ChatGPT contributed substantially to the mathematical reasoning, verification code, literature searches and drafting. The calculations are project checks. Independent review is welcome.}
+
+\hd{References}
+{\small [1] S. J. Haque and M. C. Eisenberg, \href{https://arxiv.org/pdf/2612.17408v1}{\emph{Effects of infinite parameter limits on the structural identifiability of linear compartment models}}, arXiv:2612.17408v1, p. 23 (Conjecture 40 in the HTML version).
+
+[2] N. Meshkat and S. Sullivant, \href{https://doi.org/10.1016/j.jsc.2013.11.002}{\emph{Identifiable reparametrizations of linear compartment models}}, Journal of Symbolic Computation (2014).}
+\end{document}

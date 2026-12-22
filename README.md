@@ -116,6 +116,12 @@ For a fixed number of vertices and diameter exactly two, which graphs maximize t
 
 [Check the resistance bound](https://henryksobon300-code.github.io/my-work-henryk-sobon/research/kemeny/#resistance) · [Compare clique sizes](https://henryksobon300-code.github.io/my-work-henryk-sobon/research/kemeny/#windmills) · [Inspect a degree certificate](https://henryksobon300-code.github.io/my-work-henryk-sobon/research/kemeny/#certificate) · [Reproduce the calculations](https://henryksobon300-code.github.io/my-work-henryk-sobon/research/kemeny/#checks)
 
+### MathemaSpace · Three working papers with interactive examples
+
+- **[An optimal pair covering on 47 points and exact halvings of a 94-point design](https://henryksobon300-code.github.io/my-work-henryk-sobon/research/covering-47/)** · [Test the covering](https://henryksobon300-code.github.io/my-work-henryk-sobon/research/covering-47/#example) · [PDF](research/covering-47/MathemaSpace_C47.pdf)
+- **[Loss of identifiability with fixed sensors](https://henryksobon300-code.github.io/my-work-henryk-sobon/research/fixed-sensors/)** · [Compare two systems](https://henryksobon300-code.github.io/my-work-henryk-sobon/research/fixed-sensors/#example) · [PDF](research/fixed-sensors/MathemaSpace_Fixed_sensors.pdf)
+- **[A sharp bound on input interactions in polynomial dynamics](https://henryksobon300-code.github.io/my-work-henryk-sobon/research/input-interactions/)** · [Try the bound](https://henryksobon300-code.github.io/my-work-henryk-sobon/research/input-interactions/#example) · [PDF](research/input-interactions/MathemaSpace_ODE.pdf)
+
 ### Sharp second-order risk for pooled least squares with repeated projection DPPs
 
 [Interactive two-point test](https://henryksobon300-code.github.io/my-work-henryk-sobon/research/repeated-dpp/#comparison) · [Risk expansion](https://henryksobon300-code.github.io/my-work-henryk-sobon/research/repeated-dpp/#risk) · [Finite lower bound](https://henryksobon300-code.github.io/my-work-henryk-sobon/research/repeated-dpp/#certificate) · [Code and 11 outputs](research/repeated-dpp/) · [Discussion · #7](https://github.com/henryksobon300-code/my-work-henryk-sobon/issues/7)

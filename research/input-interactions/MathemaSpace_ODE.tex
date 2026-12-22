@@ -1,0 +1,108 @@
+\documentclass[a4paper,11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,geometry,xcolor,hyperref,fancyhdr}
+\geometry{left=22mm,right=22mm,top=24mm,bottom=24mm,headheight=17pt,headsep=12pt,footskip=28pt}
+\definecolor{teal}{HTML}{006C69}
+\definecolor{navy}{HTML}{142C42}
+\definecolor{tint}{HTML}{E2F3EF}
+\hypersetup{colorlinks=true,urlcolor=teal,pdftitle={A sharp bound on input interactions in polynomial dynamics},pdfauthor={Henryk Sobo\'n},pdfsubject={MathemaSpace research notes}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\bfseries\color{teal}MathemaSpace\quad / \quad POLYNOMIAL DYNAMICS}
+\fancyhead[R]{\small\sffamily\color{navy}22 DEC 2026}
+\fancyfoot[L]{\small\sffamily\color{navy}HENRYK SOBO\'N\quad / \quad WORKING PAPER}
+\fancyfoot[R]{\small\sffamily\color{teal}\bfseries\thepage}
+\renewcommand{\headrulewidth}{.45pt}\renewcommand{\footrulewidth}{.45pt}
+\setlength{\parskip}{5pt}\setlength{\parindent}{0pt}
+\newcommand{\hd}[1]{\par\vspace{4pt}{\large\sffamily\bfseries\color{teal}#1}\par}
+\newcommand{\ttl}[1]{{\LARGE\bfseries\color{navy}#1\par}}
+\newcommand{\card}[1]{\lvert #1\rvert}
+\newcommand{\spt}{\operatorname{supp}}
+\begin{document}
+\raggedbottom
+\ttl{A sharp bound on input interactions\\ in polynomial dynamics}
+{\sffamily\bfseries\href{https://orcid.org/0009-0007-3910-8480}{Henryk Sobo\'n} \enspace $\cdot$ \enspace
+\href{https://henryksobon300-code.github.io/my-work-henryk-sobon/}{MathemaSpace} \enspace $\cdot$ \enspace Independent researcher, Norway}
+
+\textbf{Abstract.} Consider a polynomial differential equation with constant inputs and a fixed reset. When each term has degree at most $d$ and uses at most $r$ distinct variables, we determine the greatest number of different inputs that can occur in a single Taylor monomial of a measured state. One scalar equation attains all permissible supports simultaneously. A seven-input contrast illustrates how to exclude a model class regardless of its hidden dimension.
+
+{\small\textbf{Keywords.} polynomial dynamics, interaction order, Taylor coefficients, rooted trees}
+
+\hd{1 \quad Setting and conclusion}
+Let $u=(u_1,\ldots,u_m)$ be constant in time. Consider $x'=F(x,u)$ with an arbitrary finite number of states, fixed $x(0)$ independent of $u$, and one measured state coordinate $x_i$. Each expanded monomial of each $F_j$ has total degree at most $d$ and uses at most $r$ distinct variables among all states and inputs, where $1\le r\le d$. A power counts as one variable. Coefficients are real. Translating the initial state to zero preserves both bounds.
+
+Write $x_i(t,u)-x_i(0)=\sum_{\ell\ge 1}t^\ell P_\ell(u)$ and let $s(\alpha)=\card{\spt\alpha}$ count the distinct inputs of $u^\alpha$. The series can be treated formally over $\mathbb R[u]$.
+
+\textbf{Theorem.} At every order $\ell\ge 1$, the maximum of $s(\alpha)$ over all systems in this class and all monomials with $[u^\alpha]P_\ell\ne 0$ is
+\begin{center}
+\setlength{\fboxsep}{9pt}\colorbox{tint}{\(\displaystyle
+ \min\{m,K_\ell\},\qquad K_\ell=r\ell-\left\lceil\frac{\ell-1}{d-r+1}\right\rceil .
+\)}
+\end{center}
+A single scalar equation with nonnegative coefficients attains these maxima at all orders simultaneously. It also contains every monomial that can occur at each order.
+
+\hd{2 \quad An equation containing all permitted terms}
+Define the finite set $D$ of pairs $(q,\beta)\in\mathbb N_0\times\mathbb N_0^m$ with
+$q+\lVert\beta\rVert_1\le d$ and $s(\beta)+\mathbf 1_{\{q>0\}}\le r$. Consider
+\[
+ Y'=G(Y,u),\qquad G(z,u)=\sum_{(q,\beta)\in D}z^q u^\beta,\qquad Y(0)=0 .
+\]
+Every coefficient of $Y$ is nonnegative by $\ell[t^\ell]Y=[t^{\ell-1}]G(Y,u)$. For any translated system, a contribution of order $\ell$ uses a local term with $q$ state factors counted with multiplicity and an input factor $u^\beta$. Thus $(q,\beta)\in D$. Each state factor has positive time order, and their orders sum to $\ell-1$. Inductively their monomials occur in $Y$ at those orders. The same contribution therefore occurs with positive coefficient in $Y$ after multiplication and integration. For $\ell=1$ only $q=0$ occurs. Since $Y$ itself is admissible, its monomial support equals the union over all such systems.
+\textbf{A small exclusion.} For $m=r=1$ and $d=2$, the scalar equation is $Y'=1+u+u^2+Y+Y^2$. The coefficient of $t^2$ is $(1+u+u^2)/2$. Thus $t^2u^3$ cannot occur even in higher dimension. A bound on the number of distinct inputs alone would miss this exclusion.
+\newpage
+\ttl{The sharp count and a six-input example}
+\hd{3 \quad From time order to a finite counting problem}
+Expanding the recursion for $Y$ gives a rooted tree. A node $(q,\beta)$ has $q$ children, one per factor of $Y$, and contributes $u^\beta$. Integration adds one time power at each node. A tree for $t^\ell u^\alpha$ thus has $\ell$ nodes, $\sum q=\ell-1$ and $\sum\beta=\alpha$.
+
+Conversely, every list of $\ell$ pairs in $D$ with these sums gives such a tree. For $\ell=1$ take one leaf. Otherwise put the positive-outdegree nodes in a chain and attach the remaining leaves to the free child positions. Their number is exactly the number of free positions. Each resulting term has positive coefficient in $Y$. Equivalently,
+\[
+ [t^\ell u^\alpha]Y>0\quad\Longleftrightarrow\quad
+ [z^{\ell-1}u^\alpha]G(z,u)^\ell>0 .
+\]
+Only positivity is asserted here. The two coefficients can differ.
+
+\hd{4 \quad Proof of the sharp bound}
+At a node with $q$ children the input support is bounded by $c(0)=r$ or, for $q>0$, by $c(q)=\min(r-1,d-q)$. Put $\delta(q)=r-c(q)$ and $a=d-r+1$. For $q>0$ we have $\delta(q)\ge1$ and $q\le d-r+\delta(q)\le a\delta(q)$. The same final inequality holds for $q=0$. Thus
+\[
+ s(\alpha)\le\sum c(q)=r\ell-\sum\delta(q)
+ \le r\ell-\left\lceil(\ell-1)/a\right\rceil .
+\]
+Split $\ell-1$ into $\lceil(\ell-1)/a\rceil$ positive parts of size at most $a$, taking no parts for $\ell=1$. Pad with zeros to obtain $\ell$ outdegrees. Every positive part has deficit one. This leaves $K_\ell$ input positions. Fill any $\min(m,K_\ell)$ positions with distinct inputs and leave the rest empty. These labels satisfy both constraints. Section 3 now gives a squarefree monomial attaining the bound. \hfill$\square$
+
+\hd{5 \quad What a fourth-order measurement can rule out}
+With $r=2$, $d=3$ and $\ell=4$, at most six distinct inputs can interact in one term. A direct example with zero initial states is
+\[
+ h'=u_1u_2+u_3u_4,\qquad w'=u_5 h^2,\qquad y'=u_6w .
+\]
+Then $y=t^4u_5u_6(u_1u_2+u_3u_4)^2/12$, so the six-input coefficient is $1/6$. A verified seven-input term at this order rules out the specified class under the stated measurement protocol. The scalar equation establishes occurrence only. It does not assign arbitrary coefficients or recover the physical network.
+
+
+\newpage
+\ttl{A test with seven constant inputs}
+\hd{6 \quad A finite contrast}
+For seven selected inputs let $\mathbf 1_S$ set those in $S$ to one and the remaining selected inputs to zero. Hold any other inputs fixed. Let $p(S)$ be the coefficient of $t^4$ in the response with this input and the common reset. Then $r=2$ and $d=3$ imply
+\[
+ D=\sum_{S\subseteq\{1,\ldots,7\}}(-1)^{7-|S|}p(S)=0 .
+\]
+Indeed every monomial in the fourth coefficient omits at least one selected input. Toggling this missing input pairs terms of equal magnitude and opposite sign in the sum. This argument applies even to repeated powers of an input.
+\hd{7 \quad A control outside the degree constraint}
+Take zero initial conditions and
+\[
+ h'=u_1u_2+u_3u_4+u_5u_6,\qquad y'=u_7 h^3.
+\]
+The second equation has degree four and uses just two variables. Integration gives
+\[
+ P_4=\frac{u_7}{4}(u_1u_2+u_3u_4+u_5u_6)^3.
+\]
+Only products using each of the three pairs once survive the contrast. Thus $D=3!/4=3/2$. In particular this example separates the degree-three class from a model at degree four with the same local width. Each of the 128 terms uses an exact fourth-order coefficient, rather than a single measurement at a nonzero time. A zero contrast cannot certify membership, since different terms may cancel.
+
+\hd{8 \quad Context and scope}
+The connection between rooted trees and scalar differential equations is classical [1]. Work on reconstruction of hypergraphs from dynamics [2] also relates monomials to interactions. The question here is which monomials can occur in the response of one measured state under simultaneous restrictions on local degree and support. The coordinates and the input protocol are fixed. The bound does not estimate an interaction network from noisy observations.
+\hd{Project and disclosure}
+{\small This work is part of Henryk Sobo\'n's MathemaSpace research project. OpenAI's ChatGPT contributed substantially to the mathematical reasoning, verification code, literature searches and drafting. The calculations are project checks. Independent review is welcome.}
+
+\hd{References}
+{\small [1] F. Bergeron, P. Flajolet and B. Salvy, \href{https://algo.inria.fr/flajolet/Publications/BeFlSa92.pdf}{\emph{Varieties of increasing trees}} (1992).
+
+[2] R. Delabays, G. De Pasquale, F. D\"orfler and Y. Zhang, \href{https://doi.org/10.1038/s41467-025-57664-2}{\emph{Hypergraph reconstruction from dynamics}}, Nature Communications (2025).}
+\end{document}
