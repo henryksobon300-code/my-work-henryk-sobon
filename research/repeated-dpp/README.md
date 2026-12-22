@@ -1,6 +1,6 @@
 # Sharp second-order risk for pooled least squares with repeated projection DPPs
 
-**Henryk Soboń** · [ORCID](https://orcid.org/0009-0007-3910-8480) · [Research portfolio](https://henryksobon300-code.github.io/my-work-henryk-sobon/#papers) · [Discussion #7](https://github.com/henryksobon300-code/my-work-henryk-sobon/issues/7) · Submitted for publication, independent review pending
+**Henryk Soboń** · [ORCID](https://orcid.org/0009-0007-3910-8480) · [Research portfolio](https://henryksobon300-code.github.io/my-work-henryk-sobon/#papers) · [Discussion #7](https://github.com/henryksobon300-code/my-work-henryk-sobon/issues/7) · Independent review pending
 
 [Two-point test](https://henryksobon300-code.github.io/my-work-henryk-sobon/research/repeated-dpp/#comparison) · [Pooled risk](https://henryksobon300-code.github.io/my-work-henryk-sobon/research/repeated-dpp/#risk) · [Finite calculation](https://henryksobon300-code.github.io/my-work-henryk-sobon/research/repeated-dpp/#certificate) · [Download all 11 checks (ZIP)](https://henryksobon300-code.github.io/my-work-henryk-sobon/research/repeated-dpp/DPP-checks.zip)
 

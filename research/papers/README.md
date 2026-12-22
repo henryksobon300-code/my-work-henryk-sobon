@@ -47,7 +47,7 @@ A zero-probability subset can acquire positive probability under a small perturb
 
 [Discussion #7](https://github.com/henryksobon300-code/my-work-henryk-sobon/issues/7) · [Two-point test](https://henryksobon300-code.github.io/my-work-henryk-sobon/research/repeated-dpp/#comparison) · [Asymptotic formula](https://henryksobon300-code.github.io/my-work-henryk-sobon/research/repeated-dpp/#risk) · [Exact lower bound](https://henryksobon300-code.github.io/my-work-henryk-sobon/research/repeated-dpp/#certificate) · [Code and outputs](https://henryksobon300-code.github.io/my-work-henryk-sobon/research/repeated-dpp/#checks)
 
-**Submitted for publication.** The public materials cover selected results. Independent review is pending.
+The public materials cover selected results. Independent review is pending.
 
 Two equally likely directions give a probability of 1 under a projection DPP and 3/4 under independent sampling for the same threshold event. This tests the scope of equation (5.1) in [Nouy and Michel](https://doi.org/10.5802/smai-jcm.117). A separate calculation in dimension 18 gives a lower bound on the normalized excess risk above 1/27 for 28 pooled blocks.
 

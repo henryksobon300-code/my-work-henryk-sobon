@@ -112,7 +112,7 @@ These are intentionally separate from the eight merged author PRs listed above. 
 
 [Interactive two-point test](https://henryksobon300-code.github.io/my-work-henryk-sobon/research/repeated-dpp/#comparison) · [Risk expansion](https://henryksobon300-code.github.io/my-work-henryk-sobon/research/repeated-dpp/#risk) · [Finite lower bound](https://henryksobon300-code.github.io/my-work-henryk-sobon/research/repeated-dpp/#certificate) · [Code and 11 outputs](research/repeated-dpp/) · [Discussion · #7](https://github.com/henryksobon300-code/my-work-henryk-sobon/issues/7)
 
-One threshold gives probability 1 for a projection DPP and 3/4 for independent draws. Another reverses their order. A separate calculation in dimension 18 shows why the spherical benchmark can underestimate the risk of a pooled fit. The manuscript is submitted. The public record contains selected results and their checks.
+One threshold gives probability 1 for a projection DPP and 3/4 for independent draws. Another reverses their order. A separate calculation in dimension 18 shows why the spherical benchmark can underestimate the risk of a pooled fit. The public record contains selected results and their checks.
 
 ### Pairwise erasure interactions in quantum codes
 
