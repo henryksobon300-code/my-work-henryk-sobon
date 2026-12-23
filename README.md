@@ -110,7 +110,7 @@ These are intentionally separate from the eight merged author PRs listed above. 
 
 ### Kemeny’s constant on graphs of diameter two
 
-[Read the preprint](research/kemeny/Kemeny_All_Orders.pdf) · [Version 1.0 on Zenodo](https://doi.org/10.5281/zenodo.25515577) · [Explore the two graphs on nine vertices](https://henryksobon300-code.github.io/my-work-henryk-sobon/research/kemeny/) · [Exact calculator](https://henryksobon300-code.github.io/my-work-henryk-sobon/research/kemeny/#calculator) · [Verification files](research/kemeny/)
+[Read the preprint](research/kemeny/Kemeny_All_Orders.pdf) · [Version 1.0 on Zenodo](https://doi.org/10.5281/zenodo.25515577) · [Explore the two graphs on nine vertices](https://henryksobon300-code.github.io/my-work-henryk-sobon/research/kemeny/) · [KeMaD-2 calculator](https://henryksobon300-code.github.io/my-work-henryk-sobon/research/kemeny/#calculator) · [Verification files](research/kemeny/)
 
 For a fixed number of vertices and diameter exactly two, which graphs maximize the expected time for a simple random walk to reach a target drawn from stationarity? I propose a classification for every order from three onwards. Two distinct graphs tie at order five and another two at order nine. This computer-assisted preprint awaits independent review.
 

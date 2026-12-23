@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="dark">
-<meta name="description" content="A proposed classification of the graphs of diameter two maximizing Kemeny’s constant. Compare two maximizers on nine vertices, compute exact values and check the proof.">
+<meta name="description" content="A proposed classification of the graphs of diameter two maximizing Kemeny’s constant. Compare the two graphs on nine vertices, try KeMaD-2 and check the proof.">
 <title>Kemeny’s constant on graphs of diameter two · Henryk Soboń</title>
 <style>
 :root{--bg:#0e1420;--panel:#142132;--ink:#f2f6fc;--mute:#bdcde0;--edge:#33465e;--link:#a8d4ff;--mint:#8be5d4;--gold:#f9c686;--serif:Cambria,"Times New Roman",serif}
@@ -83,6 +83,10 @@ th{font-weight:660;color:var(--mute)}
 td:first-child,th:first-child{padding-left:0}
 td:last-child,th:last-child{padding-right:0}
 td:last-child{color:var(--mint)}
+#calc-title{color:var(--mint);font-size:1.65rem;letter-spacing:-.02em;margin-bottom:5px}
+#calc-title span{display:block;margin-top:3px;font-size:1rem;line-height:1.4;letter-spacing:0;color:var(--ink);font-weight:600}
+#calculator .byline{font-size:.86rem;margin-bottom:14px}
+#calculator .cite-url{overflow-wrap:anywhere}
 .demo{margin-top:12px}
 .demo label{font-size:.96rem;color:var(--ink);font-weight:630}
 .entry{display:flex;gap:10px;margin:9px 0 13px}
@@ -286,7 +290,7 @@ footer p{max-width:85ch;font-size:.92rem}
         <h3>Where the question comes from</h3>
         <p><a href="https://arxiv.org/abs/2309.05171">Kim and coauthors</a> conjectured a linear bound at diameter two. <a href="https://arxiv.org/abs/2608.08797">Li, Sun and Yang</a> proved such a bound. The present question asks for the exact maximum at each order and every graph attaining it.</p>
         <p>The three checks below concern different parts of the proof. I welcome counterexamples, earlier references and corrections to any single step.</p>
-        <div class="links"><a href="Kemeny_All_Orders.pdf#page=1">Main theorem · p. 1</a><a href="#calculator">Try an order ↓</a></div>
+        <div class="links"><a href="Kemeny_All_Orders.pdf#page=1">Main theorem · p. 1</a><a href="#calculator">Try KeMaD-2 ↓</a></div>
       </div>
     </div>
   </section>
@@ -339,8 +343,9 @@ footer p{max-width:85ch;font-size:.92rem}
           <div class="links"><a href="Kemeny_All_Orders.pdf#page=9">Read §§7–9 · pp. 9–13</a><a href="https://github.com/henryksobon300-code/my-work-henryk-sobon/issues/9">Discuss the rule ↗</a></div>
         </div>
         <aside class="panel" id="calculator" aria-labelledby="calc-title">
-          <h3 id="calc-title">Try a graph order</h3>
-          <p>The calculator evaluates the proposal in §1 using exact fractions. It also compares the nearest-integer choice when it differs.</p>
+          <h3 id="calc-title">KeMaD-2 <span>Kemeny Maximizer for Diameter-Two Graphs</span></h3>
+          <p class="byline">Henryk Soboń · 2026 · Research prototype</p>
+          <p>Compute the proposed maximum of Kemeny’s constant from §1 as an exact fraction. See how it compares with rounding the number of cliques.</p>
           <div class="demo" hidden>
             <form id="order-form" novalidate>
               <label for="order">Number of vertices</label>
@@ -367,6 +372,11 @@ footer p{max-width:85ch;font-size:.92rem}
             <p>At orders 3 and 7 use only two cliques. At order 9 both two and three cliques maximize K. At order 5 the five-cycle is an additional maximizer.</p>
             <p>For clique sizes <i>s</i><sub>j</sub>, write <span class="math">m = n − 1</span>. Equation (11) gives</p>
             <p><span class="math">K = 2 ∑<sub>j</sub> s<sub>j</sub>²/(s<sub>j</sub> + 1) − (∑<sub>j</sub> s<sub>j</sub>³)/(m + ∑<sub>j</sub> s<sub>j</sub>²).</span></p>
+          </details>
+          <details>
+            <summary>How to cite KeMaD-2</summary>
+            <p>Soboń, H. (2026). <cite>KeMaD-2 — Kemeny Maximizer for Diameter-Two Graphs</cite> [Web calculator, research prototype]. <a class="cite-url" href="https://henryksobon300-code.github.io/my-work-henryk-sobon/research/kemeny/#calculator">https://henryksobon300-code.github.io/my-work-henryk-sobon/research/kemeny/#calculator</a></p>
+            <p>For the proposed classification and its proof, cite the <a href="https://doi.org/10.5281/zenodo.25515577">preprint</a> separately.</p>
           </details>
         </aside>
       </div>
@@ -440,8 +450,8 @@ footer p{max-width:85ch;font-size:.92rem}
       <h2 id="lean4-title">What does Lean 4 verify?</h2>
       <div class="duo">
         <div>
-          <h3>The calculator and the proof</h3>
-          <p>The <a href="#calculator">calculator</a> chooses clique sizes using <a href="Kemeny_All_Orders.pdf#page=1">§1</a> and evaluates <a href="Kemeny_All_Orders.pdf#page=9">formula (11)</a>. For example, at <i>n</i> = 17, four cliques of size 4 and a hub give <span class="math">K = 112/5</span>. The <a href="#checks">notebook</a> checks this example and the finite calculations.</p>
+          <h3>KeMaD-2 and the proof</h3>
+          <p><a href="#calculator">KeMaD-2</a> chooses clique sizes using <a href="Kemeny_All_Orders.pdf#page=1">§1</a> and evaluates <a href="Kemeny_All_Orders.pdf#page=9">formula (11)</a>. For example, at <i>n</i> = 17, four cliques of size 4 and a hub give <span class="math">K = 112/5</span>. The <a href="#checks">notebook</a> checks this example and the finite calculations.</p>
           <p>Lean proves the <a href="Kemeny_All_Orders.pdf#page=3">resistance bound (2) in §3</a>. For two distinct vertices of degrees <i>a</i> and <i>b</i>, the theorem <code>Kemeny.resistance_bound</code> gives</p>
           <div class="equation" role="math" aria-label="R of u and v is at most two divided by the quantity a plus one, plus two divided by the quantity b plus one">
             R(<i>u</i>, <i>v</i>) ≤ <span class="frac"><span>2</span><span><i>a</i> + 1</span></span> + <span class="frac"><span>2</span><span><i>b</i> + 1</span></span>.
@@ -462,7 +472,7 @@ footer p{max-width:85ch;font-size:.92rem}
         </aside>
       </div>
       <p class="small" style="margin-top:22px">The <a href="#checks">archived preprint and notebook</a> are v1.0. The report refers to working revision v1.1. Both versions use the same numbering for (2) and (11).</p>
-      <div class="links"><a href="#calculator">Back to the calculator ↑</a><a href="#resistance">See the resistance example ↑</a></div>
+      <div class="links"><a href="#calculator">Back to KeMaD-2 ↑</a><a href="#resistance">See the resistance example ↑</a></div>
     </div>
   </section>
 </main>
